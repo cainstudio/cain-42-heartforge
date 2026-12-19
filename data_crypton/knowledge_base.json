@@ -1,0 +1,75 @@
+{
+  "project": "CAIN-42 CRYPTON GENESIS",
+  "version": "0.1.0",
+  "scope": "Authorized cryptographic/mathematical research knowledge base. Maps concepts to executable experiments.",
+  "domains": [
+    {
+      "name": "Number theory",
+      "concepts": ["modular arithmetic", "gcd/extended Euclid", "modular inverse", "primality testing", "integer factorization", "discrete logarithm (hardness assumption)"],
+      "cryptographic_links": ["RSA structure", "Diffie-Hellman assumptions", "finite-field arithmetic"],
+      "experiments": ["benchmarks: egcd/modinv/primality/factor_small", "cryptanalysis: toy_rsa_factorization"],
+      "status": "toy demonstrations implemented"
+    },
+    {
+      "name": "Abstract algebra / finite fields",
+      "concepts": ["groups/rings/fields", "GF(2) vector spaces", "linear maps", "polynomial arithmetic"],
+      "cryptographic_links": ["AES-style field structure", "linear cryptanalysis", "algebraic attacks"],
+      "experiments": ["math_primitives: gf2_rank/gf2_solve", "cryptanalysis: SPN linear algebra structure"],
+      "status": "GF(2) primitives implemented"
+    },
+    {
+      "name": "Symmetric cryptanalysis",
+      "concepts": ["DDT", "LAT", "differential distinguisher", "linear approximation", "key recovery by exhaustive search"],
+      "cryptographic_links": ["block cipher design/analysis", "S-box nonlinearity", "round diffusion"],
+      "experiments": ["cryptanalysis: spn_ddt", "cryptanalysis: spn_lat", "cryptanalysis: spn_differential_distinguisher", "cryptanalysis: spn_bruteforce_key_recovery"],
+      "status": "toy SPN experiments implemented"
+    },
+    {
+      "name": "Statistical / information-theoretic analysis",
+      "concepts": ["frequency analysis", "chi-square", "bias", "distinguishers", "entropy intuition"],
+      "cryptographic_links": ["stream cipher weaknesses", "distinguisher attacks", "randomness testing"],
+      "experiments": ["cryptanalysis: xor_frequency_recovery", "hypothesis_engine: chi-square bias evaluation"],
+      "status": "implemented"
+    },
+    {
+      "name": "Lattice mathematics",
+      "concepts": ["lattices", "shortest vector problem (SVP)", "LLL reduction", "Learning With Errors (LWE)"],
+      "cryptographic_links": ["post-quantum cryptography", "knapsack attacks", "lattice-based KEM/signatures"],
+      "experiments": ["pq_lab: toy_lattice_lll_demo", "pq_lab: toy_lwe_recovery"],
+      "status": "toy demonstrations implemented"
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "concepts": ["lattice-based", "hash-based signatures", "code-based", "multivariate", "isogeny lessons", "crypto-agility"],
+      "cryptographic_links": ["ML-KEM/ML-DSA families (study)", "LMS/XMSS/SPHINCS+ concepts", "migration"],
+      "experiments": ["pq_lab: lamport_one_time_misuse_demo", "pq_lab: pq_migration_assessment"],
+      "status": "toy + assessment implemented; no real PQ deployment claims"
+    },
+    {
+      "name": "Formal methods / verification (research direction)",
+      "concepts": ["symbolic execution", "SAT/SMT", "theorem proving", "formal proof checking", "counterexample-guided synthesis"],
+      "cryptographic_links": ["protocol verification", "implementation correctness", "security reductions"],
+      "experiments": ["benchmark known-answer tests", "manifest verification", "hypothesis/counterexample records"],
+      "status": "minimal foundations; full formal pipeline future work"
+    },
+    {
+      "name": "Computational complexity",
+      "concepts": ["P/NP", "reductions", "hardness assumptions", "average-case hardness", "security margins"],
+      "cryptographic_links": ["why schemes are believed hard", "parameter selection", "attack cost estimation"],
+      "experiments": ["complexity notes in reports; toy brute-force cost measurements"],
+      "status": "conceptual + toy cost evidence"
+    }
+  ],
+  "ten_research_opportunities": [
+    {"id": "RO-01", "title": "Automated differential characteristic search for toy SPNs", "impact": "high", "feasibility_now": "high", "method": "DDT + branch-and-bound search", "risk": "toy-only until scaled"},
+    {"id": "RO-02", "title": "Linear cryptanalysis bias accumulation on toy ciphers", "impact": "high", "feasibility_now": "high", "method": "LAT + path search", "risk": "approximation independence assumptions"},
+    {"id": "RO-03", "title": "SAT/SMT encoding of toy cipher key recovery", "impact": "high", "feasibility_now": "medium", "method": "CNF/bitvector encoding + solver", "risk": "solver availability/scaling"},
+    {"id": "RO-04", "title": "LLL/BKZ-style experiments on small LWE lattices", "impact": "high", "feasibility_now": "medium", "method": "basis construction + reduction", "risk": "small dimension only in pure Python"},
+    {"id": "RO-05", "title": "Counterexample-guided hypothesis refinement (RSI-X loop)", "impact": "medium", "feasibility_now": "high", "method": "generate-test-score-adapt loop", "risk": "local optimum / overfitting to toy domain"},
+    {"id": "RO-06", "title": "Side-channel leakage modeling on toy implementations", "impact": "medium", "feasibility_now": "medium", "method": "simulated Hamming-weight traces + correlation", "risk": "simulation gap to real hardware"},
+    {"id": "RO-07", "title": "Formal verification of toy cipher properties", "impact": "medium", "feasibility_now": "medium", "method": "symbolic spec + proof obligations", "risk": "toolchain complexity"},
+    {"id": "RO-08", "title": "Hash-based signature misuse/correctness proofs", "impact": "medium", "feasibility_now": "high", "method": "state-machine modeling + counterexamples", "risk": "toy model scope"},
+    {"id": "RO-09", "title": "Automated algebraic attack surface mapping (GF(2) equations)", "impact": "high", "feasibility_now": "medium", "method": "equation extraction + rank/solvability analysis", "risk": "combinatorial blowup"},
+    {"id": "RO-10", "title": "Post-quantum migration risk model and crypto-agility tests", "impact": "high", "feasibility_now": "high", "method": "protocol inventory + assumption tracking + hybrid transition tests", "risk": "non-cryptographic system constraints"}
+  ]
+}

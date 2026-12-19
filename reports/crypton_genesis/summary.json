@@ -1,0 +1,49 @@
+{
+  "project": "CAIN-42 CRYPTON GENESIS",
+  "status_labels": {
+    "AGI": "NOT_ESTABLISHED",
+    "RSI": "EXPERIMENTAL",
+    "FULL_RSI": "NOT_ESTABLISHED"
+  },
+  "elapsed_s": 237.939,
+  "benchmarks": {
+    "passed": 31,
+    "total": 31,
+    "all_passed": true
+  },
+  "cryptanalysis": {
+    "xor_key_recovered_correctly": false,
+    "spn_actual_key_found": true,
+    "spn_unique_solution": true,
+    "spn_distinguisher_signal": true,
+    "toy_rsa_factored": true,
+    "ddt_max_nontrivial": 10,
+    "lat_max_bias_abs": 6
+  },
+  "post_quantum": {
+    "toy_lwe_secret_recovered": true,
+    "lll_demo_success": true,
+    "lamport_misuse_demo": true
+  },
+  "hypotheses": {
+    "n": 10,
+    "supported": 10,
+    "refuted": 0
+  },
+  "rsix_research_loop": {
+    "adaptive_overall_best": 2824,
+    "random_overall_best": 116,
+    "adaptive_minus_random_overall_best": 2708,
+    "adaptive_gen_improvement": 264,
+    "random_gen_improvement": -90,
+    "adaptive_shows_improvement_over_own_gen0": true,
+    "adaptive_beats_random_overall": true
+  },
+  "artifacts": {
+    "benchmark": "reports/benchmark.json",
+    "cryptanalysis": "reports/cryptanalysis.json",
+    "pq_lab": "reports/pq_lab.json",
+    "hypotheses": "reports/hypotheses.json",
+    "rsix_research_loop": "reports/rsix_research_loop.json"
+  }
+}
