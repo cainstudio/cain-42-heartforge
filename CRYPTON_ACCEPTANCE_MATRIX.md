@@ -22,3 +22,16 @@
 
 ## Status labels used
 IMPLEMENTED / TESTED / EXPERIMENTALLY VALIDATED / FORMALLY VERIFIED / INDEPENDENTLY REPLICATED / PARTIAL / BLOCKED / NOT TESTED.
+
+## Genesis III addendum (2026-12-19)
+| Deliverable | Status | Evidence |
+|---|---|---|
+| Protected baseline PID 194352 checked before expensive work | PASS (observed active; not touched) | `ps` observation recorded in report |
+| Frozen benchmark v2 (dev/val/final_test, seeds, equal budget) | PASS (toy) | `crypton/benchmark_engine/benchmark_v2.py`, `crypton/reports/benchmark_v2/` |
+| Negative control + CIs | PASS (toy) | results JSON includes random-oracle control, Wilson/normal CIs |
+| Multiple-seed reproducibility | PASS (5 fixed seeds) | per-seed results in JSON |
+| Untouched final-test evaluation | PASS (by protocol) | final_test split separated; no tuning loop |
+| Measured research-method improvement over baseline | PARTIAL / INCONCLUSIVE | v2 == v1 on final test (2.0%); both slightly above random (0.0%) on tiny sample; not a validated improvement |
+| RSI-X second-order improvement on research process | NOT ESTABLISHED | no measured second-order gain |
+| SAT/SMT/real cryptanalysis | NOT COMPLETED | no solver installed; no real targets |
+| Independent replication | NOT COMPLETED | 0 |

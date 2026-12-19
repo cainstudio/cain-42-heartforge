@@ -1,0 +1,666 @@
+{
+  "experiment": "crypton_toy_advanced_benchmark_v2",
+  "timestamp_unix": 1797647779.6670837,
+  "elapsed_seconds": 30.2677,
+  "target": "self-defined toy SPN/Feistel (4 rounds, 16-bit keys) - authorized educational only",
+  "budget_evals_per_case": 1024,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "n_cases_per_split": {
+    "dev": 10,
+    "validation": 10,
+    "final_test": 10
+  },
+  "splits": {
+    "dev": {
+      "random_search_baseline": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 1006.7
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.02,
+        "seed_se": 0.02,
+        "seed_ci95_normal": [
+          0.0,
+          0.0592
+        ],
+        "pooled_found": 1,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.02,
+        "pooled_wilson_95": [
+          0.0035391680889764604,
+          0.10495686471836953
+        ]
+      },
+      "constraint_guided_v1": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 944.7
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.02,
+        "seed_se": 0.02,
+        "seed_ci95_normal": [
+          0.0,
+          0.0592
+        ],
+        "pooled_found": 1,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.02,
+        "pooled_wilson_95": [
+          0.0035391680889764604,
+          0.10495686471836953
+        ]
+      },
+      "constraint_guided_v2_candidate": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 22,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 969.0
+          },
+          {
+            "seed": 33,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 929.6
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.04,
+        "seed_se": 0.024494897427831782,
+        "seed_ci95_normal": [
+          0.0,
+          0.0880099989585503
+        ],
+        "pooled_found": 2,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.04,
+        "pooled_wilson_95": [
+          0.011038652660826577,
+          0.13460337877954667
+        ]
+      },
+      "negative_control_random_oracle": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.0,
+        "seed_se": 0.0,
+        "seed_ci95_normal": [
+          0.0,
+          0.0
+        ],
+        "pooled_found": 0,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.0,
+        "pooled_wilson_95": [
+          0.0,
+          0.07135003417431873
+        ]
+      }
+    },
+    "validation": {
+      "random_search_baseline": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.0,
+        "seed_se": 0.0,
+        "seed_ci95_normal": [
+          0.0,
+          0.0
+        ],
+        "pooled_found": 0,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.0,
+        "pooled_wilson_95": [
+          0.0,
+          0.07135003417431873
+        ]
+      },
+      "constraint_guided_v1": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 978.3
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 937.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.04,
+        "seed_se": 0.024494897427831782,
+        "seed_ci95_normal": [
+          0.0,
+          0.0880099989585503
+        ],
+        "pooled_found": 2,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.04,
+        "pooled_wilson_95": [
+          0.011038652660826577,
+          0.13460337877954667
+        ]
+      },
+      "constraint_guided_v2_candidate": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 22,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 928.1
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 996.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.04,
+        "seed_se": 0.024494897427831782,
+        "seed_ci95_normal": [
+          0.0,
+          0.0880099989585503
+        ],
+        "pooled_found": 2,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.04,
+        "pooled_wilson_95": [
+          0.011038652660826577,
+          0.13460337877954667
+        ]
+      },
+      "negative_control_random_oracle": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.0,
+        "seed_se": 0.0,
+        "seed_ci95_normal": [
+          0.0,
+          0.0
+        ],
+        "pooled_found": 0,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.0,
+        "pooled_wilson_95": [
+          0.0,
+          0.07135003417431873
+        ]
+      }
+    },
+    "final_test": {
+      "random_search_baseline": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.0,
+        "seed_se": 0.0,
+        "seed_ci95_normal": [
+          0.0,
+          0.0
+        ],
+        "pooled_found": 0,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.0,
+        "pooled_wilson_95": [
+          0.0,
+          0.07135003417431873
+        ]
+      },
+      "constraint_guided_v1": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 22,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 1008.5
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.02,
+        "seed_se": 0.02,
+        "seed_ci95_normal": [
+          0.0,
+          0.0592
+        ],
+        "pooled_found": 1,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.02,
+        "pooled_wilson_95": [
+          0.0035391680889764604,
+          0.10495686471836953
+        ]
+      },
+      "constraint_guided_v2_candidate": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 1,
+            "n": 10,
+            "success_rate": 0.1,
+            "mean_evals": 939.4
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.02,
+        "seed_se": 0.02,
+        "seed_ci95_normal": [
+          0.0,
+          0.0592
+        ],
+        "pooled_found": 1,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.02,
+        "pooled_wilson_95": [
+          0.0035391680889764604,
+          0.10495686471836953
+        ]
+      },
+      "negative_control_random_oracle": {
+        "per_seed": [
+          {
+            "seed": 11,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 22,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 33,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 44,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          },
+          {
+            "seed": 55,
+            "found": 0,
+            "n": 10,
+            "success_rate": 0.0,
+            "mean_evals": 1024.0
+          }
+        ],
+        "mean_success_rate": 0.0,
+        "seed_se": 0.0,
+        "seed_ci95_normal": [
+          0.0,
+          0.0
+        ],
+        "pooled_found": 0,
+        "pooled_n": 50,
+        "pooled_success_rate": 0.0,
+        "pooled_wilson_95": [
+          0.0,
+          0.07135003417431873
+        ]
+      }
+    }
+  },
+  "selection_rule": "Candidate chosen/tuned on dev only; validation observed; final_test untouched for tuning.",
+  "observations": {
+    "dev_v2_minus_v1": 0.02,
+    "validation_v2_minus_random": 0.04,
+    "final_test_v2_minus_random": 0.02,
+    "final_test_v2_minus_v1": 0.0
+  },
+  "limitations": [
+    "Toy 16-bit ciphers only; no real-world cryptographic target.",
+    "No SAT/SMT solver installed; methods are heuristic search (honestly labeled).",
+    "Small case/seed counts; confidence intervals are approximate.",
+    "v2 is a minor heuristic variant, not a proven invention or break.",
+    "No independent replication."
+  ],
+  "status": "COMPLETE_TOY_BENCHMARK"
+}
