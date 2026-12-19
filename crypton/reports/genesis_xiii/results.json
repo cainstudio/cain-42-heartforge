@@ -1,0 +1,308 @@
+{
+  "experiment": "GENESIS_XIII",
+  "metric": "TRUE_KEY_SUCCESS",
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "budget": 2048,
+  "criteria": {
+    "min_improvement": 0.05,
+    "min_seeds_direction": 4,
+    "min_total_seeds": 5
+  },
+  "baseline": {
+    "method": "beam_ddt_reference",
+    "true_key_per_seed": [
+      0.1,
+      0.1,
+      0.1,
+      0.15,
+      0.15
+    ],
+    "true_key_mean": 0.12
+  },
+  "system_a_frozen": [
+    {
+      "generation": 1,
+      "method": "beam_ddt_reference",
+      "result": {
+        "method": "beam_ddt_reference",
+        "true_key_per_seed": [
+          0.1,
+          0.1,
+          0.1,
+          0.15,
+          0.15
+        ],
+        "true_key_mean": 0.12
+      },
+      "selection": "FIXED"
+    },
+    {
+      "generation": 2,
+      "method": "beam_ddt_reference",
+      "result": {
+        "method": "beam_ddt_reference",
+        "true_key_per_seed": [
+          0.1,
+          0.1,
+          0.1,
+          0.15,
+          0.15
+        ],
+        "true_key_mean": 0.12
+      },
+      "selection": "FIXED"
+    },
+    {
+      "generation": 3,
+      "method": "beam_ddt_reference",
+      "result": {
+        "method": "beam_ddt_reference",
+        "true_key_per_seed": [
+          0.1,
+          0.1,
+          0.1,
+          0.15,
+          0.15
+        ],
+        "true_key_mean": 0.12
+      },
+      "selection": "FIXED"
+    }
+  ],
+  "system_b_evolving": [
+    {
+      "generation": 1,
+      "chosen": "cand_random_plus_refine",
+      "kind": "existing_evidence",
+      "result": {
+        "method": "random_ranking_plus_refinement",
+        "true_key_per_seed": [
+          0.2,
+          0.1,
+          0.05,
+          0.2,
+          0.05
+        ],
+        "true_key_mean": 0.12000000000000002
+      },
+      "evidence": {
+        "manifest_verified": true,
+        "tests_passed": true,
+        "equal_compute": true,
+        "primary_metric": 0.12000000000000002,
+        "baseline_primary_metric": 0.12,
+        "seeds": 5,
+        "per_seed_direction": 3,
+        "min_improvement": 0.05,
+        "independent_verifier_ok": true,
+        "metric_type": "TRUE_KEY_SUCCESS",
+        "ref": "crypton/reports/genesis_xiii/results.json"
+      },
+      "decision": {
+        "strategy_id": "cand_random_plus_refine",
+        "decision": "INCONCLUSIVE",
+        "reason": "insufficient directional evidence",
+        "improvement": 2.7755575615628914e-17
+      },
+      "verification": {
+        "ok": true,
+        "expected": "INCONCLUSIVE",
+        "got": "INCONCLUSIVE",
+        "reasons": []
+      },
+      "applied": {
+        "applied": true,
+        "strategy_id": "cand_random_plus_refine",
+        "new_status": "INCONCLUSIVE"
+      },
+      "selection": {
+        "selected": [
+          "cand_random_plus_refine"
+        ],
+        "reasons": {
+          "cand_random_plus_refine": "eligible (PROPOSED)",
+          "cand_ddt_plus_refine": "eligible (PROPOSED)",
+          "cand_refinement_heavy": "eligible (PROPOSED)"
+        },
+        "excluded": []
+      }
+    },
+    {
+      "generation": 2,
+      "chosen": "cand_ddt_plus_refine",
+      "kind": "existing_evidence",
+      "result": {
+        "method": "ddt_ranking_plus_refinement",
+        "true_key_per_seed": [
+          0.15,
+          0.15,
+          0.05,
+          0.15,
+          0.15
+        ],
+        "true_key_mean": 0.13
+      },
+      "evidence": {
+        "manifest_verified": true,
+        "tests_passed": true,
+        "equal_compute": true,
+        "primary_metric": 0.13,
+        "baseline_primary_metric": 0.12,
+        "seeds": 5,
+        "per_seed_direction": 4,
+        "min_improvement": 0.05,
+        "independent_verifier_ok": true,
+        "metric_type": "TRUE_KEY_SUCCESS",
+        "ref": "crypton/reports/genesis_xiii/results.json"
+      },
+      "decision": {
+        "strategy_id": "cand_ddt_plus_refine",
+        "decision": "INCONCLUSIVE",
+        "reason": "insufficient directional evidence",
+        "improvement": 0.010000000000000009
+      },
+      "verification": {
+        "ok": true,
+        "expected": "INCONCLUSIVE",
+        "got": "INCONCLUSIVE",
+        "reasons": []
+      },
+      "applied": {
+        "applied": true,
+        "strategy_id": "cand_ddt_plus_refine",
+        "new_status": "INCONCLUSIVE"
+      },
+      "selection": {
+        "selected": [
+          "cand_ddt_plus_refine"
+        ],
+        "reasons": {
+          "cand_ddt_plus_refine": "eligible (PROPOSED)",
+          "cand_refinement_heavy": "eligible (PROPOSED)"
+        },
+        "excluded": []
+      }
+    },
+    {
+      "generation": 3,
+      "chosen": "cand_refinement_heavy",
+      "kind": "budget_allocation_variant",
+      "result": {
+        "method": "refinement_heavy_random_seeds",
+        "true_key_per_seed": [
+          0.05,
+          0.1,
+          0.1,
+          0.05,
+          0.25
+        ],
+        "true_key_mean": 0.11000000000000001
+      },
+      "evidence": {
+        "manifest_verified": true,
+        "tests_passed": true,
+        "equal_compute": true,
+        "primary_metric": 0.11000000000000001,
+        "baseline_primary_metric": 0.12,
+        "seeds": 5,
+        "per_seed_direction": 3,
+        "min_improvement": 0.05,
+        "independent_verifier_ok": true,
+        "metric_type": "TRUE_KEY_SUCCESS",
+        "ref": "crypton/reports/genesis_xiii/results.json"
+      },
+      "decision": {
+        "strategy_id": "cand_refinement_heavy",
+        "decision": "REJECT",
+        "reason": "fails improvement/direction criteria",
+        "improvement": -0.009999999999999981,
+        "threshold": 0.05
+      },
+      "verification": {
+        "ok": true,
+        "expected": "REJECT",
+        "got": "REJECT",
+        "reasons": []
+      },
+      "applied": {
+        "applied": true,
+        "strategy_id": "cand_refinement_heavy",
+        "new_status": "REJECTED"
+      },
+      "selection": {
+        "selected": [
+          "cand_refinement_heavy"
+        ],
+        "reasons": {
+          "cand_refinement_heavy": "eligible (PROPOSED)"
+        },
+        "excluded": []
+      }
+    }
+  ],
+  "final_registry": {
+    "strategies": [
+      {
+        "strategy_id": "beam_ddt_reference",
+        "status": "VERIFIED",
+        "generation": "G0"
+      },
+      {
+        "strategy_id": "cand_random_plus_refine",
+        "status": "INCONCLUSIVE",
+        "generation": "G0",
+        "kind": "existing_evidence",
+        "decision_history": [
+          {
+            "strategy_id": "cand_random_plus_refine",
+            "decision": "INCONCLUSIVE",
+            "reason": "insufficient directional evidence",
+            "improvement": 2.7755575615628914e-17,
+            "applied_unix": 1797654479,
+            "verifier_approved": true
+          }
+        ]
+      },
+      {
+        "strategy_id": "cand_ddt_plus_refine",
+        "status": "INCONCLUSIVE",
+        "generation": "G0",
+        "kind": "existing_evidence",
+        "decision_history": [
+          {
+            "strategy_id": "cand_ddt_plus_refine",
+            "decision": "INCONCLUSIVE",
+            "reason": "insufficient directional evidence",
+            "improvement": 0.010000000000000009,
+            "applied_unix": 1797654495,
+            "verifier_approved": true
+          }
+        ]
+      },
+      {
+        "strategy_id": "cand_refinement_heavy",
+        "status": "REJECTED",
+        "generation": "G0",
+        "kind": "budget_allocation_variant",
+        "decision_history": [
+          {
+            "strategy_id": "cand_refinement_heavy",
+            "decision": "REJECT",
+            "reason": "fails improvement/direction criteria",
+            "improvement": -0.009999999999999981,
+            "threshold": 0.05,
+            "applied_unix": 1797654497,
+            "verifier_approved": true
+          }
+        ]
+      }
+    ]
+  },
+  "note": "Toy experiment. 'invention' limited to evidence-driven selection + one budget-allocation variant; not novel algorithm proof."
+}
