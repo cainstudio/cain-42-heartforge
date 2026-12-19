@@ -1,0 +1,8 @@
+{
+  "winner": "cand_adam",
+  "winner_beats_baseline": true,
+  "baseline_val_loss": 3.4017070853048095,
+  "winner_val_loss": 3.1985249951155788,
+  "margin": 0.20318209018923072,
+  "note": "Winner selected on same holdout val split used for evaluation; this is a small-scale pilot result, not a general claim. A separate unseen holdout and multi-seed replication are required for promotion."
+}

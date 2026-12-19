@@ -1,0 +1,124 @@
+{
+  "n_seeds": 3,
+  "n_invented": 8,
+  "n_structurally_distinct_from_seeds": 8,
+  "n_distinct_behavior_signatures": 8,
+  "all_validated": true,
+  "origins": [
+    "ast_crossover",
+    "ast_mutation"
+  ],
+  "examples": [
+    {
+      "id": "astmut_e4b8482e18",
+      "origin": "ast_mutation",
+      "validated": true,
+      "behavior_signature": "7c82990faec1bff4",
+      "parent_id": "seed_1",
+      "provenance": {
+        "generator": "program_invention.v2_ast_mutation",
+        "transform": "const_mutation+cmp_swap",
+        "n_ast_changes": 3,
+        "human_authored": [
+          "validator",
+          "mutation_operators",
+          "sandbox_probe"
+        ],
+        "machine_authored": [
+          "mutated_code",
+          "specific_edit_sites"
+        ]
+      },
+      "code_len": 524
+    },
+    {
+      "id": "astmut_01c5cd4ac6",
+      "origin": "ast_mutation",
+      "validated": true,
+      "behavior_signature": "ef07a1fd1a788f2e",
+      "parent_id": "seed_0",
+      "provenance": {
+        "generator": "program_invention.v2_ast_mutation",
+        "transform": "const_mutation+cmp_swap",
+        "n_ast_changes": 6,
+        "human_authored": [
+          "validator",
+          "mutation_operators",
+          "sandbox_probe"
+        ],
+        "machine_authored": [
+          "mutated_code",
+          "specific_edit_sites"
+        ]
+      },
+      "code_len": 682
+    },
+    {
+      "id": "astmut_9d675415cb",
+      "origin": "ast_mutation",
+      "validated": true,
+      "behavior_signature": "bf616dcfc9ce7f62",
+      "parent_id": "astmut_e4b8482e18",
+      "provenance": {
+        "generator": "program_invention.v2_ast_mutation",
+        "transform": "const_mutation+cmp_swap",
+        "n_ast_changes": 5,
+        "human_authored": [
+          "validator",
+          "mutation_operators",
+          "sandbox_probe"
+        ],
+        "machine_authored": [
+          "mutated_code",
+          "specific_edit_sites"
+        ]
+      },
+      "code_len": 537
+    },
+    {
+      "id": "astmut_aa865baa03",
+      "origin": "ast_mutation",
+      "validated": true,
+      "behavior_signature": "edd06e0ed40300f3",
+      "parent_id": "astmut_e4b8482e18",
+      "provenance": {
+        "generator": "program_invention.v2_ast_mutation",
+        "transform": "const_mutation+cmp_swap",
+        "n_ast_changes": 2,
+        "human_authored": [
+          "validator",
+          "mutation_operators",
+          "sandbox_probe"
+        ],
+        "machine_authored": [
+          "mutated_code",
+          "specific_edit_sites"
+        ]
+      },
+      "code_len": 524
+    },
+    {
+      "id": "astmut_3648bd6883",
+      "origin": "ast_mutation",
+      "validated": true,
+      "behavior_signature": "5a2a891c5b7cbdd6",
+      "parent_id": "astmut_e4b8482e18",
+      "provenance": {
+        "generator": "program_invention.v2_ast_mutation",
+        "transform": "const_mutation+cmp_swap",
+        "n_ast_changes": 4,
+        "human_authored": [
+          "validator",
+          "mutation_operators",
+          "sandbox_probe"
+        ],
+        "machine_authored": [
+          "mutated_code",
+          "specific_edit_sites"
+        ]
+      },
+      "code_len": 526
+    }
+  ],
+  "limitation": "This demonstrates AST-level program mutation/crossover beyond fixed template hole-filling. It is not proof of open-ended invention or AGI. Novelty is measured structurally and by small probe behavior signatures; semantic novelty on real tasks requires evaluation."
+}

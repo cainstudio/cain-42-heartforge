@@ -1,0 +1,11 @@
+[HEARTFORGE] starting controlled experiment steps=20 candidates=2 seed=0
+[HEARTFORGE] done in 239.0s
+{
+  "baseline_val_loss": 3.4017070853048095,
+  "baseline_val_ppl": 30.015295006908858,
+  "winner": "cand_adam",
+  "winner_val_loss": 3.1985249951155788,
+  "winner_beats_baseline": true,
+  "margin": 0.20318209018923072,
+  "n_candidates_ok": 2
+}

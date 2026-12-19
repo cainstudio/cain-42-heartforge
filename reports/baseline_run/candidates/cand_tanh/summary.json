@@ -1,0 +1,96 @@
+{
+  "run_name": "cand_tanh",
+  "config": {
+    "name": "cand_tanh",
+    "model": {
+      "vocab_size": 39,
+      "d_model": 16,
+      "n_layers": 1,
+      "n_heads": 2,
+      "d_ff": 32,
+      "max_seq_len": 8,
+      "dropout": 0.0,
+      "positional": "learned",
+      "norm": "pre_ln",
+      "activation": "tanh",
+      "tie_embeddings": true,
+      "seed": 0
+    },
+    "data": {
+      "dataset": "tiny_shakespeare_sample",
+      "train_fraction": 0.8,
+      "seq_len": 8,
+      "stride": 8,
+      "seed": 0
+    },
+    "train": {
+      "steps": 20,
+      "batch_size": 2,
+      "lr": 0.05,
+      "weight_decay": 0.0,
+      "grad_clip": 1.0,
+      "log_every": 10,
+      "eval_every": 20,
+      "seed": 0,
+      "optimizer": "sgd"
+    },
+    "evaluation": {
+      "max_batches": 5,
+      "seed": 0
+    },
+    "baseline_name": "g0_baseline",
+    "notes": ""
+  },
+  "config_hash": "ff427c6c804d38f61584eb3f4ccf9f63662f11c266ee8f5a5e8089d37a985230",
+  "model_param_count": 2944,
+  "model_param_count_estimate": 2896,
+  "data_meta": {
+    "dataset": "tiny_shakespeare_sample",
+    "n_chars": 550,
+    "vocab_size": 39,
+    "train_tokens": 440,
+    "val_tokens": 110,
+    "train_seqs": 54,
+    "val_seqs": 13,
+    "seq_len": 8,
+    "stride": 8,
+    "seed": 0
+  },
+  "steps_completed": 20,
+  "elapsed_seconds": 59.514,
+  "tokens_per_second_estimate": 5.377,
+  "eval_before": {
+    "loss": 3.7179328086766636,
+    "perplexity": 41.179180817579685,
+    "n_batches": 5,
+    "n_sequences": 10,
+    "n_tokens": 80
+  },
+  "eval_after": {
+    "loss": 3.396268241864484,
+    "perplexity": 29.852489654291972,
+    "n_batches": 5,
+    "n_sequences": 10,
+    "n_tokens": 80
+  },
+  "eval_train_after": {
+    "loss": 3.327450220897178,
+    "perplexity": 27.8671958450508,
+    "n_batches": 5,
+    "n_sequences": 10,
+    "n_tokens": 80
+  },
+  "train_loss_first": 3.59795402231919,
+  "train_loss_last": 3.380616603456811,
+  "train_loss_mean": 3.530410242337191,
+  "grad_norm_mean": 1.9712954916870473,
+  "grad_norm_max": 2.4914658747784326,
+  "improved": true,
+  "loss_delta": 0.3216645668121796,
+  "sample": "To rpcMecoOehteOoiMtyptTntmd'bhtwesMog\nmbol",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "cpu_only": true
+  }
+}

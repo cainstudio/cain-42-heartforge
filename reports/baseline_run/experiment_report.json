@@ -1,0 +1,165 @@
+{
+  "experiment": "heartforge_controlled_improvement_v1",
+  "timestamp_unix": 1797644935.842161,
+  "elapsed_seconds": 238.963,
+  "baseline": {
+    "name": "g0_baseline",
+    "config_hash": "d074fa21c1cbb906a238d52b3f3aa7041492df1498a15d5576191e49bbd29c1e",
+    "param_count": 2944,
+    "eval_before": {
+      "loss": 3.714796432607649,
+      "perplexity": 41.05022974555605,
+      "n_batches": 5,
+      "n_sequences": 10,
+      "n_tokens": 80
+    },
+    "eval_after": {
+      "loss": 3.4017070853048095,
+      "perplexity": 30.015295006908858,
+      "n_batches": 5,
+      "n_sequences": 10,
+      "n_tokens": 80
+    },
+    "train_loss_first": 3.5017849409859223,
+    "train_loss_last": 3.4071836576000734,
+    "sample": "To rpcMecoOdgteNniFtwrtTntmd'bhtwesMpg\nmbpl"
+  },
+  "candidates": [
+    {
+      "name": "cand_tanh",
+      "config": {
+        "name": "cand_tanh",
+        "model": {
+          "vocab_size": 39,
+          "d_model": 16,
+          "n_layers": 1,
+          "n_heads": 2,
+          "d_ff": 32,
+          "max_seq_len": 8,
+          "dropout": 0.0,
+          "positional": "learned",
+          "norm": "pre_ln",
+          "activation": "tanh",
+          "tie_embeddings": true,
+          "seed": 0
+        },
+        "data": {
+          "dataset": "tiny_shakespeare_sample",
+          "train_fraction": 0.8,
+          "seq_len": 8,
+          "stride": 8,
+          "seed": 0
+        },
+        "train": {
+          "steps": 20,
+          "batch_size": 2,
+          "lr": 0.05,
+          "weight_decay": 0.0,
+          "grad_clip": 1.0,
+          "log_every": 10,
+          "eval_every": 20,
+          "seed": 0,
+          "optimizer": "sgd"
+        },
+        "evaluation": {
+          "max_batches": 5,
+          "seed": 0
+        },
+        "baseline_name": "g0_baseline",
+        "notes": ""
+      },
+      "config_hash": "ff427c6c804d38f61584eb3f4ccf9f63662f11c266ee8f5a5e8089d37a985230",
+      "eval_before_loss": 3.7179328086766636,
+      "eval_after_loss": 3.396268241864484,
+      "eval_after_perplexity": 29.852489654291972,
+      "train_loss_mean": 3.530410242337191,
+      "loss_delta": 0.3216645668121796,
+      "improved_vs_self": true,
+      "improved_vs_baseline": true,
+      "delta_vs_baseline": 0.005438843440325414,
+      "param_count": 2944,
+      "elapsed_seconds": 18.43,
+      "status": "ok"
+    },
+    {
+      "name": "cand_adam",
+      "config": {
+        "name": "cand_adam",
+        "model": {
+          "vocab_size": 39,
+          "d_model": 16,
+          "n_layers": 1,
+          "n_heads": 2,
+          "d_ff": 32,
+          "max_seq_len": 8,
+          "dropout": 0.0,
+          "positional": "learned",
+          "norm": "pre_ln",
+          "activation": "relu",
+          "tie_embeddings": true,
+          "seed": 0
+        },
+        "data": {
+          "dataset": "tiny_shakespeare_sample",
+          "train_fraction": 0.8,
+          "seq_len": 8,
+          "stride": 8,
+          "seed": 0
+        },
+        "train": {
+          "steps": 20,
+          "batch_size": 2,
+          "lr": 0.01,
+          "weight_decay": 0.0,
+          "grad_clip": 1.0,
+          "log_every": 10,
+          "eval_every": 20,
+          "seed": 0,
+          "optimizer": "adam"
+        },
+        "evaluation": {
+          "max_batches": 5,
+          "seed": 0
+        },
+        "baseline_name": "g0_baseline",
+        "notes": ""
+      },
+      "config_hash": "ead643e901c13ee756f0f5a1cda4f50dbb7b767a5646696af9ded6c7aa5632f1",
+      "eval_before_loss": 3.714796432607649,
+      "eval_after_loss": 3.1985249951155788,
+      "eval_after_perplexity": 24.49637126909485,
+      "train_loss_mean": 3.228626094871114,
+      "loss_delta": 0.5162714374920703,
+      "improved_vs_self": true,
+      "improved_vs_baseline": true,
+      "delta_vs_baseline": 0.20318209018923072,
+      "param_count": 2944,
+      "elapsed_seconds": 64.629,
+      "status": "ok"
+    }
+  ],
+  "decision": {
+    "winner": "cand_adam",
+    "winner_beats_baseline": true,
+    "baseline_val_loss": 3.4017070853048095,
+    "winner_val_loss": 3.1985249951155788,
+    "margin": 0.20318209018923072,
+    "note": "Winner selected on same holdout val split used for evaluation; this is a small-scale pilot result, not a general claim. A separate unseen holdout and multi-seed replication are required for promotion."
+  },
+  "controls": {
+    "equal_steps": 20,
+    "equal_batch_size": 2,
+    "equal_seq_len": 8,
+    "same_dataset": "tiny_shakespeare_sample",
+    "same_init_seed": 0,
+    "same_train_seed": 0,
+    "frozen_baseline": true
+  },
+  "limitations": [
+    "CPU-only scalar-autograd; tiny model and tiny corpus.",
+    "Single seed; no confidence intervals across seeds.",
+    "Validation split used for selection is not an independent final test set.",
+    "No large-scale benchmark; results demonstrate pipeline function and local improvement signal only.",
+    "Not a frontier model; not AGI; not evidence of RSI beyond this narrow experiment."
+  ]
+}

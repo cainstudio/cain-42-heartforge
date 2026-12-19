@@ -1,0 +1,116 @@
+{
+  "run_name": "g0_baseline",
+  "config": {
+    "name": "g0_baseline",
+    "model": {
+      "vocab_size": 39,
+      "d_model": 16,
+      "n_layers": 1,
+      "n_heads": 2,
+      "d_ff": 32,
+      "max_seq_len": 8,
+      "dropout": 0.0,
+      "positional": "learned",
+      "norm": "pre_ln",
+      "activation": "relu",
+      "tie_embeddings": true,
+      "seed": 0
+    },
+    "data": {
+      "dataset": "tiny_shakespeare_sample",
+      "train_fraction": 0.7,
+      "val_fraction": 0.15,
+      "seq_len": 8,
+      "stride": 8,
+      "seed": 0
+    },
+    "train": {
+      "steps": 30,
+      "batch_size": 2,
+      "lr": 0.05,
+      "weight_decay": 0.0,
+      "grad_clip": 1.0,
+      "log_every": 10,
+      "eval_every": 20,
+      "seed": 0,
+      "optimizer": "sgd"
+    },
+    "evaluation": {
+      "max_batches": 5,
+      "seed": 0
+    },
+    "baseline_name": "g0_baseline",
+    "notes": "Frozen baseline: 1-layer tiny transformer, SGD."
+  },
+  "config_hash": "f6d21b5923b162c7ab29116ff0efb55c8548bbffe7be4434925bd07440259bfb",
+  "model_param_count": 2944,
+  "model_param_count_estimate": 2896,
+  "data_meta": {
+    "dataset": "tiny_shakespeare_sample",
+    "n_chars": 550,
+    "vocab_size": 39,
+    "train_tokens": 385,
+    "val_tokens": 82,
+    "test_tokens": 83,
+    "train_seqs": 47,
+    "val_seqs": 10,
+    "test_seqs": 10,
+    "seq_len": 8,
+    "stride": 8,
+    "seed": 0,
+    "split": "train/val_select/test_final"
+  },
+  "steps_completed": 30,
+  "elapsed_seconds": 34.951,
+  "tokens_per_second_estimate": 13.734,
+  "eval_before": {
+    "loss": 3.664726655431946,
+    "perplexity": 39.045461839380664,
+    "n_batches": 5,
+    "n_sequences": 10,
+    "n_tokens": 80
+  },
+  "eval_after": {
+    "loss": 3.184602937726158,
+    "perplexity": 24.15769439219456,
+    "n_batches": 5,
+    "n_sequences": 10,
+    "n_tokens": 80
+  },
+  "test_before": {
+    "loss": 3.690385270557667,
+    "perplexity": 40.060278030183795,
+    "n_batches": 5,
+    "n_sequences": 10,
+    "n_tokens": 80
+  },
+  "test_after": {
+    "loss": 3.2935547681921116,
+    "perplexity": 26.938453613218417,
+    "n_batches": 5,
+    "n_sequences": 10,
+    "n_tokens": 80
+  },
+  "eval_train_after": {
+    "loss": 3.1386369920303343,
+    "perplexity": 23.072397555391216,
+    "n_batches": 5,
+    "n_sequences": 10,
+    "n_tokens": 80
+  },
+  "train_loss_first": 3.551370258344166,
+  "train_loss_last": 3.17507993615801,
+  "train_loss_mean": 3.432977137403826,
+  "grad_norm_mean": 1.7578705986515308,
+  "grad_norm_max": 2.214394029569524,
+  "improved": true,
+  "loss_delta": 0.480123717705788,
+  "test_improved": true,
+  "test_loss_delta": 0.3968305023655554,
+  "sample": "To spcDeboNehteMoiDtwrtOotmd chtwesDpg\nmbpl",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "cpu_only": true
+  }
+}
