@@ -1,0 +1,70 @@
+{
+  "experiment": "crypton_toy_spn_v1",
+  "target": "self-defined 16-bit toy SPN (authorized educational target, NOT real cipher)",
+  "timestamp_unix": 1797647204.2239225,
+  "elapsed_seconds": 0.554,
+  "rounds": 4,
+  "roundtrip_ok": true,
+  "vectors": [
+    {
+      "key": "0x1234",
+      "pt": "0xabcd",
+      "ct": "0x6ff0",
+      "roundtrip_ok": true
+    },
+    {
+      "key": "0x0",
+      "pt": "0x0",
+      "ct": "0xe490",
+      "roundtrip_ok": true
+    },
+    {
+      "key": "0xffff",
+      "pt": "0x1234",
+      "ct": "0x638d",
+      "roundtrip_ok": true
+    },
+    {
+      "key": "0x5a5a",
+      "pt": "0x1111",
+      "ct": "0x8c47",
+      "roundtrip_ok": true
+    }
+  ],
+  "ddt_max_nontrivial": {
+    "dx": 1,
+    "dy": 3,
+    "count": 4,
+    "bias_fraction": 0.25
+  },
+  "lat_max_nontrivial": {
+    "a": 1,
+    "b": 5,
+    "bias": -4,
+    "bias_fraction": -0.25
+  },
+  "exhaustive_16bit_key_search": {
+    "target_key": "0x3a7c",
+    "plaintext": "0xbeef",
+    "ciphertext": "0x13fd",
+    "found_key": "0x3a7c",
+    "guesses": 14973,
+    "ok": true,
+    "note": "Trivial by design (16-bit key space). Demonstrates authorized toy-key recovery workflow only; not a real cryptanalytic break."
+  },
+  "differential_observation_demo": {
+    "input_diff": "0xb",
+    "output_mask": "0xf",
+    "samples": 2000,
+    "most_common_output_diff_under_mask": "0x6",
+    "count": 180,
+    "note": "Observational demo on own toy cipher; not a full differential key-recovery attack."
+  },
+  "limitations": [
+    "Toy 16-bit SPN only; no real-world cipher targeted or broken.",
+    "Exhaustive search is trivial for 16-bit key; included only as authorized workflow demo.",
+    "No formal proof of security/insecurity beyond observed properties.",
+    "No independent replication."
+  ],
+  "status": "PASS_TOY_DEMO"
+}
