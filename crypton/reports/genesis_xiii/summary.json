@@ -1,0 +1,113 @@
+{
+  "baseline": {
+    "n": 60,
+    "true_key_success_count": 6,
+    "true_key_success_rate": 0.1,
+    "oracle_match_count": 9,
+    "oracle_match_rate": 0.15,
+    "false_positive_count": 3,
+    "false_positive_rate": 0.05,
+    "failure_count": 51,
+    "failure_rate": 0.85
+  },
+  "frozen": {
+    "n": 180,
+    "true_key_success_count": 12,
+    "true_key_success_rate": 0.06666666666666667,
+    "oracle_match_count": 37,
+    "oracle_match_rate": 0.20555555555555555,
+    "false_positive_count": 25,
+    "false_positive_rate": 0.1388888888888889,
+    "failure_count": 143,
+    "failure_rate": 0.7944444444444444
+  },
+  "evolving": {
+    "n": 180,
+    "true_key_success_count": 16,
+    "true_key_success_rate": 0.08888888888888889,
+    "oracle_match_count": 38,
+    "oracle_match_rate": 0.2111111111111111,
+    "false_positive_count": 22,
+    "false_positive_rate": 0.12222222222222222,
+    "failure_count": 142,
+    "failure_rate": 0.7888888888888889
+  },
+  "generations": [
+    {
+      "generation": 1,
+      "selection": {
+        "selected": [
+          "cand_random_refine"
+        ],
+        "reasons": {
+          "cand_random_refine": "eligible (PROPOSED)"
+        },
+        "excluded": []
+      },
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 3,
+        "true_key_success_rate": 0.05,
+        "oracle_match_count": 14,
+        "oracle_match_rate": 0.23333333333333334,
+        "false_positive_count": 11,
+        "false_positive_rate": 0.18333333333333332,
+        "failure_count": 46,
+        "failure_rate": 0.7666666666666667
+      },
+      "decision": "REJECT",
+      "verifier_ok": true
+    },
+    {
+      "generation": 2,
+      "selection": {
+        "selected": [],
+        "reasons": {
+          "cand_random_refine": "excluded: rejected/superseded"
+        },
+        "excluded": [
+          "cand_random_refine"
+        ]
+      },
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 8,
+        "true_key_success_rate": 0.13333333333333333,
+        "oracle_match_count": 12,
+        "oracle_match_rate": 0.2,
+        "false_positive_count": 4,
+        "false_positive_rate": 0.06666666666666667,
+        "failure_count": 48,
+        "failure_rate": 0.8
+      },
+      "decision": "BLOCKED",
+      "verifier_ok": true
+    },
+    {
+      "generation": 3,
+      "selection": {
+        "selected": [],
+        "reasons": {
+          "cand_random_refine": "excluded: rejected/superseded"
+        },
+        "excluded": [
+          "cand_random_refine"
+        ]
+      },
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 5,
+        "true_key_success_rate": 0.08333333333333333,
+        "oracle_match_count": 12,
+        "oracle_match_rate": 0.2,
+        "false_positive_count": 7,
+        "false_positive_rate": 0.11666666666666667,
+        "failure_count": 48,
+        "failure_rate": 0.8
+      },
+      "decision": "BLOCKED",
+      "verifier_ok": true
+    }
+  ],
+  "note": "Small matched demo with raw records. Same method used (no invention). Not RSI proof."
+}
