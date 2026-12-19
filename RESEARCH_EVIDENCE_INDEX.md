@@ -84,3 +84,9 @@ python3 tests/test_crypton_v3_prereg.py
 - [GITHUB_PUBLICATION_AUDIT.md](GITHUB_PUBLICATION_AUDIT.md)
 - [GITHUB_PUBLICATION_STATUS.json](GITHUB_PUBLICATION_STATUS.json)
 - [GITHUB_PUBLICATION_RUNBOOK.md](GITHUB_PUBLICATION_RUNBOOK.md)
+
+## P. Genesis XVI (DSL synthesis demo)
+- [DSL synthesis report](crypton/reports/dsl_synthesis/REPORT.md)
+- [DSL synthesis summary](crypton/reports/dsl_synthesis/summary.json)
+- [DSL synthesis raw records](crypton/reports/dsl_synthesis/raw_records.jsonl)
+- [DSL synthesis code](crypton/dsl_synthesis.py)
