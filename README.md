@@ -45,6 +45,19 @@ A result is reportable only with: config hash, code revision, dataset/split iden
 - Audit: `reports/SYSTEM_AUDIT_2026-12-19.md`
 - Frontier research snapshot: `frontier_research/FRONTIER_RESEARCH_2026-12-19.md`
 
+
+## Research Evidence (Public Index)
+
+**Primary experimental evidence is on branch [`research/crypton-genesis-vii`](https://github.com/cainstudio/cain-42-heartforge/tree/research/crypton-genesis-vii)** (default `main` is not synchronized with the research branch).
+
+- [Research Evidence Index (branch)](https://github.com/cainstudio/cain-42-heartforge/blob/research/crypton-genesis-vii/RESEARCH_EVIDENCE_INDEX.md)
+- [Genesis XI Final Report](https://github.com/cainstudio/cain-42-heartforge/blob/research/crypton-genesis-vii/GENESIS_XI_FINAL_REPORT.md)
+- [Genesis XII Forensic Audit](https://github.com/cainstudio/cain-42-heartforge/blob/research/crypton-genesis-vii/GENESIS_XII_INDEPENDENT_FORENSIC_AUDIT.md)
+- [Metric Reconciliation (16% vs 12%)](https://github.com/cainstudio/cain-42-heartforge/blob/research/crypton-genesis-vii/GENESIS_XI_METRIC_RECONCILIATION.md)
+- [Publication Status](https://github.com/cainstudio/cain-42-heartforge/blob/research/crypton-genesis-vii/GITHUB_PUBLICATION_STATUS.json)
+
+All claims are evidence-labeled. Negative/failed results are preserved.
+
 ## Status
 
 See `status.json` and `ACCEPTANCE_MATRIX.md`.
