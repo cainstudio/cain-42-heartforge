@@ -33,12 +33,18 @@
     "controlled_experimental_results": "TESTED",
     "independent_replication": "NOT_COMPLETED",
     "security_remediation": "NOT_APPLICABLE_NO_PRODUCTION_FINDING",
-    "github_publication": "PENDING_REMOTE_VERIFICATION"
+    "github_publication": "VERIFIED_REMOTE_BRANCH"
   },
   "evidence": {
     "summary": "reports/crypton_genesis/summary.json",
     "manifest": "reports/crypton_genesis/evidence_manifest_sha256.json",
     "manifest_verification": "reports/crypton_genesis/manifest_verification.json"
+  },
+  "publication": {
+    "remote": "https://github.com/cainstudio/cain-42-heartforge.git",
+    "branch": "research/crypton-genesis",
+    "commit": "ec79dfa74f181d9db5ae27776f3e32f19855ab56",
+    "remote_verified": true
   },
   "safety": {
     "authorized_targets_only": true,
