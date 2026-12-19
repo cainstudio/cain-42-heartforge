@@ -1,0 +1,44 @@
+{
+  "project": "CAIN-42 HEARTFORGE",
+  "date": "2026-12-19",
+  "agi": "NOT_ESTABLISHED",
+  "rsi": "EXPERIMENTAL",
+  "full_rsi": "NOT_ESTABLISHED",
+  "current_generation_target": "G1_research_infrastructure_baseline",
+  "independent_external_replications": 0,
+  "environment": {
+    "python": "3.14.4",
+    "platform": "linux-x86_64",
+    "gpu": null,
+    "cpu_cores": 6,
+    "ram_gib": 15,
+    "ml_packages_installed": []
+  },
+  "components": {
+    "system_audit": "IMPLEMENTED",
+    "frontier_research_kb": "IMPLEMENTED",
+    "tiny_transformer_baseline": "IMPLEMENTED",
+    "training_loop": "IMPLEMENTED",
+    "char_data_engine_3way_split": "IMPLEMENTED",
+    "controlled_experiment_loop": "IMPLEMENTED",
+    "program_invention_v2_ast": "IMPLEMENTED",
+    "evidence_manifest_sha256": "IMPLEMENTED",
+    "offline_evidence_verifier": "IMPLEMENTED",
+    "smoke_tests": "TESTED",
+    "baseline_training_run": "RUN_PENDING_OR_LOCAL",
+    "multi_seed_promotion_gate": "NOT_COMPLETED",
+    "pytorch_backend": "NOT_COMPLETED",
+    "bpe_tokenizer": "NOT_COMPLETED",
+    "real_dataset_pipeline": "NOT_COMPLETED",
+    "moe_ssm_hybrid_candidates": "NOT_COMPLETED",
+    "reasoning_benchmark_suite": "NOT_COMPLETED",
+    "github_publication": "NOT_COMPLETED"
+  },
+  "constraints": [
+    "No GPU detected",
+    "No torch/numpy/transformers installed",
+    "Tiny synthetic/char corpora only",
+    "Single-machine local evidence only",
+    "No independent external replication"
+  ]
+}
