@@ -1,0 +1,357 @@
+{
+  "experiment": "CRYPTON_CAUSAL_ABLATION_V1",
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "budget": 2048,
+  "aggregate": {
+    "ddt_ranking_no_refinement": {
+      "true_key_mean": 0.05,
+      "true_key_per_seed": [
+        0.05,
+        0.05,
+        0.0,
+        0.1,
+        0.05
+      ],
+      "oracle_mean": 0.06999999999999999,
+      "fp_mean": 0.02
+    },
+    "random_ranking_no_refinement": {
+      "true_key_mean": 0.030000000000000006,
+      "true_key_per_seed": [
+        0.05,
+        0.0,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "oracle_mean": 0.07,
+      "fp_mean": 0.04
+    },
+    "local_refinement_only_random_seeds": {
+      "true_key_mean": 0.1,
+      "true_key_per_seed": [
+        0.1,
+        0.0,
+        0.15,
+        0.1,
+        0.15
+      ],
+      "oracle_mean": 0.22999999999999998,
+      "fp_mean": 0.13
+    },
+    "random_ranking_plus_refinement": {
+      "true_key_mean": 0.12000000000000002,
+      "true_key_per_seed": [
+        0.2,
+        0.1,
+        0.05,
+        0.2,
+        0.05
+      ],
+      "oracle_mean": 0.2,
+      "fp_mean": 0.08
+    },
+    "ddt_ranking_plus_refinement": {
+      "true_key_mean": 0.13,
+      "true_key_per_seed": [
+        0.15,
+        0.15,
+        0.05,
+        0.15,
+        0.15
+      ],
+      "oracle_mean": 0.24,
+      "fp_mean": 0.11000000000000001
+    },
+    "beam_ddt_reference": {
+      "true_key_mean": 0.12,
+      "true_key_per_seed": [
+        0.1,
+        0.1,
+        0.1,
+        0.15,
+        0.15
+      ],
+      "oracle_mean": 0.24,
+      "fp_mean": 0.12
+    }
+  },
+  "runs": [
+    {
+      "seed": 10,
+      "budget": 2048,
+      "methods": {
+        "ddt_ranking_no_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.05,
+          "false_positive_rate": 0.0,
+          "failure_rate": 0.95,
+          "mean_guesses": 1949.25,
+          "n": 20
+        },
+        "random_ranking_no_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.1,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.9,
+          "mean_guesses": 1942.5,
+          "n": 20
+        },
+        "local_refinement_only_random_seeds": {
+          "true_key_success_rate": 0.1,
+          "oracle_match_rate": 0.25,
+          "false_positive_rate": 0.15,
+          "failure_rate": 0.75,
+          "mean_guesses": 1683.25,
+          "n": 20
+        },
+        "random_ranking_plus_refinement": {
+          "true_key_success_rate": 0.2,
+          "oracle_match_rate": 0.4,
+          "false_positive_rate": 0.2,
+          "failure_rate": 0.6,
+          "mean_guesses": 1553.2,
+          "n": 20
+        },
+        "ddt_ranking_plus_refinement": {
+          "true_key_success_rate": 0.15,
+          "oracle_match_rate": 0.35,
+          "false_positive_rate": 0.2,
+          "failure_rate": 0.65,
+          "mean_guesses": 1628.45,
+          "n": 20
+        },
+        "beam_ddt_reference": {
+          "true_key_success_rate": 0.1,
+          "oracle_match_rate": 0.35,
+          "false_positive_rate": 0.25,
+          "failure_rate": 0.65,
+          "mean_guesses": 1606.4,
+          "n": 20
+        }
+      }
+    },
+    {
+      "seed": 11,
+      "budget": 2048,
+      "methods": {
+        "ddt_ranking_no_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.1,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.9,
+          "mean_guesses": 1908.85,
+          "n": 20
+        },
+        "random_ranking_no_refinement": {
+          "true_key_success_rate": 0.0,
+          "oracle_match_rate": 0.0,
+          "false_positive_rate": 0.0,
+          "failure_rate": 1.0,
+          "mean_guesses": 2048.0,
+          "n": 20
+        },
+        "local_refinement_only_random_seeds": {
+          "true_key_success_rate": 0.0,
+          "oracle_match_rate": 0.05,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.95,
+          "mean_guesses": 1973.05,
+          "n": 20
+        },
+        "random_ranking_plus_refinement": {
+          "true_key_success_rate": 0.1,
+          "oracle_match_rate": 0.15,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.85,
+          "mean_guesses": 1943.95,
+          "n": 20
+        },
+        "ddt_ranking_plus_refinement": {
+          "true_key_success_rate": 0.15,
+          "oracle_match_rate": 0.25,
+          "false_positive_rate": 0.1,
+          "failure_rate": 0.75,
+          "mean_guesses": 1800.6,
+          "n": 20
+        },
+        "beam_ddt_reference": {
+          "true_key_success_rate": 0.1,
+          "oracle_match_rate": 0.15,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.85,
+          "mean_guesses": 1828.8,
+          "n": 20
+        }
+      }
+    },
+    {
+      "seed": 12,
+      "budget": 2048,
+      "methods": {
+        "ddt_ranking_no_refinement": {
+          "true_key_success_rate": 0.0,
+          "oracle_match_rate": 0.0,
+          "false_positive_rate": 0.0,
+          "failure_rate": 1.0,
+          "mean_guesses": 2048.0,
+          "n": 20
+        },
+        "random_ranking_no_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.05,
+          "false_positive_rate": 0.0,
+          "failure_rate": 0.95,
+          "mean_guesses": 2044.2,
+          "n": 20
+        },
+        "local_refinement_only_random_seeds": {
+          "true_key_success_rate": 0.15,
+          "oracle_match_rate": 0.3,
+          "false_positive_rate": 0.15,
+          "failure_rate": 0.7,
+          "mean_guesses": 1721.15,
+          "n": 20
+        },
+        "random_ranking_plus_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.1,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.9,
+          "mean_guesses": 2005.25,
+          "n": 20
+        },
+        "ddt_ranking_plus_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.1,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.9,
+          "mean_guesses": 1904.1,
+          "n": 20
+        },
+        "beam_ddt_reference": {
+          "true_key_success_rate": 0.1,
+          "oracle_match_rate": 0.15,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.85,
+          "mean_guesses": 1948.95,
+          "n": 20
+        }
+      }
+    },
+    {
+      "seed": 13,
+      "budget": 2048,
+      "methods": {
+        "ddt_ranking_no_refinement": {
+          "true_key_success_rate": 0.1,
+          "oracle_match_rate": 0.15,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.85,
+          "mean_guesses": 1868.35,
+          "n": 20
+        },
+        "random_ranking_no_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.1,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.9,
+          "mean_guesses": 1928.25,
+          "n": 20
+        },
+        "local_refinement_only_random_seeds": {
+          "true_key_success_rate": 0.1,
+          "oracle_match_rate": 0.35,
+          "false_positive_rate": 0.25,
+          "failure_rate": 0.65,
+          "mean_guesses": 1815.55,
+          "n": 20
+        },
+        "random_ranking_plus_refinement": {
+          "true_key_success_rate": 0.2,
+          "oracle_match_rate": 0.25,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.75,
+          "mean_guesses": 1708.55,
+          "n": 20
+        },
+        "ddt_ranking_plus_refinement": {
+          "true_key_success_rate": 0.15,
+          "oracle_match_rate": 0.3,
+          "false_positive_rate": 0.15,
+          "failure_rate": 0.7,
+          "mean_guesses": 1802.25,
+          "n": 20
+        },
+        "beam_ddt_reference": {
+          "true_key_success_rate": 0.15,
+          "oracle_match_rate": 0.25,
+          "false_positive_rate": 0.1,
+          "failure_rate": 0.75,
+          "mean_guesses": 1799.6,
+          "n": 20
+        }
+      }
+    },
+    {
+      "seed": 14,
+      "budget": 2048,
+      "methods": {
+        "ddt_ranking_no_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.05,
+          "false_positive_rate": 0.0,
+          "failure_rate": 0.95,
+          "mean_guesses": 1976.7,
+          "n": 20
+        },
+        "random_ranking_no_refinement": {
+          "true_key_success_rate": 0.0,
+          "oracle_match_rate": 0.1,
+          "false_positive_rate": 0.1,
+          "failure_rate": 0.9,
+          "mean_guesses": 1917.7,
+          "n": 20
+        },
+        "local_refinement_only_random_seeds": {
+          "true_key_success_rate": 0.15,
+          "oracle_match_rate": 0.2,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.8,
+          "mean_guesses": 1824.95,
+          "n": 20
+        },
+        "random_ranking_plus_refinement": {
+          "true_key_success_rate": 0.05,
+          "oracle_match_rate": 0.1,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.9,
+          "mean_guesses": 1953.4,
+          "n": 20
+        },
+        "ddt_ranking_plus_refinement": {
+          "true_key_success_rate": 0.15,
+          "oracle_match_rate": 0.2,
+          "false_positive_rate": 0.05,
+          "failure_rate": 0.8,
+          "mean_guesses": 1842.5,
+          "n": 20
+        },
+        "beam_ddt_reference": {
+          "true_key_success_rate": 0.15,
+          "oracle_match_rate": 0.3,
+          "false_positive_rate": 0.15,
+          "failure_rate": 0.7,
+          "mean_guesses": 1702.6,
+          "n": 20
+        }
+      }
+    }
+  ]
+}

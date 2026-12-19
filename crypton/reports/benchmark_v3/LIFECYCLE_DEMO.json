@@ -1,0 +1,61 @@
+{
+  "lifecycle": "PROPOSE->EXPERIMENT->EVALUATE->VERIFY->PROMOTE/REJECT->INHERIT->SELECT_NEXT",
+  "selection_before": {
+    "selected": [
+      "S-G3-rfls-proposed",
+      "S-G1-beam-ddt"
+    ],
+    "reasons": {
+      "S-G1-beam-ddt": "eligible (EXPERIMENTAL)",
+      "S-G3-rfls-proposed": "eligible (PROPOSED)"
+    },
+    "excluded": [
+      "S-G1-ddt-guided",
+      "S-G2-diversity-beam"
+    ]
+  },
+  "evidence": {
+    "manifest_verified": true,
+    "tests_passed": true,
+    "equal_compute": true,
+    "primary_metric": 0.13,
+    "baseline_primary_metric": 0.12,
+    "seeds": 5,
+    "per_seed_direction": 3,
+    "min_improvement": 0.1,
+    "independent_verifier_ok": true,
+    "metric_type": "TRUE_KEY_SUCCESS",
+    "ref": "crypton/reports/benchmark_v3/CAUSAL_ABLATION.json"
+  },
+  "decision": {
+    "strategy_id": "S-G3-rfls-proposed",
+    "decision": "INCONCLUSIVE",
+    "reason": "insufficient directional evidence",
+    "improvement": 0.010000000000000009
+  },
+  "verification": {
+    "ok": true,
+    "expected": "INCONCLUSIVE",
+    "got": "INCONCLUSIVE",
+    "reasons": []
+  },
+  "applied": {
+    "applied": true,
+    "strategy_id": "S-G3-rfls-proposed",
+    "new_status": "INCONCLUSIVE"
+  },
+  "selection_after": {
+    "selected": [
+      "S-G1-beam-ddt",
+      "S-G3-rfls-proposed"
+    ],
+    "reasons": {
+      "S-G1-beam-ddt": "eligible (EXPERIMENTAL)",
+      "S-G3-rfls-proposed": "eligible (INCONCLUSIVE)"
+    },
+    "excluded": [
+      "S-G1-ddt-guided",
+      "S-G2-diversity-beam"
+    ]
+  }
+}

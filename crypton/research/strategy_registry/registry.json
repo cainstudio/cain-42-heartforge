@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_unix": 1797652122,
+  "updated_unix": 1797653371,
   "strategies": [
     {
       "strategy_id": "S-G0-random",
@@ -133,6 +133,28 @@
       "cost": "low-medium",
       "limitations": [
         "toy-only; oracle-match metric includes FP; causal mechanism not isolated"
+      ]
+    },
+    {
+      "strategy_id": "S-G3-rfls-proposed",
+      "generation": "G3",
+      "name": "cand_rfls_refinement_first",
+      "status": "INCONCLUSIVE",
+      "rationale": "Refinement-first local search based on causal ablation (refinement drives gain).",
+      "evidence": {},
+      "cost": "low-medium",
+      "limitations": [
+        "not executed"
+      ],
+      "decision_history": [
+        {
+          "strategy_id": "S-G3-rfls-proposed",
+          "decision": "INCONCLUSIVE",
+          "reason": "insufficient directional evidence",
+          "improvement": 0.010000000000000009,
+          "applied_unix": 1797653371,
+          "verifier_approved": true
+        }
       ]
     }
   ]
