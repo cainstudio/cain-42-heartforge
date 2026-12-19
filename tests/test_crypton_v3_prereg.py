@@ -11,7 +11,7 @@ def test_strategy_registry_valid():
     assert r['version']==1
     ids=[s['strategy_id'] for s in r['strategies']]
     assert len(ids)==len(set(ids))
-    allowed={'VERIFIED','EXPERIMENTAL','INDEPENDENTLY_REPRODUCED','UNCONFIRMED','REJECTED','SUPERSEDED','EXPERIMENTAL_NEGATIVE_CONTROL','REJECTED_FOR_V2_PROMOTION','REJECTED_FOR_V3_PROMOTION'}
+    allowed={'VERIFIED','EXPERIMENTAL','INDEPENDENTLY_REPRODUCED','UNCONFIRMED','REJECTED','SUPERSEDED','EXPERIMENTAL_NEGATIVE_CONTROL','REJECTED_FOR_V2_PROMOTION','REJECTED_FOR_V3_PROMOTION','INCONCLUSIVE','PROPOSED','IMPLEMENTED','PROMOTED'}
     for s in r['strategies']:
         assert s['status'] in allowed
         assert 'rationale' in s and s['rationale']

@@ -48,3 +48,11 @@ A result is reportable only with: config hash, code revision, dataset/split iden
 ## Status
 
 See `status.json` and `ACCEPTANCE_MATRIX.md`.
+
+
+## Research Evidence (Genesis XI)
+
+- [RESEARCH_EVIDENCE_INDEX.md](RESEARCH_EVIDENCE_INDEX.md)
+- [GENESIS_XI_FINAL_REPORT.md](GENESIS_XI_FINAL_REPORT.md)
+- [GENESIS_XI_METRIC_RECONCILIATION.md](GENESIS_XI_METRIC_RECONCILIATION.md)
+- [GENESIS_XI_EVIDENCE_INVENTORY.md](GENESIS_XI_EVIDENCE_INVENTORY.md)
