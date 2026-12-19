@@ -1,54 +1,83 @@
-#!/usr/bin/env python3
-"""Independent offline recalculation for benchmark_v2 result.json.
+"""Independent offline verifier for CRYPTON benchmark_v2 artifacts.
 
-Does not import benchmark_v2.py logic; recomputes aggregates from raw per-instance records.
+Recalculates aggregate metrics from per-instance records (does not import benchmark logic).
+Verifies manifest SHA-256 hashes.
 """
 from __future__ import annotations
 import json, hashlib, math
 from pathlib import Path
 
-def ci95(values):
-    n=len(values); mean=sum(values)/n if n else 0.0
-    if n<=1: return {"mean":mean,"lo":mean,"hi":mean,"n":n}
-    var=sum((x-mean)**2 for x in values)/(n-1); se=math.sqrt(var/n); t=2.262 if n<=10 else 1.96
+def _ci95(values):
+    n=len(values)
+    if n==0: return {"mean":0.0,"lo":0.0,"hi":0.0,"n":0}
+    mean=sum(values)/n
+    if n==1: return {"mean":mean,"lo":mean,"hi":mean,"n":1}
+    var=sum((x-mean)**2 for x in values)/(n-1)
+    se=math.sqrt(var/n)
+    t=2.262 if n<=10 else 1.96
     return {"mean":mean,"lo":mean-t*se,"hi":mean+t*se,"n":n}
 
-def main():
-    root = Path('crypton/reports/benchmark_v2')
-    result = json.loads((root/'result.json').read_text())
-    manifest = json.loads((root/'manifest_sha256.json').read_text())
-    files = manifest.get('files', manifest)  # support nested or flat
-    # manifest check
-    bad=[]; missing=[]
-    for rel, expected in files.items():
-        if not isinstance(expected, str): continue
-        pth=root/rel
-        if not pth.exists(): missing.append(rel); continue
-        got=hashlib.sha256(pth.read_bytes()).hexdigest()
-        if got!=expected: bad.append(rel)
+def verify(report_path: str, manifest_path: str) -> dict:
+    report_p=Path(report_path)
+    manifest_p=Path(manifest_path)
+    report=json.loads(report_p.read_text())
+    manifest=json.loads(manifest_p.read_text())
+    files=manifest.get('files',manifest)
+    # hash check
+    hash_ok=True
+    hash_details={}
+    for name,expected in files.items():
+        if name=='file_count': continue
+        p=manifest_p.parent/name
+        if not p.exists():
+            hash_ok=False; hash_details[name]='MISSING'; continue
+        got=hashlib.sha256(p.read_bytes()).hexdigest()
+        hash_details[name]='OK' if got==expected else 'MISMATCH'
+        if got!=expected: hash_ok=False
     # recalc
+    recalc={}
+    runs=report.get('runs',[])
+    methods=None
+    for run in runs:
+        ft=run['results']['final_test']
+        if methods is None: methods=list(ft.keys())
+        for m in methods:
+            recs=ft[m]['per_instance']
+            succ=[1.0 if r['ok'] else 0.0 for r in recs]
+            guesses=[float(r['guesses']) for r in recs]
+            fp=[1.0 if r.get('false_positive') else 0.0 for r in recs]
+            recalc.setdefault(m,{'per_seed_success':[],'per_seed_guesses':[],'per_seed_fp':[]})
+            recalc[m]['per_seed_success'].append(sum(succ)/len(succ))
+            recalc[m]['per_seed_guesses'].append(sum(guesses)/len(guesses))
+            recalc[m]['per_seed_fp'].append(sum(fp)/len(fp))
+            # check reported per-run values
     mismatches=[]
-    for m, agg in result['aggregate_final_test'].items():
-        vals=[]
-        for run in result['runs']:
-            per = run['results']['final_test'][m]['per_instance']
-            vals.append(sum(1 for x in per if x['ok'])/len(per))
-        if vals != agg['per_seed_success_rate']:
-            mismatches.append({'method':m,'recalc':vals,'reported':agg['per_seed_success_rate']})
-        # ci
-        rec = ci95(vals)
-        # compare means
-        if abs(rec['mean'] - agg['success_ci95_over_seeds']['mean']) > 1e-9:
-            mismatches.append({'method':m,'kind':'ci_mean_mismatch','recalc':rec,'reported':agg['success_ci95_over_seeds']})
-    out = {
-        "manifest_ok": len(bad)==0 and len(missing)==0,
-        "manifest_bad": bad,
-        "manifest_missing": missing,
-        "recalc_mismatches": mismatches,
-        "status": "PASS" if (len(bad)==0 and len(missing)==0 and len(mismatches)==0) else "FAIL"
+    agg=report.get('aggregate_final_test',{})
+    for m,v in recalc.items():
+        reported=agg.get(m,{})
+        mean=sum(v['per_seed_success'])/len(v['per_seed_success'])
+        if abs(mean - reported.get('final_test_success_rate_mean_over_seeds',-999))>1e-9:
+            mismatches.append(f"{m}:mean")
+        if v['per_seed_success'] != reported.get('per_seed_success_rate'):
+            # allow float formatting
+            if len(v['per_seed_success'])!=len(reported.get('per_seed_success_rate',[])) or any(abs(a-b)>1e-9 for a,b in zip(v['per_seed_success'],reported.get('per_seed_success_rate',[]))):
+                mismatches.append(f"{m}:per_seed")
+        # ci check
+        ci=_ci95(v['per_seed_success'])
+        rep_ci=reported.get('success_ci95_over_seeds',{})
+        for k in ['mean','lo','hi','n']:
+            if abs(ci[k]-rep_ci.get(k,-999))>1e-6:
+                mismatches.append(f"{m}:ci:{k}")
+    return {
+        "hash_ok": hash_ok,
+        "hash_details": hash_details,
+        "recalc_matches_reported": len(mismatches)==0,
+        "mismatches": mismatches,
+        "recalculated": {m:{"mean":sum(v['per_seed_success'])/len(v['per_seed_success']),"per_seed":v['per_seed_success'],"ci95":_ci95(v['per_seed_success'])} for m,v in recalc.items()},
     }
-    print(json.dumps(out, indent=2))
-    return 0 if out['status']=='PASS' else 1
 
 if __name__=='__main__':
-    raise SystemExit(main())
+    base=Path(__file__).resolve().parents[1]/'crypton/reports/benchmark_v2'
+    out=verify(str(base/'result.json'), str(base/'manifest_sha256.json'))
+    print(json.dumps(out, indent=2))
+    raise SystemExit(0 if (out['hash_ok'] and out['recalc_matches_reported']) else 1)
