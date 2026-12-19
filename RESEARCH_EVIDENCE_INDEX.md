@@ -66,3 +66,21 @@ python3 tests/test_crypton_v3_prereg.py
 - Refinement-only vs random-ranking+refinement full ablation with identical beam code.
 - 3-generation frozen-vs-evolving preregistered experiment (equal compute).
 - Separate-domain transfer task (preregistered).
+
+## M. Genesis XII (lifecycle demo, negative improvement)
+- [GENESIS_XII_FINAL_REPORT.md](GENESIS_XII_FINAL_REPORT.md)
+- [GENESIS_XII_PREREGISTRATION.md](GENESIS_XII_PREREGISTRATION.md)
+- [GENESIS_XII_INHERITANCE_AUDIT.md](GENESIS_XII_INHERITANCE_AUDIT.md)
+- [Genesis XII raw results](crypton/reports/genesis_xii/results.json)
+- [GENESIS_XII_INDEPENDENT_FORENSIC_AUDIT.md](GENESIS_XII_INDEPENDENT_FORENSIC_AUDIT.md)
+
+## N. Genesis XIII (audit/bottleneck artifacts, negative result)
+- [GENESIS_XIII_FINAL_REPORT.md](GENESIS_XIII_FINAL_REPORT.md)
+- [GENESIS_XIII_GENESIS_XII_AUDIT.md](GENESIS_XIII_GENESIS_XII_AUDIT.md)
+- [GENESIS_XIII_DISCOVERY_BOTTLENECK.md](GENESIS_XIII_DISCOVERY_BOTTLENECK.md)
+- [Genesis XIII raw results](crypton/reports/genesis_xiii/results.json)
+
+## O. Publication
+- [GITHUB_PUBLICATION_AUDIT.md](GITHUB_PUBLICATION_AUDIT.md)
+- [GITHUB_PUBLICATION_STATUS.json](GITHUB_PUBLICATION_STATUS.json)
+- [GITHUB_PUBLICATION_RUNBOOK.md](GITHUB_PUBLICATION_RUNBOOK.md)

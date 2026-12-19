@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-12-19T04:38:25.425876+00:00",
+  "repository": "https://github.com/cainstudio/cain-42-heartforge.git",
+  "directory": "/tmp/opencode/heartforge",
+  "branch": "research/crypton-genesis-vii",
+  "local_head": "3143a371a0e80496d24569aedfd26dd70638b293",
+  "remote_head": "3143a371a0e80496d24569aedfd26dd70638b293",
+  "match": true,
+  "remote_default_branch": "main",
+  "repo_public": true,
+  "branch_visible_http_200": true,
+  "claimed_commits_verified": {
+    "134d875fc51ac741e84dca3810c20018f337c278": true,
+    "2645cf09f44d00ffd51615305b84a6fc241150bf": true,
+    "805c281dddf2d53b5aac39f5fa523a65c7da640a": true
+  },
+  "publication_status": "PUBLISHED_VERIFIED"
+}
