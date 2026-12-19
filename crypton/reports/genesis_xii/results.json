@@ -1,0 +1,316 @@
+{
+  "experiment": "GENESIS_XII_THREE_GENERATION",
+  "preregistered": true,
+  "metric": "TRUE_KEY_SUCCESS",
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "budget": 2048,
+  "criteria": {
+    "min_improvement": 0.05,
+    "min_seeds_direction": 4,
+    "min_total_seeds": 5
+  },
+  "baseline": {
+    "method": "beam_ddt_reference",
+    "true_key_per_seed": [
+      0.1,
+      0.1,
+      0.1,
+      0.15,
+      0.15
+    ],
+    "true_key_mean": 0.12
+  },
+  "system_a_frozen": [
+    {
+      "generation": 1,
+      "method": "random_ranking_no_refinement",
+      "result": {
+        "method": "random_ranking_no_refinement",
+        "true_key_per_seed": [
+          0.05,
+          0.0,
+          0.05,
+          0.05,
+          0.0
+        ],
+        "true_key_mean": 0.030000000000000006
+      },
+      "selection": "FIXED_NO_INHERITANCE"
+    },
+    {
+      "generation": 2,
+      "method": "ddt_ranking_no_refinement",
+      "result": {
+        "method": "ddt_ranking_no_refinement",
+        "true_key_per_seed": [
+          0.05,
+          0.05,
+          0.0,
+          0.1,
+          0.05
+        ],
+        "true_key_mean": 0.05
+      },
+      "selection": "FIXED_NO_INHERITANCE"
+    }
+  ],
+  "system_b_evolving": [
+    {
+      "generation": 1,
+      "chosen": "cand_ddt_no_refine",
+      "method": "ddt_ranking_no_refinement",
+      "selection": {
+        "selected": [
+          "cand_ddt_no_refine"
+        ],
+        "reasons": {
+          "cand_ddt_no_refine": "eligible (PROPOSED)",
+          "cand_random_no_refine": "eligible (PROPOSED)",
+          "cand_refine_only": "eligible (PROPOSED)",
+          "cand_random_plus_refine": "eligible (PROPOSED)",
+          "cand_ddt_plus_refine": "eligible (PROPOSED)"
+        },
+        "excluded": []
+      },
+      "result": {
+        "method": "ddt_ranking_no_refinement",
+        "true_key_per_seed": [
+          0.05,
+          0.05,
+          0.0,
+          0.1,
+          0.05
+        ],
+        "true_key_mean": 0.05
+      },
+      "evidence": {
+        "manifest_verified": true,
+        "tests_passed": true,
+        "equal_compute": true,
+        "primary_metric": 0.05,
+        "baseline_primary_metric": 0.12,
+        "seeds": 5,
+        "per_seed_direction": 0,
+        "min_improvement": 0.05,
+        "independent_verifier_ok": true,
+        "metric_type": "TRUE_KEY_SUCCESS",
+        "ref": "crypton/reports/benchmark_v3/CAUSAL_ABLATION.json"
+      },
+      "decision": {
+        "strategy_id": "cand_ddt_no_refine",
+        "decision": "REJECT",
+        "reason": "fails improvement/direction criteria",
+        "improvement": -0.06999999999999999,
+        "threshold": 0.05
+      },
+      "verification": {
+        "ok": true,
+        "expected": "REJECT",
+        "got": "REJECT",
+        "reasons": []
+      },
+      "applied": {
+        "applied": true,
+        "strategy_id": "cand_ddt_no_refine",
+        "new_status": "REJECTED"
+      },
+      "registry_status_after": "REJECTED"
+    },
+    {
+      "generation": 2,
+      "chosen": "cand_random_no_refine",
+      "method": "random_ranking_no_refinement",
+      "selection": {
+        "selected": [
+          "cand_random_no_refine"
+        ],
+        "reasons": {
+          "cand_random_no_refine": "eligible (PROPOSED)",
+          "cand_refine_only": "eligible (PROPOSED)",
+          "cand_random_plus_refine": "eligible (PROPOSED)",
+          "cand_ddt_plus_refine": "eligible (PROPOSED)"
+        },
+        "excluded": []
+      },
+      "result": {
+        "method": "random_ranking_no_refinement",
+        "true_key_per_seed": [
+          0.05,
+          0.0,
+          0.05,
+          0.05,
+          0.0
+        ],
+        "true_key_mean": 0.030000000000000006
+      },
+      "evidence": {
+        "manifest_verified": true,
+        "tests_passed": true,
+        "equal_compute": true,
+        "primary_metric": 0.030000000000000006,
+        "baseline_primary_metric": 0.12,
+        "seeds": 5,
+        "per_seed_direction": 0,
+        "min_improvement": 0.05,
+        "independent_verifier_ok": true,
+        "metric_type": "TRUE_KEY_SUCCESS",
+        "ref": "crypton/reports/benchmark_v3/CAUSAL_ABLATION.json"
+      },
+      "decision": {
+        "strategy_id": "cand_random_no_refine",
+        "decision": "REJECT",
+        "reason": "fails improvement/direction criteria",
+        "improvement": -0.09,
+        "threshold": 0.05
+      },
+      "verification": {
+        "ok": true,
+        "expected": "REJECT",
+        "got": "REJECT",
+        "reasons": []
+      },
+      "applied": {
+        "applied": true,
+        "strategy_id": "cand_random_no_refine",
+        "new_status": "REJECTED"
+      },
+      "registry_status_after": "REJECTED"
+    },
+    {
+      "generation": 3,
+      "chosen": "cand_refine_only",
+      "method": "local_refinement_only_random_seeds",
+      "selection": {
+        "selected": [
+          "cand_refine_only"
+        ],
+        "reasons": {
+          "cand_refine_only": "eligible (PROPOSED)",
+          "cand_random_plus_refine": "eligible (PROPOSED)",
+          "cand_ddt_plus_refine": "eligible (PROPOSED)"
+        },
+        "excluded": []
+      },
+      "result": {
+        "method": "local_refinement_only_random_seeds",
+        "true_key_per_seed": [
+          0.1,
+          0.0,
+          0.15,
+          0.1,
+          0.15
+        ],
+        "true_key_mean": 0.1
+      },
+      "evidence": {
+        "manifest_verified": true,
+        "tests_passed": true,
+        "equal_compute": true,
+        "primary_metric": 0.1,
+        "baseline_primary_metric": 0.12,
+        "seeds": 5,
+        "per_seed_direction": 3,
+        "min_improvement": 0.05,
+        "independent_verifier_ok": true,
+        "metric_type": "TRUE_KEY_SUCCESS",
+        "ref": "crypton/reports/benchmark_v3/CAUSAL_ABLATION.json"
+      },
+      "decision": {
+        "strategy_id": "cand_refine_only",
+        "decision": "REJECT",
+        "reason": "fails improvement/direction criteria",
+        "improvement": -0.01999999999999999,
+        "threshold": 0.05
+      },
+      "verification": {
+        "ok": true,
+        "expected": "REJECT",
+        "got": "REJECT",
+        "reasons": []
+      },
+      "applied": {
+        "applied": true,
+        "strategy_id": "cand_refine_only",
+        "new_status": "REJECTED"
+      },
+      "registry_status_after": "REJECTED"
+    }
+  ],
+  "final_registry": {
+    "strategies": [
+      {
+        "strategy_id": "beam_ddt_reference",
+        "status": "VERIFIED",
+        "generation": "G0",
+        "evidence": {
+          "true_key_mean": 0.12
+        }
+      },
+      {
+        "strategy_id": "cand_ddt_no_refine",
+        "status": "REJECTED",
+        "generation": "G0",
+        "decision_history": [
+          {
+            "strategy_id": "cand_ddt_no_refine",
+            "decision": "REJECT",
+            "reason": "fails improvement/direction criteria",
+            "improvement": -0.06999999999999999,
+            "threshold": 0.05,
+            "applied_unix": 1797654014,
+            "verifier_approved": true
+          }
+        ]
+      },
+      {
+        "strategy_id": "cand_random_no_refine",
+        "status": "REJECTED",
+        "generation": "G0",
+        "decision_history": [
+          {
+            "strategy_id": "cand_random_no_refine",
+            "decision": "REJECT",
+            "reason": "fails improvement/direction criteria",
+            "improvement": -0.09,
+            "threshold": 0.05,
+            "applied_unix": 1797654029,
+            "verifier_approved": true
+          }
+        ]
+      },
+      {
+        "strategy_id": "cand_refine_only",
+        "status": "REJECTED",
+        "generation": "G0",
+        "decision_history": [
+          {
+            "strategy_id": "cand_refine_only",
+            "decision": "REJECT",
+            "reason": "fails improvement/direction criteria",
+            "improvement": -0.01999999999999999,
+            "threshold": 0.05,
+            "applied_unix": 1797654045,
+            "verifier_approved": true
+          }
+        ]
+      },
+      {
+        "strategy_id": "cand_random_plus_refine",
+        "status": "PROPOSED",
+        "generation": "G0"
+      },
+      {
+        "strategy_id": "cand_ddt_plus_refine",
+        "status": "PROPOSED",
+        "generation": "G0"
+      }
+    ]
+  },
+  "honest_note": "Toy small-scale demo. No RSI/AGI claim. 3 generations executed but no measurable improvement over frozen baseline was established; evolving system used selector+inheritance mechanics."
+}
