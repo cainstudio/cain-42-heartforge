@@ -1,0 +1,407 @@
+{
+  "experiment": "crypton_toy_cipher_frozen_benchmark_v1",
+  "timestamp_unix": 1797647554.3413918,
+  "elapsed_seconds": 1.5351,
+  "budget_evals_per_case": 1024,
+  "equal_compute_budget": true,
+  "n_cases": 10,
+  "aggregate": {
+    "random_search": {
+      "n": 10,
+      "found_rate": 0.0,
+      "correct_rate": 0.0,
+      "mean_evals": 1024.0
+    },
+    "constraint_guided_search": {
+      "n": 10,
+      "found_rate": 0.1,
+      "correct_rate": 0.1,
+      "mean_evals": 950.3
+    },
+    "negative_control_random_oracle": {
+      "n": 10,
+      "found_rate": 0.0,
+      "correct_rate": 0.0,
+      "mean_evals": 1024.0
+    }
+  },
+  "notes": [
+    "Authorized self-defined toy ciphers only (toy SPN 4 rounds, toy Feistel 4 rounds, 16-bit keys).",
+    "Constraint-guided search is a heuristic local/beam search (no SAT/SMT solver installed); labeled honestly.",
+    "Equal budget = same max key-candidate evaluations per case/method.",
+    "Negative control uses random-oracle outputs; structure-guided method should not outperform random meaningfully.",
+    "Small sample (10 cases) and tiny key space; not a real cryptanalytic result."
+  ],
+  "results": [
+    {
+      "case_id": "spn4_0",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": true,
+        "evals": 287,
+        "best": [
+          2,
+          8
+        ],
+        "correct": true
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "spn4_1",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "spn4_2",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "spn4_3",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "spn4_4",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "spn4_5",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "feist4_0",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          1,
+          4
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "feist4_1",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "feist4_2",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          3
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    },
+    {
+      "case_id": "feist4_3",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key_bits": 16,
+      "random_search": {
+        "method": "random_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "constraint_guided_search": {
+        "method": "constraint_guided_search",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "correct": false
+      },
+      "negative_control": {
+        "method": "constraint_guided_negative_control_random_oracle",
+        "found": false,
+        "evals": 1024,
+        "best": [
+          0,
+          4
+        ],
+        "note": "Negative control: targets are random outputs; success should be near-random.",
+        "correct": false
+      }
+    }
+  ]
+}
