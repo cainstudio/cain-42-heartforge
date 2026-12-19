@@ -1,0 +1,6008 @@
+{
+  "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V3_MULTI_SEED",
+  "config": {
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "budget": 2048,
+    "n_train": 8,
+    "n_val": 6,
+    "n_final": 20,
+    "rounds": 2,
+    "methods": [
+      "baseline_random_budget",
+      "cand_ddt_guided",
+      "cand_beam_ddt",
+      "cand_diversity_beam",
+      "ablation_no_diversity"
+    ]
+  },
+  "runs": [
+    {
+      "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V3",
+      "seed": 10,
+      "budget": 2048,
+      "rounds": 2,
+      "splits": {
+        "train": 8,
+        "validation": 6,
+        "final_test": 20
+      },
+      "selection_rule": "max validation success_rate then min guesses_mean (final_test NOT used)",
+      "selected_by_validation": "ablation_no_diversity",
+      "results": {
+        "train": {
+          "baseline_random_budget": {
+            "success_rate": 0.125,
+            "guesses_mean": 1977.25,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.186195,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2013,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2016,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1702,
+                "found_key": 44573,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2013,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.125,
+            "guesses_mean": 1792.5,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.188536,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 4,
+                "found_key": 65041,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.25,
+            "guesses_mean": 1800.875,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.222852,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1608,
+                "found_key": 41466,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 511,
+                "found_key": 26369,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.25,
+            "guesses_mean": 1684.375,
+            "false_positive_rate": 0.25,
+            "runtime_seconds": 0.265108,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 585,
+                "found_key": 41466,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 602,
+                "found_key": 44573,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.375,
+            "guesses_mean": 1462.125,
+            "false_positive_rate": 0.25,
+            "runtime_seconds": 0.189754,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 590,
+                "found_key": 41466,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 608,
+                "found_key": 44573,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 259,
+                "found_key": 26369,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2019.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.143693,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2023,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.158325,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.179207,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.236439,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.3333333333333333,
+            "guesses_mean": 1562.5,
+            "false_positive_rate": 0.16666666666666666,
+            "runtime_seconds": 0.150317,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 591,
+                "found_key": 6599,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 592,
+                "found_key": 4889,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2015.8,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.478859,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2010,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2010,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2011,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2023,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2011,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2013,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2005,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.05,
+            "guesses_mean": 1958.75,
+            "false_positive_rate": 0.05,
+            "runtime_seconds": 0.509469,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 263,
+                "found_key": 15718,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.35,
+            "guesses_mean": 1757.65,
+            "false_positive_rate": 0.15,
+            "runtime_seconds": 0.539258,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 1653,
+                "found_key": 4031,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1239,
+                "found_key": 37713,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1541,
+                "found_key": 63882,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 749,
+                "found_key": 14070,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 2035,
+                "found_key": 37164,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 771,
+                "found_key": 48809,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 541,
+                "found_key": 28992,
+                "false_positive": true
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.2,
+            "guesses_mean": 1764.7,
+            "false_positive_rate": 0.1,
+            "runtime_seconds": 0.690914,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 741,
+                "found_key": 63882,
+                "false_positive": true
+              },
+              {
+                "ok": true,
+                "guesses": 523,
+                "found_key": 65141,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 556,
+                "found_key": 48809,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 706,
+                "found_key": 28992,
+                "false_positive": true
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.2,
+            "guesses_mean": 1849.15,
+            "false_positive_rate": 0.2,
+            "runtime_seconds": 0.551699,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 691,
+                "found_key": 30787,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 748,
+                "found_key": 63882,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1303,
+                "found_key": 6491,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1473,
+                "found_key": 28992,
+                "false_positive": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V3",
+      "seed": 11,
+      "budget": 2048,
+      "rounds": 2,
+      "splits": {
+        "train": 8,
+        "validation": 6,
+        "final_test": 20
+      },
+      "selection_rule": "max validation success_rate then min guesses_mean (final_test NOT used)",
+      "selected_by_validation": "cand_ddt_guided",
+      "results": {
+        "train": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2018.875,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.190366,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2027,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2016,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2027,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.211071,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.625,
+            "guesses_mean": 1318.75,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.175791,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1527,
+                "found_key": 19676,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1426,
+                "found_key": 53710,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 357,
+                "found_key": 35424,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 544,
+                "found_key": 30440,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 552,
+                "found_key": 18796,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.25,
+            "guesses_mean": 1621.25,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.254799,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 13,
+                "found_key": 35424,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 669,
+                "found_key": 14700,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.375,
+            "guesses_mean": 1754.125,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.211774,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1314,
+                "found_key": 53710,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 677,
+                "found_key": 18796,
+                "false_positive": true
+              },
+              {
+                "ok": true,
+                "guesses": 1802,
+                "found_key": 50350,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2017.3333333333333,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.123097,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2008,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2028,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2009,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.16666666666666666,
+            "guesses_mean": 1952.3333333333333,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.152336,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1474,
+                "found_key": 43741,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.179915,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.236443,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.181128,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "success_rate": 0.1,
+            "guesses_mean": 1868.85,
+            "false_positive_rate": 0.1,
+            "runtime_seconds": 0.441726,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2027,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2010,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2008,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 701,
+                "found_key": 50591,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2027,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2023,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 365,
+                "found_key": 44924,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2009,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.1,
+            "guesses_mean": 1943.5,
+            "false_positive_rate": 0.05,
+            "runtime_seconds": 0.503841,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1775,
+                "found_key": 50278,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 231,
+                "found_key": 51694,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.3,
+            "guesses_mean": 1690.0,
+            "false_positive_rate": 0.1,
+            "runtime_seconds": 0.527039,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 672,
+                "found_key": 12257,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 609,
+                "found_key": 10774,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 609,
+                "found_key": 56356,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1022,
+                "found_key": 4532,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1562,
+                "found_key": 44912,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 654,
+                "found_key": 4021,
+                "false_positive": true
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.2,
+            "guesses_mean": 1766.25,
+            "false_positive_rate": 0.1,
+            "runtime_seconds": 0.691559,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 571,
+                "found_key": 10774,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 570,
+                "found_key": 56356,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 677,
+                "found_key": 5717,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 739,
+                "found_key": 44924,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.1,
+            "guesses_mean": 1955.0,
+            "false_positive_rate": 0.05,
+            "runtime_seconds": 0.584045,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 578,
+                "found_key": 56356,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1658,
+                "found_key": 44818,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V3",
+      "seed": 12,
+      "budget": 2048,
+      "rounds": 2,
+      "splits": {
+        "train": 8,
+        "validation": 6,
+        "final_test": 20
+      },
+      "selection_rule": "max validation success_rate then min guesses_mean (final_test NOT used)",
+      "selected_by_validation": "cand_diversity_beam",
+      "results": {
+        "train": {
+          "baseline_random_budget": {
+            "success_rate": 0.125,
+            "guesses_mean": 1848.625,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.175708,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2009,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 678,
+                "found_key": 48664,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2025,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.125,
+            "guesses_mean": 1997.75,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.204679,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1646,
+                "found_key": 44646,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.375,
+            "guesses_mean": 1439.375,
+            "false_positive_rate": 0.375,
+            "runtime_seconds": 0.182731,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 603,
+                "found_key": 58918,
+                "false_positive": true
+              },
+              {
+                "ok": true,
+                "guesses": 544,
+                "found_key": 6914,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 128,
+                "found_key": 40450,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.25,
+            "guesses_mean": 1760.75,
+            "false_positive_rate": 0.25,
+            "runtime_seconds": 0.275393,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1557,
+                "found_key": 39285,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 241,
+                "found_key": 40450,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.25,
+            "guesses_mean": 1685.75,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.209478,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 560,
+                "found_key": 37670,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 638,
+                "found_key": 39717,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2016.8333333333333,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.145129,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2025,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2016,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2010,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.156702,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.180389,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.3333333333333333,
+            "guesses_mean": 1663.3333333333333,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.197904,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 735,
+                "found_key": 54872,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1053,
+                "found_key": 62999,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.16666666666666666,
+            "guesses_mean": 1886.8333333333333,
+            "false_positive_rate": 0.16666666666666666,
+            "runtime_seconds": 0.171909,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1081,
+                "found_key": 26019,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2017.15,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.474732,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2016,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2013,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2025,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2025,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2006,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2011,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.527062,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.3,
+            "guesses_mean": 1761.55,
+            "false_positive_rate": 0.1,
+            "runtime_seconds": 0.531914,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1280,
+                "found_key": 41774,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 572,
+                "found_key": 54799,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 2037,
+                "found_key": 39772,
+                "false_positive": true
+              },
+              {
+                "ok": true,
+                "guesses": 444,
+                "found_key": 51471,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1211,
+                "found_key": 54135,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1015,
+                "found_key": 27181,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.794557,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.25,
+            "guesses_mean": 1724.25,
+            "false_positive_rate": 0.15,
+            "runtime_seconds": 0.540048,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 564,
+                "found_key": 50479,
+                "false_positive": true
+              },
+              {
+                "ok": true,
+                "guesses": 706,
+                "found_key": 21351,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1273,
+                "found_key": 54799,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 125,
+                "found_key": 39772,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1097,
+                "found_key": 54135,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V3",
+      "seed": 13,
+      "budget": 2048,
+      "rounds": 2,
+      "splits": {
+        "train": 8,
+        "validation": 6,
+        "final_test": 20
+      },
+      "selection_rule": "max validation success_rate then min guesses_mean (final_test NOT used)",
+      "selected_by_validation": "ablation_no_diversity",
+      "results": {
+        "train": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2015.375,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.1943,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2016,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2016,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2016,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2009,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.25,
+            "guesses_mean": 1854.5,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.19777,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 1476,
+                "found_key": 54698,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1072,
+                "found_key": 61866,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.25,
+            "guesses_mean": 1879.625,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.232737,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1065,
+                "found_key": 47642,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1684,
+                "found_key": 61866,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.125,
+            "guesses_mean": 1912.875,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.300016,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 967,
+                "found_key": 41073,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.125,
+            "guesses_mean": 2017.875,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.242148,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 1807,
+                "found_key": 33508,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2015.5,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.118971,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2027,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2013,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2011,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2008,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.16666666666666666,
+            "guesses_mean": 2035.3333333333333,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.129024,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1972,
+                "found_key": 64631,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.16666666666666666,
+            "guesses_mean": 1797.3333333333333,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.165246,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 544,
+                "found_key": 7695,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.23872,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.3333333333333333,
+            "guesses_mean": 1798.8333333333333,
+            "false_positive_rate": 0.16666666666666666,
+            "runtime_seconds": 0.166387,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1097,
+                "found_key": 57317,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1504,
+                "found_key": 61506,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "success_rate": 0.15,
+            "guesses_mean": 1853.2,
+            "false_positive_rate": 0.1,
+            "runtime_seconds": 0.37751,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2006,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2010,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 241,
+                "found_key": 14744,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2023,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2023,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2008,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1336,
+                "found_key": 34920,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2008,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2013,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2015,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2021,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2016,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1227,
+                "found_key": 49184,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.15,
+            "guesses_mean": 1912.8,
+            "false_positive_rate": 0.05,
+            "runtime_seconds": 0.483391,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1594,
+                "found_key": 54835,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 416,
+                "found_key": 34406,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1430,
+                "found_key": 8533,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.3,
+            "guesses_mean": 1771.05,
+            "false_positive_rate": 0.25,
+            "runtime_seconds": 0.537058,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 975,
+                "found_key": 681,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1244,
+                "found_key": 16438,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1332,
+                "found_key": 17633,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 524,
+                "found_key": 55396,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1575,
+                "found_key": 54997,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1099,
+                "found_key": 49760,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.25,
+            "guesses_mean": 1822.55,
+            "false_positive_rate": 0.2,
+            "runtime_seconds": 0.712619,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 727,
+                "found_key": 17251,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1494,
+                "found_key": 17633,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1593,
+                "found_key": 63157,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 837,
+                "found_key": 49760,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1080,
+                "found_key": 26912,
+                "false_positive": true
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.15,
+            "guesses_mean": 1877.45,
+            "false_positive_rate": 0.1,
+            "runtime_seconds": 0.576437,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1243,
+                "found_key": 17251,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 646,
+                "found_key": 63750,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 844,
+                "found_key": 49760,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V3",
+      "seed": 14,
+      "budget": 2048,
+      "rounds": 2,
+      "splits": {
+        "train": 8,
+        "validation": 6,
+        "final_test": 20
+      },
+      "selection_rule": "max validation success_rate then min guesses_mean (final_test NOT used)",
+      "selected_by_validation": "cand_diversity_beam",
+      "results": {
+        "train": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2020.625,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.193954,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2008,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2029,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2023,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2029,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.25,
+            "guesses_mean": 1691.5,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.18288,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1188,
+                "found_key": 42257,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 56,
+                "found_key": 45021,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.25,
+            "guesses_mean": 1664.625,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.205934,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 213,
+                "found_key": 63246,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 816,
+                "found_key": 60303,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.25,
+            "guesses_mean": 1877.125,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.296169,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1627,
+                "found_key": 60303,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1102,
+                "found_key": 57309,
+                "false_positive": true
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.25,
+            "guesses_mean": 1753.125,
+            "false_positive_rate": 0.125,
+            "runtime_seconds": 0.213363,
+            "n": 8,
+            "per_instance": [
+              {
+                "ok": true,
+                "guesses": 94,
+                "found_key": 63246,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1643,
+                "found_key": 60303,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "success_rate": 0.16666666666666666,
+            "guesses_mean": 1832.5,
+            "false_positive_rate": 0.16666666666666666,
+            "runtime_seconds": 0.134295,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2010,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2008,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2022,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 916,
+                "found_key": 38447,
+                "false_positive": true
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.160217,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.180869,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.3333333333333333,
+            "guesses_mean": 1663.1666666666667,
+            "false_positive_rate": 0.16666666666666666,
+            "runtime_seconds": 0.204075,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1108,
+                "found_key": 52783,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 679,
+                "found_key": 38447,
+                "false_positive": true
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.194739,
+            "n": 6,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "success_rate": 0.0,
+            "guesses_mean": 2016.8,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.485942,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2012,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2013,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2005,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2006,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2025,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2017,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2011,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2023,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2018,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2014,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2026,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2019,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2020,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_ddt_guided": {
+            "success_rate": 0.05,
+            "guesses_mean": 1989.3,
+            "false_positive_rate": 0.0,
+            "runtime_seconds": 0.514379,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 874,
+                "found_key": 10001,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_beam_ddt": {
+            "success_rate": 0.3,
+            "guesses_mean": 1676.45,
+            "false_positive_rate": 0.15,
+            "runtime_seconds": 0.45751,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 514,
+                "found_key": 13608,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1241,
+                "found_key": 20664,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1085,
+                "found_key": 45405,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 455,
+                "found_key": 61624,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1018,
+                "found_key": 12170,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 544,
+                "found_key": 23896,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "cand_diversity_beam": {
+            "success_rate": 0.15,
+            "guesses_mean": 1929.2,
+            "false_positive_rate": 0.05,
+            "runtime_seconds": 0.751687,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 1233,
+                "found_key": 20664,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 2023,
+                "found_key": 32109,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 512,
+                "found_key": 12170,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          },
+          "ablation_no_diversity": {
+            "success_rate": 0.25,
+            "guesses_mean": 1679.9,
+            "false_positive_rate": 0.15,
+            "runtime_seconds": 0.52833,
+            "n": 20,
+            "per_instance": [
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 544,
+                "found_key": 13608,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 860,
+                "found_key": 45405,
+                "false_positive": true
+              },
+              {
+                "ok": true,
+                "guesses": 526,
+                "found_key": 32109,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 390,
+                "found_key": 12170,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": true,
+                "guesses": 558,
+                "found_key": 36114,
+                "false_positive": true
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              },
+              {
+                "ok": false,
+                "guesses": 2048,
+                "found_key": null,
+                "false_positive": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "aggregate_final_test": {
+    "baseline_random_budget": {
+      "final_test_success_rate_mean_over_seeds": 0.05,
+      "per_seed_success_rate": [
+        0.0,
+        0.1,
+        0.0,
+        0.15,
+        0.0
+      ],
+      "success_ci95_over_seeds": {
+        "mean": 0.05,
+        "lo": -0.021530720673008735,
+        "hi": 0.12153072067300874,
+        "n": 5
+      },
+      "guesses_mean_over_seeds": 1954.36,
+      "false_positive_rate_mean_over_seeds": 0.04,
+      "runtime_seconds_mean_over_seeds": 0.4517538
+    },
+    "cand_ddt_guided": {
+      "final_test_success_rate_mean_over_seeds": 0.06999999999999999,
+      "per_seed_success_rate": [
+        0.05,
+        0.1,
+        0.0,
+        0.15,
+        0.05
+      ],
+      "success_ci95_over_seeds": {
+        "mean": 0.06999999999999999,
+        "lo": 0.012330089301265598,
+        "hi": 0.1276699106987344,
+        "n": 5
+      },
+      "guesses_mean_over_seeds": 1970.47,
+      "false_positive_rate_mean_over_seeds": 0.030000000000000006,
+      "runtime_seconds_mean_over_seeds": 0.5076284
+    },
+    "cand_beam_ddt": {
+      "final_test_success_rate_mean_over_seeds": 0.30999999999999994,
+      "per_seed_success_rate": [
+        0.35,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "success_ci95_over_seeds": {
+        "mean": 0.30999999999999994,
+        "lo": 0.28737999999999997,
+        "hi": 0.3326199999999999,
+        "n": 5
+      },
+      "guesses_mean_over_seeds": 1731.3400000000001,
+      "false_positive_rate_mean_over_seeds": 0.15,
+      "runtime_seconds_mean_over_seeds": 0.5185558
+    },
+    "cand_diversity_beam": {
+      "final_test_success_rate_mean_over_seeds": 0.16,
+      "per_seed_success_rate": [
+        0.2,
+        0.2,
+        0.0,
+        0.25,
+        0.15
+      ],
+      "success_ci95_over_seeds": {
+        "mean": 0.16,
+        "lo": 0.06270770122974788,
+        "hi": 0.2572922987702521,
+        "n": 5
+      },
+      "guesses_mean_over_seeds": 1866.14,
+      "false_positive_rate_mean_over_seeds": 0.09,
+      "runtime_seconds_mean_over_seeds": 0.7282672
+    },
+    "ablation_no_diversity": {
+      "final_test_success_rate_mean_over_seeds": 0.19,
+      "per_seed_success_rate": [
+        0.2,
+        0.1,
+        0.25,
+        0.15,
+        0.25
+      ],
+      "success_ci95_over_seeds": {
+        "mean": 0.19,
+        "lo": 0.12405193406929965,
+        "hi": 0.25594806593070035,
+        "n": 5
+      },
+      "guesses_mean_over_seeds": 1817.15,
+      "false_positive_rate_mean_over_seeds": 0.13,
+      "runtime_seconds_mean_over_seeds": 0.5561118
+    }
+  },
+  "execution": {
+    "status": "EXECUTED",
+    "elapsed_seconds": 23.5295,
+    "timestamp_end_unix": 1797649566.1368067
+  }
+}
