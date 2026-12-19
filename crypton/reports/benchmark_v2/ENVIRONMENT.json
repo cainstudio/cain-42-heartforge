@@ -1,7 +1,9 @@
 {
+  "timestamp_utc": "2026-12-19T02:48:20Z",
   "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
   "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "machine": "x86_64",
+  "cpu_count": 6,
   "cwd": "/tmp/opencode/heartforge",
-  "command": "python3 -m crypton.benchmark_v2",
-  "timestamp_start_unix": 1797648477.4209964
+  "git_branch": "research/crypton-genesis-iv"
 }
