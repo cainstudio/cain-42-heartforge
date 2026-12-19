@@ -99,3 +99,8 @@ python3 tests/test_crypton_v3_prereg.py
 - [Genesis XVII raw A](crypton/reports/genesis_xvii/raw_A_frozen.jsonl)
 - [Genesis XVII raw B](crypton/reports/genesis_xvii/raw_B_evolving_inheritance.jsonl)
 - [Genesis XVII raw C](crypton/reports/genesis_xvii/raw_C_evolving_no_inheritance.jsonl)
+
+## R. Genesis XVIII (adaptive knowledge pilot)
+- [Prereg](crypton/reports/genesis_xviii/GENESIS_XVIII_PREREGISTRATION.md)
+- [Report](crypton/reports/genesis_xviii/REPORT.md)
+- [Summary](crypton/reports/genesis_xviii/summary.json)
