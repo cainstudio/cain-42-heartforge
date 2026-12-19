@@ -41,3 +41,39 @@ if __name__ == "__main__":
     test_beam_score_no_bin_prefix_bug()
     test_final_test_not_used_for_selection()
     print("PASS")
+
+def test_benchmark_v2_deterministic():
+    a = run_benchmark(seed=1, budget=64, n_train=2, n_val=2, n_final=2, rounds=2)
+    b = run_benchmark(seed=1, budget=64, n_train=2, n_val=2, n_final=2, rounds=2)
+    assert a["config_hash"] == b["config_hash"]
+    assert a["results"]["final_test"]["baseline_random_budget"]["per_instance"] == b["results"]["final_test"]["baseline_random_budget"]["per_instance"]
+    assert a["selected_by_validation"] == b["selected_by_validation"]
+
+
+def test_benchmark_v2_budget_and_split_integrity():
+    r = run_benchmark(seed=2, budget=50, n_train=3, n_val=2, n_final=4, rounds=2)
+    assert r["frozen_budget_per_instance"] == 50
+    assert len(r["results"]["train"]["baseline_random_budget"]["per_instance"]) == 3
+    assert len(r["results"]["validation"]["baseline_random_budget"]["per_instance"]) == 2
+    assert len(r["results"]["final_test"]["baseline_random_budget"]["per_instance"]) == 4
+    # all methods see same split size and respect budget
+    for split_name, n in [("train",3),("validation",2),("final_test",4)]:
+        for m, v in r["results"][split_name].items():
+            assert v["n"] == n
+            for rec in v["per_instance"]:
+                assert rec["guesses"] <= 50
+                assert isinstance(rec["ok"], bool)
+
+
+def test_benchmark_v2_selection_uses_validation_only():
+    r = run_benchmark(seed=0, budget=32, n_train=2, n_val=2, n_final=2, rounds=2)
+    assert "final_test NOT used" in r["selection_rule"]
+    # selected must be a method name present in validation results
+    assert r["selected_by_validation"] in r["results"]["validation"].keys()
+
+if __name__ == "__main__":
+    test_benchmark_v2_smoke()
+    test_benchmark_v2_deterministic()
+    test_benchmark_v2_budget_and_split_integrity()
+    test_benchmark_v2_selection_uses_validation_only()
+    print("PASS")

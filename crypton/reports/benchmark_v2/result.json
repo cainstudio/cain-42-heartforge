@@ -19,7 +19,7 @@
     ],
     "selection_rule": "max validation success_rate then min guesses_mean (final_test NOT used for selection)"
   },
-  "timestamp_unix": 1797648366.9689794,
+  "timestamp_unix": 1797648484.426073,
   "seeds": [
     0,
     1,
@@ -42,7 +42,7 @@
       },
       "guesses_mean_over_seeds": 1823.1000000000001,
       "false_positive_rate_mean_over_seeds": 0.06666666666666667,
-      "runtime_seconds_mean_over_seeds": 0.20514633333333335
+      "runtime_seconds_mean_over_seeds": 0.21437799999999999
     },
     "cand_ddt_guided": {
       "final_test_success_rate_mean_over_seeds": 0.03333333333333333,
@@ -59,7 +59,7 @@
       },
       "guesses_mean_over_seeds": 2014.5333333333335,
       "false_positive_rate_mean_over_seeds": 0.0,
-      "runtime_seconds_mean_over_seeds": 0.26052000000000003
+      "runtime_seconds_mean_over_seeds": 0.24332733333333334
     },
     "cand_beam_ddt": {
       "final_test_success_rate_mean_over_seeds": 0.3,
@@ -76,7 +76,7 @@
       },
       "guesses_mean_over_seeds": 1629.3333333333333,
       "false_positive_rate_mean_over_seeds": 0.13333333333333333,
-      "runtime_seconds_mean_over_seeds": 0.2546333333333333
+      "runtime_seconds_mean_over_seeds": 0.24599000000000001
     },
     "ablation_ddt_no_beam": {
       "final_test_success_rate_mean_over_seeds": 0.2333333333333333,
@@ -93,12 +93,13 @@
       },
       "guesses_mean_over_seeds": 1875.9000000000003,
       "false_positive_rate_mean_over_seeds": 0.03333333333333333,
-      "runtime_seconds_mean_over_seeds": 0.22769800000000004
+      "runtime_seconds_mean_over_seeds": 0.22976300000000002
     }
   },
   "runs": [
     {
       "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V2",
+      "config_hash": "552b0f0d4fd89b0dda26c5f3061afd995499aa3ebbe10e835eb13428d2775b24",
       "status": "TOY_DEMO_BENCHMARK",
       "target": "self-defined deliberately weakened 2-round 16-bit ToySPN instances (authorized synthetic only; NOT real crypto)",
       "frozen_budget_per_instance": 2048,
@@ -139,7 +140,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.184697,
+            "runtime_seconds": 0.187002,
             "n": 8,
             "per_instance": [
               {
@@ -208,7 +209,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.207736,
+            "runtime_seconds": 0.207711,
             "n": 8,
             "per_instance": [
               {
@@ -277,7 +278,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.241971,
+            "runtime_seconds": 0.241601,
             "n": 8,
             "per_instance": [
               {
@@ -346,7 +347,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.196783,
+            "runtime_seconds": 0.194871,
             "n": 8,
             "per_instance": [
               {
@@ -417,7 +418,7 @@
               "n": 6
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.130509,
+            "runtime_seconds": 0.123028,
             "n": 6,
             "per_instance": [
               {
@@ -474,7 +475,7 @@
               "n": 6
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.158586,
+            "runtime_seconds": 0.150599,
             "n": 6,
             "per_instance": [
               {
@@ -531,7 +532,7 @@
               "n": 6
             },
             "false_positive_rate": 0.16666666666666666,
-            "runtime_seconds": 0.150129,
+            "runtime_seconds": 0.13915,
             "n": 6,
             "per_instance": [
               {
@@ -588,7 +589,7 @@
               "n": 6
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.14721,
+            "runtime_seconds": 0.116651,
             "n": 6,
             "per_instance": [
               {
@@ -647,7 +648,7 @@
               "n": 10
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.221919,
+            "runtime_seconds": 0.215004,
             "n": 10,
             "per_instance": [
               {
@@ -728,7 +729,7 @@
               "n": 10
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.263184,
+            "runtime_seconds": 0.211119,
             "n": 10,
             "per_instance": [
               {
@@ -809,7 +810,7 @@
               "n": 10
             },
             "false_positive_rate": 0.2,
-            "runtime_seconds": 0.244372,
+            "runtime_seconds": 0.218717,
             "n": 10,
             "per_instance": [
               {
@@ -890,7 +891,7 @@
               "n": 10
             },
             "false_positive_rate": 0.1,
-            "runtime_seconds": 0.219788,
+            "runtime_seconds": 0.218591,
             "n": 10,
             "per_instance": [
               {
@@ -967,6 +968,7 @@
     },
     {
       "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V2",
+      "config_hash": "5289b51f110b8c8697d760ed11b54611f252d043bb67a2c52ba5d75bef20107f",
       "status": "TOY_DEMO_BENCHMARK",
       "target": "self-defined deliberately weakened 2-round 16-bit ToySPN instances (authorized synthetic only; NOT real crypto)",
       "frozen_budget_per_instance": 2048,
@@ -1007,7 +1009,7 @@
               "n": 8
             },
             "false_positive_rate": 0.125,
-            "runtime_seconds": 0.170031,
+            "runtime_seconds": 0.168565,
             "n": 8,
             "per_instance": [
               {
@@ -1076,7 +1078,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.206175,
+            "runtime_seconds": 0.210236,
             "n": 8,
             "per_instance": [
               {
@@ -1145,7 +1147,7 @@
               "n": 8
             },
             "false_positive_rate": 0.125,
-            "runtime_seconds": 0.201723,
+            "runtime_seconds": 0.208134,
             "n": 8,
             "per_instance": [
               {
@@ -1214,7 +1216,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.196148,
+            "runtime_seconds": 0.196547,
             "n": 8,
             "per_instance": [
               {
@@ -1285,7 +1287,7 @@
               "n": 6
             },
             "false_positive_rate": 0.3333333333333333,
-            "runtime_seconds": 0.12227,
+            "runtime_seconds": 0.124588,
             "n": 6,
             "per_instance": [
               {
@@ -1342,7 +1344,7 @@
               "n": 6
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.155163,
+            "runtime_seconds": 0.158075,
             "n": 6,
             "per_instance": [
               {
@@ -1399,7 +1401,7 @@
               "n": 6
             },
             "false_positive_rate": 0.3333333333333333,
-            "runtime_seconds": 0.135518,
+            "runtime_seconds": 0.143747,
             "n": 6,
             "per_instance": [
               {
@@ -1456,7 +1458,7 @@
               "n": 6
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.127588,
+            "runtime_seconds": 0.147164,
             "n": 6,
             "per_instance": [
               {
@@ -1515,7 +1517,7 @@
               "n": 10
             },
             "false_positive_rate": 0.1,
-            "runtime_seconds": 0.177486,
+            "runtime_seconds": 0.211422,
             "n": 10,
             "per_instance": [
               {
@@ -1596,7 +1598,7 @@
               "n": 10
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.253659,
+            "runtime_seconds": 0.253693,
             "n": 10,
             "per_instance": [
               {
@@ -1677,7 +1679,7 @@
               "n": 10
             },
             "false_positive_rate": 0.1,
-            "runtime_seconds": 0.253161,
+            "runtime_seconds": 0.252541,
             "n": 10,
             "per_instance": [
               {
@@ -1758,7 +1760,7 @@
               "n": 10
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.219566,
+            "runtime_seconds": 0.226555,
             "n": 10,
             "per_instance": [
               {
@@ -1835,6 +1837,7 @@
     },
     {
       "experiment": "CRYPTON_TOY_SPN_BENCHMARK_V2",
+      "config_hash": "1b35e400d55e313c180c4aa3a88c3661109e306185f0ba5d2d9047979e07c9d7",
       "status": "TOY_DEMO_BENCHMARK",
       "target": "self-defined deliberately weakened 2-round 16-bit ToySPN instances (authorized synthetic only; NOT real crypto)",
       "frozen_budget_per_instance": 2048,
@@ -1875,7 +1878,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.189796,
+            "runtime_seconds": 0.190682,
             "n": 8,
             "per_instance": [
               {
@@ -1944,7 +1947,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.201445,
+            "runtime_seconds": 0.209939,
             "n": 8,
             "per_instance": [
               {
@@ -2013,7 +2016,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.195791,
+            "runtime_seconds": 0.241155,
             "n": 8,
             "per_instance": [
               {
@@ -2082,7 +2085,7 @@
               "n": 8
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.198133,
+            "runtime_seconds": 0.196875,
             "n": 8,
             "per_instance": [
               {
@@ -2153,7 +2156,7 @@
               "n": 6
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.142337,
+            "runtime_seconds": 0.143653,
             "n": 6,
             "per_instance": [
               {
@@ -2210,7 +2213,7 @@
               "n": 6
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.157986,
+            "runtime_seconds": 0.158711,
             "n": 6,
             "per_instance": [
               {
@@ -2267,7 +2270,7 @@
               "n": 6
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.183884,
+            "runtime_seconds": 0.18362,
             "n": 6,
             "per_instance": [
               {
@@ -2324,7 +2327,7 @@
               "n": 6
             },
             "false_positive_rate": 0.16666666666666666,
-            "runtime_seconds": 0.14077,
+            "runtime_seconds": 0.140749,
             "n": 6,
             "per_instance": [
               {
@@ -2383,7 +2386,7 @@
               "n": 10
             },
             "false_positive_rate": 0.1,
-            "runtime_seconds": 0.216034,
+            "runtime_seconds": 0.216708,
             "n": 10,
             "per_instance": [
               {
@@ -2464,7 +2467,7 @@
               "n": 10
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.264717,
+            "runtime_seconds": 0.26517,
             "n": 10,
             "per_instance": [
               {
@@ -2545,7 +2548,7 @@
               "n": 10
             },
             "false_positive_rate": 0.1,
-            "runtime_seconds": 0.266367,
+            "runtime_seconds": 0.266712,
             "n": 10,
             "per_instance": [
               {
@@ -2626,7 +2629,7 @@
               "n": 10
             },
             "false_positive_rate": 0.0,
-            "runtime_seconds": 0.24374,
+            "runtime_seconds": 0.244143,
             "n": 10,
             "per_instance": [
               {
@@ -2704,25 +2707,7 @@
   ],
   "execution": {
     "status": "EXECUTED",
-    "elapsed_seconds": 6.995,
-    "config": {
-      "seeds": [
-        0,
-        1,
-        2
-      ],
-      "budget": 2048,
-      "n_train": 8,
-      "n_val": 6,
-      "n_final": 10,
-      "rounds": 2,
-      "methods": [
-        "baseline_random_budget",
-        "cand_ddt_guided",
-        "cand_beam_ddt",
-        "ablation_ddt_no_beam"
-      ]
-    }
-  },
-  "environment_ref": "ENVIRONMENT.json"
+    "timestamp_end_unix": 1797648484.4260755,
+    "elapsed_seconds": 7.0051
+  }
 }

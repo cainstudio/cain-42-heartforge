@@ -3,36 +3,43 @@
 ## Primary question
 Does DDT-guided candidate generation improve toy-SPN key-recovery performance under equal computational budgets?
 
-## Target (authorized only)
-Self-defined deliberately weakened 2-round 16-bit ToySPN instances (synthetic). NOT a real cipher.
+## Target (authorized)
+Self-defined deliberately weakened 2-round 16-bit ToySPN instances (synthetic). NOT real crypto.
 
-## Primary outcome
-Final-test success rate (key recovered within budget) per method, aggregated over seeds [0,1,2].
+## Primary hypothesis (H1)
+At least one DDT-guided method (`cand_ddt_guided` or `cand_beam_ddt`) achieves higher final-test success rate than `baseline_random_budget` under equal per-instance budget, averaged over preregistered seeds.
 
-## Secondary outcomes
-Mean guesses-to-success, false-positive rate, runtime, per-seed variability.
+## Null hypothesis (H0)
+No DDT-guided method achieves meaningfully higher final-test success rate than baseline under equal budget.
 
-## Hypotheses
-- H1: `cand_ddt_guided` or `cand_beam_ddt` achieves higher final-test success rate than `baseline_random_budget` under equal budget (2048 guesses/instance).
-- H0: No meaningful difference vs baseline.
+## Preregistered configuration
+- Seeds: [0, 1, 2]
+- Budget: 2048 guesses per instance
+- Splits (per seed): train=8, validation=6, final_test=10
+- Rounds: 2
+- Methods: baseline_random_budget, cand_ddt_guided, cand_beam_ddt, ablation_ddt_no_beam
+- Selection rule: max validation success_rate then min guesses_mean (final_test NOT used for selection)
+
+## Primary outcome metric
+Final-test success_rate (mean over seeds), with 95% CI (t-approx over seeds).
+
+## Secondary metrics
+- guesses_mean
+- false_positive_rate
+- runtime_seconds
+- per-seed variability
+- ablation comparison (beam vs no-beam)
 
 ## Minimum practically meaningful improvement
->= 10 percentage points absolute improvement in mean final-test success rate over baseline, with non-overlapping or clearly separated uncertainty and consistent direction across >=2/3 seeds.
+>= 0.10 absolute success-rate improvement over baseline on final_test mean across seeds, with non-overlapping or clearly separated CI and consistent direction across >=2/3 seeds.
 
-## Methods
-- baseline_random_budget
-- cand_ddt_guided
-- cand_beam_ddt
-- ablation_ddt_no_beam
+## Inconclusive conditions
+- CIs overlap heavily and per-seed direction inconsistent.
+- All methods near-zero success.
+- Differences smaller than seed variability.
 
-## Controls
-- Equal budget per instance (2048).
-- Same frozen train/validation/final_test instances (deterministic by seed).
-- Selection uses train+validation only; final_test untouched for selection.
-- Ablation: DDT without beam (`ablation_ddt_no_beam`).
-
-## Analysis
-Report per-seed and aggregate means, 95% CIs (t-approx over seeds), guess counts, false positives, runtime. Conclusion: SUPPORTED / NOT SUPPORTED / INCONCLUSIVE.
-
-## Limitations / bias risks
-Toy cipher only, small n, heuristic DDT signal may be weak, no independent replication.
+## Failure conditions
+- Any method uses final_test for selection/tuning.
+- Unequal budgets.
+- Non-deterministic instance generation for same seed/config.
+- Missing per-instance records or manifest mismatch.
