@@ -90,3 +90,12 @@ python3 tests/test_crypton_v3_prereg.py
 - [DSL synthesis summary](crypton/reports/dsl_synthesis/summary.json)
 - [DSL synthesis raw records](crypton/reports/dsl_synthesis/raw_records.jsonl)
 - [DSL synthesis code](crypton/dsl_synthesis.py)
+
+## Q. Genesis XVII (matched 3-arm inheritance pilot)
+- [Genesis XVII preregistration](crypton/reports/genesis_xvii/GENESIS_XVII_PREREGISTRATION.md)
+- [Genesis XVII forensic audit](crypton/reports/genesis_xvii/GENESIS_XVII_FORENSIC_AUDIT.md)
+- [Genesis XVII report](crypton/reports/genesis_xvii/REPORT.md)
+- [Genesis XVII summary](crypton/reports/genesis_xvii/summary.json)
+- [Genesis XVII raw A](crypton/reports/genesis_xvii/raw_A_frozen.jsonl)
+- [Genesis XVII raw B](crypton/reports/genesis_xvii/raw_B_evolving_inheritance.jsonl)
+- [Genesis XVII raw C](crypton/reports/genesis_xvii/raw_C_evolving_no_inheritance.jsonl)
