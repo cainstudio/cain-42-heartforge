@@ -1,0 +1,2999 @@
+{
+  "suite": "CRYPTON_GENESIS_IV_COMPOUNDING_V1",
+  "timestamp_unix": 1797648017,
+  "config": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "generations": 6,
+    "budget_per_gen": 6,
+    "n_samples": 4096,
+    "rounds": 4,
+    "policies": [
+      "random",
+      "adaptive_memory",
+      "ablation_no_memory"
+    ]
+  },
+  "predeclared_primary_outcome": {
+    "predeclared_primary_outcome": "adaptive_memory overall_best > random overall_best on mean across seeds (SPN dev domain)",
+    "adaptive_mean_overall_best": 4149.333333333333,
+    "random_mean_overall_best": 378.6666666666667,
+    "pass": true
+  },
+  "secondary_outcomes": {
+    "adaptive_improves_over_gen0_mean": true,
+    "adaptive_beats_ablation_mean_overall_best": false,
+    "transfer_adapted_beats_no_transfer_mean": true
+  },
+  "aggregate": {
+    "random": {
+      "overall_best": {
+        "mean": 378.6666666666667,
+        "min": 80.0,
+        "max": 928.0,
+        "values": [
+          128.0,
+          928.0,
+          80.0
+        ]
+      },
+      "overall_mean": {
+        "mean": 130.66666666666666,
+        "min": 74.66666666666667,
+        "max": 232.0,
+        "values": [
+          85.33333333333333,
+          232.0,
+          74.66666666666667
+        ]
+      },
+      "gen0_best": {
+        "mean": 74.66666666666667,
+        "min": 64.0,
+        "max": 80.0,
+        "values": [
+          64.0,
+          80.0,
+          80.0
+        ]
+      },
+      "last_best": {
+        "mean": 101.33333333333333,
+        "min": 80.0,
+        "max": 144.0,
+        "values": [
+          80.0,
+          144.0,
+          80.0
+        ]
+      },
+      "improvement_last_minus_gen0": {
+        "mean": 26.666666666666668,
+        "min": 0.0,
+        "max": 64.0,
+        "values": [
+          16.0,
+          64.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive_memory": {
+      "overall_best": {
+        "mean": 4149.333333333333,
+        "min": 2864.0,
+        "max": 5312.0,
+        "values": [
+          4272.0,
+          2864.0,
+          5312.0
+        ]
+      },
+      "overall_mean": {
+        "mean": 1939.5555555555557,
+        "min": 1410.6666666666667,
+        "max": 2984.0,
+        "values": [
+          1410.6666666666667,
+          1424.0,
+          2984.0
+        ]
+      },
+      "gen0_best": {
+        "mean": 1018.6666666666666,
+        "min": 80.0,
+        "max": 1600.0,
+        "values": [
+          1600.0,
+          80.0,
+          1376.0
+        ]
+      },
+      "last_best": {
+        "mean": 1509.3333333333333,
+        "min": 720.0,
+        "max": 2336.0,
+        "values": [
+          1472.0,
+          720.0,
+          2336.0
+        ]
+      },
+      "improvement_last_minus_gen0": {
+        "mean": 490.6666666666667,
+        "min": -128.0,
+        "max": 960.0,
+        "values": [
+          -128.0,
+          640.0,
+          960.0
+        ]
+      }
+    },
+    "ablation_no_memory": {
+      "overall_best": {
+        "mean": 6378.666666666667,
+        "min": 3600.0,
+        "max": 10992.0,
+        "values": [
+          4544.0,
+          10992.0,
+          3600.0
+        ]
+      },
+      "overall_mean": {
+        "mean": 2658.6666666666665,
+        "min": 2226.6666666666665,
+        "max": 2957.3333333333335,
+        "values": [
+          2792.0,
+          2957.3333333333335,
+          2226.6666666666665
+        ]
+      },
+      "gen0_best": {
+        "mean": 1952.0,
+        "min": 1312.0,
+        "max": 2992.0,
+        "values": [
+          1552.0,
+          1312.0,
+          2992.0
+        ]
+      },
+      "last_best": {
+        "mean": 2341.3333333333335,
+        "min": 144.0,
+        "max": 4544.0,
+        "values": [
+          4544.0,
+          144.0,
+          2336.0
+        ]
+      },
+      "improvement_last_minus_gen0": {
+        "mean": 389.3333333333333,
+        "min": -1168.0,
+        "max": 2992.0,
+        "values": [
+          2992.0,
+          -1168.0,
+          -656.0
+        ]
+      }
+    }
+  },
+  "transfer_aggregate": {
+    "direct_minus_no_transfer_mean": 6954.666666666667,
+    "adapted_minus_no_transfer_mean": 6954.666666666667,
+    "per_seed": [
+      {
+        "direct_minus_no_transfer": 2704.0,
+        "adapted_minus_no_transfer": 2704.0,
+        "direct_transfer_best": 3088.0,
+        "no_transfer_random_best": 384.0,
+        "adapted_transfer_best": 3088.0,
+        "random_transfer_control_best": 224.0
+      },
+      {
+        "direct_minus_no_transfer": 14368.0,
+        "adapted_minus_no_transfer": 14368.0,
+        "direct_transfer_best": 14832.0,
+        "no_transfer_random_best": 464.0,
+        "adapted_transfer_best": 14832.0,
+        "random_transfer_control_best": 5008.0
+      },
+      {
+        "direct_minus_no_transfer": 3792.0,
+        "adapted_minus_no_transfer": 3792.0,
+        "direct_transfer_best": 5152.0,
+        "no_transfer_random_best": 1360.0,
+        "adapted_transfer_best": 5152.0,
+        "random_transfer_control_best": 304.0
+      }
+    ]
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "generations": [
+        {
+          "generation": 0,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 64.0,
+              "mean_bias_factor": 61.333333333333336,
+              "best_dx": "0xc701",
+              "evals": [
+                {
+                  "dx": "0xc701",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x6dd2",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xab7a",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc2a8",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x1962",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x64c4",
+                  "bias_factor": 48.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1600.0,
+              "mean_bias_factor": 570.6666666666666,
+              "best_dx": "0xb0",
+              "evals": [
+                {
+                  "dx": "0x3000",
+                  "bias_factor": 1216.0
+                },
+                {
+                  "dx": "0xfa73",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xb0",
+                  "bias_factor": 1600.0
+                },
+                {
+                  "dx": "0x4000",
+                  "bias_factor": 400.0
+                },
+                {
+                  "dx": "0x5dd2",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xa6d",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1552.0,
+              "mean_bias_factor": 506.6666666666667,
+              "best_dx": "0xc000",
+              "evals": [
+                {
+                  "dx": "0xbfcc",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc000",
+                  "bias_factor": 1552.0
+                },
+                {
+                  "dx": "0xb109",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x5f7",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x892b",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x90",
+                  "bias_factor": 1232.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 1,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 66.66666666666667,
+              "best_dx": "0xb457",
+              "evals": [
+                {
+                  "dx": "0x2d1b",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe603",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xb2dc",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xb457",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x1bde",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x408f",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 256.0,
+              "mean_bias_factor": 120.0,
+              "best_dx": "0xe00",
+              "evals": [
+                {
+                  "dx": "0xe00",
+                  "bias_factor": 256.0
+                },
+                {
+                  "dx": "0x4a81",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xfa33",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xee90",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe535",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x2c0",
+                  "bias_factor": 208.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2432.0,
+              "mean_bias_factor": 832.0,
+              "best_dx": "0x800",
+              "evals": [
+                {
+                  "dx": "0x800",
+                  "bias_factor": 2432.0
+                },
+                {
+                  "dx": "0x1",
+                  "bias_factor": 400.0
+                },
+                {
+                  "dx": "0x4",
+                  "bias_factor": 496.0
+                },
+                {
+                  "dx": "0xf",
+                  "bias_factor": 256.0
+                },
+                {
+                  "dx": "0x205b",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xb0",
+                  "bias_factor": 1344.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 2,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 128.0,
+              "mean_bias_factor": 74.66666666666667,
+              "best_dx": "0x80e7",
+              "evals": [
+                {
+                  "dx": "0xbfbd",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x80e7",
+                  "bias_factor": 128.0
+                },
+                {
+                  "dx": "0xdbea",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x54b3",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe70a",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x58f0",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 432.0,
+              "mean_bias_factor": 168.0,
+              "best_dx": "0xb000",
+              "evals": [
+                {
+                  "dx": "0xfe00",
+                  "bias_factor": 96.0
+                },
+                {
+                  "dx": "0x3500",
+                  "bias_factor": 128.0
+                },
+                {
+                  "dx": "0x1c00",
+                  "bias_factor": 128.0
+                },
+                {
+                  "dx": "0xb000",
+                  "bias_factor": 432.0
+                },
+                {
+                  "dx": "0x2c5",
+                  "bias_factor": 128.0
+                },
+                {
+                  "dx": "0x160",
+                  "bias_factor": 96.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 3152.0,
+              "mean_bias_factor": 818.6666666666666,
+              "best_dx": "0x200",
+              "evals": [
+                {
+                  "dx": "0x3378",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xf0",
+                  "bias_factor": 1232.0
+                },
+                {
+                  "dx": "0x3",
+                  "bias_factor": 320.0
+                },
+                {
+                  "dx": "0xfdaf",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x200",
+                  "bias_factor": 3152.0
+                },
+                {
+                  "dx": "0xa1bd",
+                  "bias_factor": 64.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 3,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 64.0,
+              "best_dx": "0xd52",
+              "evals": [
+                {
+                  "dx": "0xd52",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x28a6",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0x27b0",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc427",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xbf22",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xec84",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 432.0,
+              "mean_bias_factor": 234.66666666666666,
+              "best_dx": "0xb000",
+              "evals": [
+                {
+                  "dx": "0xb000",
+                  "bias_factor": 432.0
+                },
+                {
+                  "dx": "0x3005",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xe000",
+                  "bias_factor": 416.0
+                },
+                {
+                  "dx": "0xe00",
+                  "bias_factor": 272.0
+                },
+                {
+                  "dx": "0x40b0",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x1e00",
+                  "bias_factor": 128.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2576.0,
+              "mean_bias_factor": 786.6666666666666,
+              "best_dx": "0x60",
+              "evals": [
+                {
+                  "dx": "0x5000",
+                  "bias_factor": 688.0
+                },
+                {
+                  "dx": "0x37f7",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe",
+                  "bias_factor": 256.0
+                },
+                {
+                  "dx": "0x4aa8",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x60",
+                  "bias_factor": 2576.0
+                },
+                {
+                  "dx": "0xf0",
+                  "bias_factor": 1072.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 4,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 64.0,
+              "best_dx": "0x23bc",
+              "evals": [
+                {
+                  "dx": "0xc3bb",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x951d",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc920",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xbdf2",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0x9ae3",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x23bc",
+                  "bias_factor": 80.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 4272.0,
+              "mean_bias_factor": 1184.0,
+              "best_dx": "0x2000",
+              "evals": [
+                {
+                  "dx": "0x3000",
+                  "bias_factor": 1184.0
+                },
+                {
+                  "dx": "0x2000",
+                  "bias_factor": 4272.0
+                },
+                {
+                  "dx": "0x3006",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc002",
+                  "bias_factor": 144.0
+                },
+                {
+                  "dx": "0x6000",
+                  "bias_factor": 1376.0
+                },
+                {
+                  "dx": "0xec23",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2496.0,
+              "mean_bias_factor": 474.6666666666667,
+              "best_dx": "0x50",
+              "evals": [
+                {
+                  "dx": "0x50",
+                  "bias_factor": 2496.0
+                },
+                {
+                  "dx": "0x42a1",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x588b",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xce1e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x1782",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x252a",
+                  "bias_factor": 80.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 5,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 66.66666666666667,
+              "best_dx": "0x7058",
+              "evals": [
+                {
+                  "dx": "0xbe8f",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x7a8e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xf751",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x7058",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xb319",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x81f9",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1472.0,
+              "mean_bias_factor": 533.3333333333334,
+              "best_dx": "0xc000",
+              "evals": [
+                {
+                  "dx": "0x30c0",
+                  "bias_factor": 128.0
+                },
+                {
+                  "dx": "0x3202",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0x3000",
+                  "bias_factor": 1200.0
+                },
+                {
+                  "dx": "0x3800",
+                  "bias_factor": 224.0
+                },
+                {
+                  "dx": "0x360e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc000",
+                  "bias_factor": 1472.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 4544.0,
+              "mean_bias_factor": 853.3333333333334,
+              "best_dx": "0x80",
+              "evals": [
+                {
+                  "dx": "0xc",
+                  "bias_factor": 320.0
+                },
+                {
+                  "dx": "0xa51a",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xf46",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe073",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x7a9",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x80",
+                  "bias_factor": 4544.0
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "summaries": {
+        "random": {
+          "best_per_gen": [
+            64.0,
+            80.0,
+            128.0,
+            80.0,
+            80.0,
+            80.0
+          ],
+          "mean_per_gen": [
+            61.333333333333336,
+            66.66666666666667,
+            74.66666666666667,
+            64.0,
+            64.0,
+            66.66666666666667
+          ],
+          "overall_best": 128.0,
+          "overall_mean": 85.33333333333333,
+          "gen0_best": 64.0,
+          "last_best": 80.0,
+          "improvement_last_minus_gen0": 16.0
+        },
+        "adaptive_memory": {
+          "best_per_gen": [
+            1600.0,
+            256.0,
+            432.0,
+            432.0,
+            4272.0,
+            1472.0
+          ],
+          "mean_per_gen": [
+            570.6666666666666,
+            120.0,
+            168.0,
+            234.66666666666666,
+            1184.0,
+            533.3333333333334
+          ],
+          "overall_best": 4272.0,
+          "overall_mean": 1410.6666666666667,
+          "gen0_best": 1600.0,
+          "last_best": 1472.0,
+          "improvement_last_minus_gen0": -128.0
+        },
+        "ablation_no_memory": {
+          "best_per_gen": [
+            1552.0,
+            2432.0,
+            3152.0,
+            2576.0,
+            2496.0,
+            4544.0
+          ],
+          "mean_per_gen": [
+            506.6666666666667,
+            832.0,
+            818.6666666666666,
+            786.6666666666666,
+            474.6666666666667,
+            853.3333333333334
+          ],
+          "overall_best": 4544.0,
+          "overall_mean": 2792.0,
+          "gen0_best": 1552.0,
+          "last_best": 4544.0,
+          "improvement_last_minus_gen0": 2992.0
+        }
+      },
+      "transfer": {
+        "task": "transfer_spn_diff_memory_to_feistel_diff",
+        "budget": 6,
+        "n_samples": 4096,
+        "rounds": 4,
+        "direct_transfer_best": 3088.0,
+        "adapted_transfer_best": 3088.0,
+        "no_transfer_random_best": 384.0,
+        "random_transfer_control_best": 224.0,
+        "direct_minus_no_transfer": 2704.0,
+        "adapted_minus_no_transfer": 2704.0,
+        "details": {
+          "direct": {
+            "policy": "direct_transfer",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 3088.0,
+            "mean_bias_factor": 730.6666666666666,
+            "best_dx": "0x90",
+            "evals": [
+              {
+                "dx": "0x4b0",
+                "bias_factor": 256.0
+              },
+              {
+                "dx": "0x8006",
+                "bias_factor": 368.0
+              },
+              {
+                "dx": "0x90",
+                "bias_factor": 3088.0
+              },
+              {
+                "dx": "0xc001",
+                "bias_factor": 144.0
+              },
+              {
+                "dx": "0x42da",
+                "bias_factor": 224.0
+              },
+              {
+                "dx": "0x6004",
+                "bias_factor": 304.0
+              }
+            ]
+          },
+          "adapted": {
+            "policy": "adaptive_memory",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 3088.0,
+            "mean_bias_factor": 730.6666666666666,
+            "best_dx": "0x90",
+            "evals": [
+              {
+                "dx": "0x4b0",
+                "bias_factor": 256.0
+              },
+              {
+                "dx": "0x8006",
+                "bias_factor": 368.0
+              },
+              {
+                "dx": "0x90",
+                "bias_factor": 3088.0
+              },
+              {
+                "dx": "0xc001",
+                "bias_factor": 144.0
+              },
+              {
+                "dx": "0x42da",
+                "bias_factor": 224.0
+              },
+              {
+                "dx": "0x6004",
+                "bias_factor": 304.0
+              }
+            ]
+          },
+          "no_transfer": {
+            "policy": "random",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 384.0,
+            "mean_bias_factor": 218.66666666666666,
+            "best_dx": "0xad26",
+            "evals": [
+              {
+                "dx": "0xfe3b",
+                "bias_factor": 128.0
+              },
+              {
+                "dx": "0x8b9f",
+                "bias_factor": 128.0
+              },
+              {
+                "dx": "0x3148",
+                "bias_factor": 176.0
+              },
+              {
+                "dx": "0x18bb",
+                "bias_factor": 128.0
+              },
+              {
+                "dx": "0xad26",
+                "bias_factor": 384.0
+              },
+              {
+                "dx": "0xf81d",
+                "bias_factor": 368.0
+              }
+            ]
+          },
+          "random_transfer_control": {
+            "policy": "direct_transfer",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 224.0,
+            "mean_bias_factor": 178.66666666666666,
+            "best_dx": "0x42da",
+            "evals": [
+              {
+                "dx": "0x2666",
+                "bias_factor": 176.0
+              },
+              {
+                "dx": "0xe97f",
+                "bias_factor": 128.0
+              },
+              {
+                "dx": "0x2246",
+                "bias_factor": 176.0
+              },
+              {
+                "dx": "0xf4be",
+                "bias_factor": 208.0
+              },
+              {
+                "dx": "0x42da",
+                "bias_factor": 224.0
+              },
+              {
+                "dx": "0x3ce8",
+                "bias_factor": 160.0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "generations": [
+        {
+          "generation": 0,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 72.0,
+              "best_dx": "0xcbf2",
+              "evals": [
+                {
+                  "dx": "0xcbf2",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xedb8",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xf03",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xc2ba",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc2a0",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x32b3",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 66.66666666666667,
+              "best_dx": "0x681d",
+              "evals": [
+                {
+                  "dx": "0x175e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x6098",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x681d",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x9071",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x66a3",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x32f7",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1312.0,
+              "mean_bias_factor": 277.3333333333333,
+              "best_dx": "0xc000",
+              "evals": [
+                {
+                  "dx": "0xcfd",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc000",
+                  "bias_factor": 1312.0
+                },
+                {
+                  "dx": "0x9ce3",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0x3003",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0xbbcc",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xed26",
+                  "bias_factor": 64.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 1,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 61.333333333333336,
+              "best_dx": "0xa2e5",
+              "evals": [
+                {
+                  "dx": "0x260e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x4dd",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x905a",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0xe0b4",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0x19db",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xa2e5",
+                  "bias_factor": 80.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2864.0,
+              "mean_bias_factor": 536.0,
+              "best_dx": "0x10",
+              "evals": [
+                {
+                  "dx": "0x165e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x6e16",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x1e58",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x10",
+                  "bias_factor": 2864.0
+                },
+                {
+                  "dx": "0x6078",
+                  "bias_factor": 96.0
+                },
+                {
+                  "dx": "0x175c",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1664.0,
+              "mean_bias_factor": 338.6666666666667,
+              "best_dx": "0xe0",
+              "evals": [
+                {
+                  "dx": "0xe0",
+                  "bias_factor": 1664.0
+                },
+                {
+                  "dx": "0x1d77",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x8723",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xa8e",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x3be6",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x5c01",
+                  "bias_factor": 64.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 2,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 69.33333333333333,
+              "best_dx": "0x57a",
+              "evals": [
+                {
+                  "dx": "0x782d",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x57a",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xba85",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xabab",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc0d6",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xd76d",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1632.0,
+              "mean_bias_factor": 328.0,
+              "best_dx": "0xe0",
+              "evals": [
+                {
+                  "dx": "0x4078",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xd03a",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe0",
+                  "bias_factor": 1632.0
+                },
+                {
+                  "dx": "0x6819",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x8260",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xa075",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 10992.0,
+              "mean_bias_factor": 2056.0,
+              "best_dx": "0x20",
+              "evals": [
+                {
+                  "dx": "0xc00",
+                  "bias_factor": 944.0
+                },
+                {
+                  "dx": "0xf",
+                  "bias_factor": 208.0
+                },
+                {
+                  "dx": "0x20",
+                  "bias_factor": 10992.0
+                },
+                {
+                  "dx": "0xc8ba",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0x8e89",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xde56",
+                  "bias_factor": 64.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 3,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 64.0,
+              "best_dx": "0x1c7e",
+              "evals": [
+                {
+                  "dx": "0x4dee",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x100f",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x1c7e",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x1d4f",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe7a9",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0x186b",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 880.0,
+              "mean_bias_factor": 352.0,
+              "best_dx": "0x8",
+              "evals": [
+                {
+                  "dx": "0x1b",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0x8",
+                  "bias_factor": 880.0
+                },
+                {
+                  "dx": "0xc829",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x14",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0x6e4",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xc00",
+                  "bias_factor": 880.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1360.0,
+              "mean_bias_factor": 328.0,
+              "best_dx": "0x1000",
+              "evals": [
+                {
+                  "dx": "0x72b3",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x136f",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x7be9",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xf00",
+                  "bias_factor": 352.0
+                },
+                {
+                  "dx": "0x1000",
+                  "bias_factor": 1360.0
+                },
+                {
+                  "dx": "0x6fb8",
+                  "bias_factor": 48.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 4,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 928.0,
+              "mean_bias_factor": 208.0,
+              "best_dx": "0x2022",
+              "evals": [
+                {
+                  "dx": "0xf63e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x2022",
+                  "bias_factor": 928.0
+                },
+                {
+                  "dx": "0x78ff",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x863f",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0x44ce",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xebfe",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2368.0,
+              "mean_bias_factor": 504.0,
+              "best_dx": "0x50",
+              "evals": [
+                {
+                  "dx": "0x8e0",
+                  "bias_factor": 160.0
+                },
+                {
+                  "dx": "0x81f",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x50",
+                  "bias_factor": 2368.0
+                },
+                {
+                  "dx": "0xf",
+                  "bias_factor": 256.0
+                },
+                {
+                  "dx": "0x8b5a",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x6c",
+                  "bias_factor": 112.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2272.0,
+              "mean_bias_factor": 709.3333333333334,
+              "best_dx": "0x40",
+              "evals": [
+                {
+                  "dx": "0xe369",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x3000",
+                  "bias_factor": 1296.0
+                },
+                {
+                  "dx": "0x40",
+                  "bias_factor": 2272.0
+                },
+                {
+                  "dx": "0xf00",
+                  "bias_factor": 384.0
+                },
+                {
+                  "dx": "0x649c",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xa",
+                  "bias_factor": 176.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 5,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 144.0,
+              "mean_bias_factor": 82.66666666666667,
+              "best_dx": "0x3400",
+              "evals": [
+                {
+                  "dx": "0xc4d",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x9ee5",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x6bb3",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xf585",
+                  "bias_factor": 96.0
+                },
+                {
+                  "dx": "0x3400",
+                  "bias_factor": 144.0
+                },
+                {
+                  "dx": "0xd426",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 720.0,
+              "mean_bias_factor": 304.0,
+              "best_dx": "0x8",
+              "evals": [
+                {
+                  "dx": "0x280",
+                  "bias_factor": 288.0
+                },
+                {
+                  "dx": "0x6778",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xb08",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x8",
+                  "bias_factor": 720.0
+                },
+                {
+                  "dx": "0x6",
+                  "bias_factor": 624.0
+                },
+                {
+                  "dx": "0x58df",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 144.0,
+              "mean_bias_factor": 77.33333333333333,
+              "best_dx": "0x3400",
+              "evals": [
+                {
+                  "dx": "0x3400",
+                  "bias_factor": 144.0
+                },
+                {
+                  "dx": "0x11c4",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x4cf5",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x87f",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x2e93",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe245",
+                  "bias_factor": 64.0
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "summaries": {
+        "random": {
+          "best_per_gen": [
+            80.0,
+            80.0,
+            80.0,
+            80.0,
+            928.0,
+            144.0
+          ],
+          "mean_per_gen": [
+            72.0,
+            61.333333333333336,
+            69.33333333333333,
+            64.0,
+            208.0,
+            82.66666666666667
+          ],
+          "overall_best": 928.0,
+          "overall_mean": 232.0,
+          "gen0_best": 80.0,
+          "last_best": 144.0,
+          "improvement_last_minus_gen0": 64.0
+        },
+        "adaptive_memory": {
+          "best_per_gen": [
+            80.0,
+            2864.0,
+            1632.0,
+            880.0,
+            2368.0,
+            720.0
+          ],
+          "mean_per_gen": [
+            66.66666666666667,
+            536.0,
+            328.0,
+            352.0,
+            504.0,
+            304.0
+          ],
+          "overall_best": 2864.0,
+          "overall_mean": 1424.0,
+          "gen0_best": 80.0,
+          "last_best": 720.0,
+          "improvement_last_minus_gen0": 640.0
+        },
+        "ablation_no_memory": {
+          "best_per_gen": [
+            1312.0,
+            1664.0,
+            10992.0,
+            1360.0,
+            2272.0,
+            144.0
+          ],
+          "mean_per_gen": [
+            277.3333333333333,
+            338.6666666666667,
+            2056.0,
+            328.0,
+            709.3333333333334,
+            77.33333333333333
+          ],
+          "overall_best": 10992.0,
+          "overall_mean": 2957.3333333333335,
+          "gen0_best": 1312.0,
+          "last_best": 144.0,
+          "improvement_last_minus_gen0": -1168.0
+        }
+      },
+      "transfer": {
+        "task": "transfer_spn_diff_memory_to_feistel_diff",
+        "budget": 6,
+        "n_samples": 4096,
+        "rounds": 4,
+        "direct_transfer_best": 14832.0,
+        "adapted_transfer_best": 14832.0,
+        "no_transfer_random_best": 464.0,
+        "random_transfer_control_best": 5008.0,
+        "direct_minus_no_transfer": 14368.0,
+        "adapted_minus_no_transfer": 14368.0,
+        "details": {
+          "direct": {
+            "policy": "direct_transfer",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 14832.0,
+            "mean_bias_factor": 5496.0,
+            "best_dx": "0x20",
+            "evals": [
+              {
+                "dx": "0x772b",
+                "bias_factor": 208.0
+              },
+              {
+                "dx": "0x5",
+                "bias_factor": 6816.0
+              },
+              {
+                "dx": "0xa",
+                "bias_factor": 5008.0
+              },
+              {
+                "dx": "0xc",
+                "bias_factor": 3952.0
+              },
+              {
+                "dx": "0x250",
+                "bias_factor": 2160.0
+              },
+              {
+                "dx": "0x20",
+                "bias_factor": 14832.0
+              }
+            ]
+          },
+          "adapted": {
+            "policy": "adaptive_memory",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 14832.0,
+            "mean_bias_factor": 5496.0,
+            "best_dx": "0x20",
+            "evals": [
+              {
+                "dx": "0x772b",
+                "bias_factor": 208.0
+              },
+              {
+                "dx": "0x5",
+                "bias_factor": 6816.0
+              },
+              {
+                "dx": "0xa",
+                "bias_factor": 5008.0
+              },
+              {
+                "dx": "0xc",
+                "bias_factor": 3952.0
+              },
+              {
+                "dx": "0x250",
+                "bias_factor": 2160.0
+              },
+              {
+                "dx": "0x20",
+                "bias_factor": 14832.0
+              }
+            ]
+          },
+          "no_transfer": {
+            "policy": "random",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 464.0,
+            "mean_bias_factor": 240.0,
+            "best_dx": "0x5e0d",
+            "evals": [
+              {
+                "dx": "0x2284",
+                "bias_factor": 192.0
+              },
+              {
+                "dx": "0x90a7",
+                "bias_factor": 304.0
+              },
+              {
+                "dx": "0xa466",
+                "bias_factor": 144.0
+              },
+              {
+                "dx": "0x7cc4",
+                "bias_factor": 128.0
+              },
+              {
+                "dx": "0x772b",
+                "bias_factor": 208.0
+              },
+              {
+                "dx": "0x5e0d",
+                "bias_factor": 464.0
+              }
+            ]
+          },
+          "random_transfer_control": {
+            "policy": "direct_transfer",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 5008.0,
+            "mean_bias_factor": 1602.6666666666667,
+            "best_dx": "0xa",
+            "evals": [
+              {
+                "dx": "0x772b",
+                "bias_factor": 208.0
+              },
+              {
+                "dx": "0x3c63",
+                "bias_factor": 144.0
+              },
+              {
+                "dx": "0xa",
+                "bias_factor": 5008.0
+              },
+              {
+                "dx": "0xc",
+                "bias_factor": 3952.0
+              },
+              {
+                "dx": "0xf6bf",
+                "bias_factor": 128.0
+              },
+              {
+                "dx": "0x3c2c",
+                "bias_factor": 176.0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "generations": [
+        {
+          "generation": 0,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 69.33333333333333,
+              "best_dx": "0x855d",
+              "evals": [
+                {
+                  "dx": "0x855d",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x9880",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x6bd8",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe639",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x3890",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x24d1",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1376.0,
+              "mean_bias_factor": 448.0,
+              "best_dx": "0x3000",
+              "evals": [
+                {
+                  "dx": "0x3000",
+                  "bias_factor": 1376.0
+                },
+                {
+                  "dx": "0x9f02",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x9000",
+                  "bias_factor": 336.0
+                },
+                {
+                  "dx": "0xd0",
+                  "bias_factor": 688.0
+                },
+                {
+                  "dx": "0xa",
+                  "bias_factor": 144.0
+                },
+                {
+                  "dx": "0x212f",
+                  "bias_factor": 80.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2992.0,
+              "mean_bias_factor": 560.0,
+              "best_dx": "0x200",
+              "evals": [
+                {
+                  "dx": "0x299b",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x200",
+                  "bias_factor": 2992.0
+                },
+                {
+                  "dx": "0xd94e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xf022",
+                  "bias_factor": 96.0
+                },
+                {
+                  "dx": "0xef83",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x9f4f",
+                  "bias_factor": 80.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 1,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 69.33333333333333,
+              "best_dx": "0x4a14",
+              "evals": [
+                {
+                  "dx": "0x4a14",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xb340",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xcc22",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x125f",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x19ed",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x6d96",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 5312.0,
+              "mean_bias_factor": 1264.0,
+              "best_dx": "0x2000",
+              "evals": [
+                {
+                  "dx": "0x3000",
+                  "bias_factor": 1232.0
+                },
+                {
+                  "dx": "0x812f",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xd0",
+                  "bias_factor": 768.0
+                },
+                {
+                  "dx": "0x2000",
+                  "bias_factor": 5312.0
+                },
+                {
+                  "dx": "0x14",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0x1c3d",
+                  "bias_factor": 96.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2496.0,
+              "mean_bias_factor": 642.6666666666666,
+              "best_dx": "0x50",
+              "evals": [
+                {
+                  "dx": "0xf2bf",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x1541",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x29f",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0x4",
+                  "bias_factor": 656.0
+                },
+                {
+                  "dx": "0xb00",
+                  "bias_factor": 464.0
+                },
+                {
+                  "dx": "0x50",
+                  "bias_factor": 2496.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 2,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 64.0,
+              "mean_bias_factor": 58.666666666666664,
+              "best_dx": "0xe3f5",
+              "evals": [
+                {
+                  "dx": "0xe3f5",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x32ee",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x64b9",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0x88bc",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0xf19a",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xda84",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2400.0,
+              "mean_bias_factor": 474.6666666666667,
+              "best_dx": "0x2",
+              "evals": [
+                {
+                  "dx": "0x2",
+                  "bias_factor": 2400.0
+                },
+                {
+                  "dx": "0x3b04",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x3008",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0x20d0",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0xa52c",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x1a0",
+                  "bias_factor": 80.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 1392.0,
+              "mean_bias_factor": 285.3333333333333,
+              "best_dx": "0x7000",
+              "evals": [
+                {
+                  "dx": "0x7000",
+                  "bias_factor": 1392.0
+                },
+                {
+                  "dx": "0xd765",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x4302",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x4d81",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x74f7",
+                  "bias_factor": 48.0
+                },
+                {
+                  "dx": "0xab17",
+                  "bias_factor": 80.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 3,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 64.0,
+              "mean_bias_factor": 64.0,
+              "best_dx": "0x39e9",
+              "evals": [
+                {
+                  "dx": "0x39e9",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xcd3e",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x4279",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xd79d",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x23d4",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xec4a",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2880.0,
+              "mean_bias_factor": 549.3333333333334,
+              "best_dx": "0x50",
+              "evals": [
+                {
+                  "dx": "0x42d9",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xa36a",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x340",
+                  "bias_factor": 112.0
+                },
+                {
+                  "dx": "0x4d0",
+                  "bias_factor": 96.0
+                },
+                {
+                  "dx": "0x401",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x50",
+                  "bias_factor": 2880.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 544.0,
+              "mean_bias_factor": 152.0,
+              "best_dx": "0x500",
+              "evals": [
+                {
+                  "dx": "0x9b66",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x2d91",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x500",
+                  "bias_factor": 544.0
+                },
+                {
+                  "dx": "0x685",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xc4ba",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x1e4f",
+                  "bias_factor": 80.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 4,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 66.66666666666667,
+              "best_dx": "0xab06",
+              "evals": [
+                {
+                  "dx": "0xab06",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0xe453",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x4b68",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xfca8",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x3696",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x1618",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 3600.0,
+              "mean_bias_factor": 922.6666666666666,
+              "best_dx": "0x8000",
+              "evals": [
+                {
+                  "dx": "0x20c0",
+                  "bias_factor": 240.0
+                },
+                {
+                  "dx": "0xc000",
+                  "bias_factor": 1248.0
+                },
+                {
+                  "dx": "0x3400",
+                  "bias_factor": 96.0
+                },
+                {
+                  "dx": "0x9",
+                  "bias_factor": 272.0
+                },
+                {
+                  "dx": "0x8000",
+                  "bias_factor": 3600.0
+                },
+                {
+                  "dx": "0x159",
+                  "bias_factor": 80.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 3600.0,
+              "mean_bias_factor": 789.3333333333334,
+              "best_dx": "0x8000",
+              "evals": [
+                {
+                  "dx": "0xd000",
+                  "bias_factor": 192.0
+                },
+                {
+                  "dx": "0x8000",
+                  "bias_factor": 3600.0
+                },
+                {
+                  "dx": "0x9",
+                  "bias_factor": 288.0
+                },
+                {
+                  "dx": "0x300",
+                  "bias_factor": 352.0
+                },
+                {
+                  "dx": "0x67fd",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0xe",
+                  "bias_factor": 240.0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "generation": 5,
+          "domain": "spn",
+          "rounds": 4,
+          "policies": {
+            "random": {
+              "policy": "random",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 80.0,
+              "mean_bias_factor": 69.33333333333333,
+              "best_dx": "0x975e",
+              "evals": [
+                {
+                  "dx": "0x259d",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x975e",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x736f",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x762c",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x5950",
+                  "bias_factor": 80.0
+                },
+                {
+                  "dx": "0x7be8",
+                  "bias_factor": 64.0
+                }
+              ]
+            },
+            "adaptive_memory": {
+              "policy": "adaptive_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2336.0,
+              "mean_bias_factor": 613.3333333333334,
+              "best_dx": "0xa0",
+              "evals": [
+                {
+                  "dx": "0xb",
+                  "bias_factor": 208.0
+                },
+                {
+                  "dx": "0xa0",
+                  "bias_factor": 2336.0
+                },
+                {
+                  "dx": "0x2e00",
+                  "bias_factor": 144.0
+                },
+                {
+                  "dx": "0x100",
+                  "bias_factor": 736.0
+                },
+                {
+                  "dx": "0x20b0",
+                  "bias_factor": 128.0
+                },
+                {
+                  "dx": "0x402",
+                  "bias_factor": 128.0
+                }
+              ]
+            },
+            "ablation_no_memory": {
+              "policy": "ablation_no_memory",
+              "domain": "spn",
+              "rounds": 4,
+              "budget": 6,
+              "n_samples": 4096,
+              "best_bias_factor": 2336.0,
+              "mean_bias_factor": 885.3333333333334,
+              "best_dx": "0x50",
+              "evals": [
+                {
+                  "dx": "0x50",
+                  "bias_factor": 2336.0
+                },
+                {
+                  "dx": "0xf",
+                  "bias_factor": 256.0
+                },
+                {
+                  "dx": "0x1476",
+                  "bias_factor": 64.0
+                },
+                {
+                  "dx": "0x500",
+                  "bias_factor": 672.0
+                },
+                {
+                  "dx": "0x30",
+                  "bias_factor": 1920.0
+                },
+                {
+                  "dx": "0xc798",
+                  "bias_factor": 64.0
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "summaries": {
+        "random": {
+          "best_per_gen": [
+            80.0,
+            80.0,
+            64.0,
+            64.0,
+            80.0,
+            80.0
+          ],
+          "mean_per_gen": [
+            69.33333333333333,
+            69.33333333333333,
+            58.666666666666664,
+            64.0,
+            66.66666666666667,
+            69.33333333333333
+          ],
+          "overall_best": 80.0,
+          "overall_mean": 74.66666666666667,
+          "gen0_best": 80.0,
+          "last_best": 80.0,
+          "improvement_last_minus_gen0": 0.0
+        },
+        "adaptive_memory": {
+          "best_per_gen": [
+            1376.0,
+            5312.0,
+            2400.0,
+            2880.0,
+            3600.0,
+            2336.0
+          ],
+          "mean_per_gen": [
+            448.0,
+            1264.0,
+            474.6666666666667,
+            549.3333333333334,
+            922.6666666666666,
+            613.3333333333334
+          ],
+          "overall_best": 5312.0,
+          "overall_mean": 2984.0,
+          "gen0_best": 1376.0,
+          "last_best": 2336.0,
+          "improvement_last_minus_gen0": 960.0
+        },
+        "ablation_no_memory": {
+          "best_per_gen": [
+            2992.0,
+            2496.0,
+            1392.0,
+            544.0,
+            3600.0,
+            2336.0
+          ],
+          "mean_per_gen": [
+            560.0,
+            642.6666666666666,
+            285.3333333333333,
+            152.0,
+            789.3333333333334,
+            885.3333333333334
+          ],
+          "overall_best": 3600.0,
+          "overall_mean": 2226.6666666666665,
+          "gen0_best": 2992.0,
+          "last_best": 2336.0,
+          "improvement_last_minus_gen0": -656.0
+        }
+      },
+      "transfer": {
+        "task": "transfer_spn_diff_memory_to_feistel_diff",
+        "budget": 6,
+        "n_samples": 4096,
+        "rounds": 4,
+        "direct_transfer_best": 5152.0,
+        "adapted_transfer_best": 5152.0,
+        "no_transfer_random_best": 1360.0,
+        "random_transfer_control_best": 304.0,
+        "direct_minus_no_transfer": 3792.0,
+        "adapted_minus_no_transfer": 3792.0,
+        "details": {
+          "direct": {
+            "policy": "direct_transfer",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 5152.0,
+            "mean_bias_factor": 2328.0,
+            "best_dx": "0x2030",
+            "evals": [
+              {
+                "dx": "0xc000",
+                "bias_factor": 2336.0
+              },
+              {
+                "dx": "0x1",
+                "bias_factor": 2784.0
+              },
+              {
+                "dx": "0x2030",
+                "bias_factor": 5152.0
+              },
+              {
+                "dx": "0x1002",
+                "bias_factor": 880.0
+              },
+              {
+                "dx": "0xaa4",
+                "bias_factor": 208.0
+              },
+              {
+                "dx": "0x2705",
+                "bias_factor": 2608.0
+              }
+            ]
+          },
+          "adapted": {
+            "policy": "adaptive_memory",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 5152.0,
+            "mean_bias_factor": 2328.0,
+            "best_dx": "0x2030",
+            "evals": [
+              {
+                "dx": "0xc000",
+                "bias_factor": 2336.0
+              },
+              {
+                "dx": "0x1",
+                "bias_factor": 2784.0
+              },
+              {
+                "dx": "0x2030",
+                "bias_factor": 5152.0
+              },
+              {
+                "dx": "0x1002",
+                "bias_factor": 880.0
+              },
+              {
+                "dx": "0xaa4",
+                "bias_factor": 208.0
+              },
+              {
+                "dx": "0x2705",
+                "bias_factor": 2608.0
+              }
+            ]
+          },
+          "no_transfer": {
+            "policy": "random",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 1360.0,
+            "mean_bias_factor": 394.6666666666667,
+            "best_dx": "0x750f",
+            "evals": [
+              {
+                "dx": "0x89f9",
+                "bias_factor": 256.0
+              },
+              {
+                "dx": "0xa46d",
+                "bias_factor": 128.0
+              },
+              {
+                "dx": "0x3d6b",
+                "bias_factor": 144.0
+              },
+              {
+                "dx": "0x6d8",
+                "bias_factor": 320.0
+              },
+              {
+                "dx": "0x750f",
+                "bias_factor": 1360.0
+              },
+              {
+                "dx": "0xc5a6",
+                "bias_factor": 160.0
+              }
+            ]
+          },
+          "random_transfer_control": {
+            "policy": "direct_transfer",
+            "domain": "feistel",
+            "rounds": 4,
+            "budget": 6,
+            "n_samples": 4096,
+            "best_bias_factor": 304.0,
+            "mean_bias_factor": 213.33333333333334,
+            "best_dx": "0x8f77",
+            "evals": [
+              {
+                "dx": "0x7cec",
+                "bias_factor": 192.0
+              },
+              {
+                "dx": "0xa5fb",
+                "bias_factor": 176.0
+              },
+              {
+                "dx": "0xf48f",
+                "bias_factor": 224.0
+              },
+              {
+                "dx": "0x8f77",
+                "bias_factor": 304.0
+              },
+              {
+                "dx": "0xc11d",
+                "bias_factor": 160.0
+              },
+              {
+                "dx": "0xf3ba",
+                "bias_factor": 224.0
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_s": 66.835,
+  "notes": [
+    "Scoped toy SPN/Feistel domain only; sampled bias estimator (not full 65536 enumeration).",
+    "Multi-seed (3) but small budget; not independent external replication.",
+    "No AGI/RSI/full-RSI claim. Second/third-order RSI not established by this experiment."
+  ]
+}

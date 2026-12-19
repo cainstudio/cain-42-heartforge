@@ -35,3 +35,20 @@ IMPLEMENTED / TESTED / EXPERIMENTALLY VALIDATED / FORMALLY VERIFIED / INDEPENDEN
 | RSI-X second-order improvement on research process | NOT ESTABLISHED | no measured second-order gain |
 | SAT/SMT/real cryptanalysis | NOT COMPLETED | no solver installed; no real targets |
 | Independent replication | NOT COMPLETED | 0 |
+
+
+## Genesis IV (scoped, 2026-12-19)
+
+| Gate | Status | Evidence |
+|---|---|---|
+| A. Mathematical discovery improvements | PARTIAL/EXPERIMENTAL | Structured search > random on toy SPN sampled bias metric (primary pass), but noisy/small scale |
+| B. New research-method inventions | NOT ESTABLISHED | Fixed operator family only; no novel operator invention demonstrated |
+| C. Multi-seed reproducibility | PARTIAL (3 seeds) | `reports/crypton_genesis_iv/summary.json` (seeds 0,1,2); not external replication |
+| D. Unseen-problem generalization | PARTIAL | Transfer to Feistel showed delta over no-transfer; mechanism ambiguous (operator generality) |
+| E. Cross-domain transfer | NOT ESTABLISHED (ambiguous) | `CRYPTON_CROSS_DOMAIN_TRANSFER.md`; direct==adapted; random-transfer control mixed |
+| F. Research-method improvement across generations | NOT ESTABLISHED | Adaptive did not beat no-memory ablation (negative) |
+| G. Retention of verified discoveries | PARTIAL | Memory ledger/artifacts persisted; inheritance benefit not proven |
+| H. Counterexample-guided improvement | PARTIAL | Lamport misuse counterexample documented; no automated counterexample-guided synthesis loop |
+| I. Independent verification | NOT COMPLETED (external) | Local manifest verification ok; no third-party run |
+| J. Public evidence publication | PENDING VERIFICATION (this commit) | branch research/crypton-genesis-iv to be pushed and verified |
+
