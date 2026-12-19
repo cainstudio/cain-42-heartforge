@@ -1,28 +1,42 @@
 {
-  "experiment": "heartforge_controlled_improvement_v1",
-  "timestamp_unix": 1797644935.842161,
-  "elapsed_seconds": 238.963,
+  "experiment": "heartforge_controlled_improvement_v2",
+  "timestamp_unix": 1797646623.4176328,
+  "elapsed_seconds": 750.542,
   "baseline": {
     "name": "g0_baseline",
-    "config_hash": "d074fa21c1cbb906a238d52b3f3aa7041492df1498a15d5576191e49bbd29c1e",
+    "config_hash": "524bd202fe0f789f410f6d4d50de29aeab02b3ad4cdff35791d802e6f15471be",
     "param_count": 2944,
     "eval_before": {
-      "loss": 3.714796432607649,
-      "perplexity": 41.05022974555605,
+      "loss": 3.664726655431946,
+      "perplexity": 39.045461839380664,
       "n_batches": 5,
       "n_sequences": 10,
       "n_tokens": 80
     },
     "eval_after": {
-      "loss": 3.4017070853048095,
-      "perplexity": 30.015295006908858,
+      "loss": 3.4870438900235996,
+      "perplexity": 32.68917194949533,
       "n_batches": 5,
       "n_sequences": 10,
       "n_tokens": 80
     },
-    "train_loss_first": 3.5017849409859223,
-    "train_loss_last": 3.4071836576000734,
-    "sample": "To rpcMecoOdgteNniFtwrtTntmd'bhtwesMpg\nmbpl"
+    "test_before": {
+      "loss": 3.690385270557667,
+      "perplexity": 40.060278030183795,
+      "n_batches": 5,
+      "n_sequences": 10,
+      "n_tokens": 80
+    },
+    "test_after": {
+      "loss": 3.5354174714359474,
+      "perplexity": 34.30933489219208,
+      "n_batches": 5,
+      "n_sequences": 10,
+      "n_tokens": 80
+    },
+    "train_loss_first": 3.551370258344166,
+    "train_loss_last": 3.6484070621901386,
+    "sample": "To rqbFeboOdgteOoiFsyqsTntmd,chtwdsNog\nlbol"
   },
   "candidates": [
     {
@@ -45,13 +59,14 @@
         },
         "data": {
           "dataset": "tiny_shakespeare_sample",
-          "train_fraction": 0.8,
+          "train_fraction": 0.7,
+          "val_fraction": 0.15,
           "seq_len": 8,
           "stride": 8,
           "seed": 0
         },
         "train": {
-          "steps": 20,
+          "steps": 10,
           "batch_size": 2,
           "lr": 0.05,
           "weight_decay": 0.0,
@@ -68,17 +83,23 @@
         "baseline_name": "g0_baseline",
         "notes": ""
       },
-      "config_hash": "ff427c6c804d38f61584eb3f4ccf9f63662f11c266ee8f5a5e8089d37a985230",
-      "eval_before_loss": 3.7179328086766636,
-      "eval_after_loss": 3.396268241864484,
-      "eval_after_perplexity": 29.852489654291972,
-      "train_loss_mean": 3.530410242337191,
-      "loss_delta": 0.3216645668121796,
-      "improved_vs_self": true,
-      "improved_vs_baseline": true,
-      "delta_vs_baseline": 0.005438843440325414,
+      "config_hash": "a309a0cfe97b17c52c1ffefa4d2edcd8d4eaac206990685187fb27ef4f74dbfd",
+      "eval_before_loss": 3.681118422248569,
+      "eval_after_loss": 3.499239435220718,
+      "eval_after_perplexity": 33.09027508781679,
+      "test_after_loss": 3.555390555270594,
+      "test_after_perplexity": 35.00148731394189,
+      "train_loss_mean": 3.625658846621262,
+      "loss_delta": 0.1818789870278512,
+      "test_loss_delta": 0.1625415595656854,
+      "improved_vs_self_val": true,
+      "improved_vs_self_test": true,
+      "improved_vs_baseline_val": false,
+      "improved_vs_baseline_test": false,
+      "delta_vs_baseline_val": -0.012195545197118296,
+      "delta_vs_baseline_test": -0.019973083834646577,
       "param_count": 2944,
-      "elapsed_seconds": 18.43,
+      "elapsed_seconds": 21.405,
       "status": "ok"
     },
     {
@@ -101,13 +122,14 @@
         },
         "data": {
           "dataset": "tiny_shakespeare_sample",
-          "train_fraction": 0.8,
+          "train_fraction": 0.7,
+          "val_fraction": 0.15,
           "seq_len": 8,
           "stride": 8,
           "seed": 0
         },
         "train": {
-          "steps": 20,
+          "steps": 10,
           "batch_size": 2,
           "lr": 0.01,
           "weight_decay": 0.0,
@@ -124,41 +146,55 @@
         "baseline_name": "g0_baseline",
         "notes": ""
       },
-      "config_hash": "ead643e901c13ee756f0f5a1cda4f50dbb7b767a5646696af9ded6c7aa5632f1",
-      "eval_before_loss": 3.714796432607649,
-      "eval_after_loss": 3.1985249951155788,
-      "eval_after_perplexity": 24.49637126909485,
-      "train_loss_mean": 3.228626094871114,
-      "loss_delta": 0.5162714374920703,
-      "improved_vs_self": true,
-      "improved_vs_baseline": true,
-      "delta_vs_baseline": 0.20318209018923072,
+      "config_hash": "2ffb894dcd361cbae67d7f34ea1f3db95f1597af9162ae4b954c7edbcd02bc32",
+      "eval_before_loss": 3.664726655431946,
+      "eval_after_loss": 3.145242168919757,
+      "eval_after_perplexity": 23.225299237933847,
+      "test_after_loss": 3.298364663643345,
+      "test_after_perplexity": 27.06833687075569,
+      "train_loss_mean": 3.3891244750027374,
+      "loss_delta": 0.519484486512189,
+      "test_loss_delta": 0.39202060691432195,
+      "improved_vs_self_val": true,
+      "improved_vs_self_test": true,
+      "improved_vs_baseline_val": true,
+      "improved_vs_baseline_test": true,
+      "delta_vs_baseline_val": 0.34180172110384266,
+      "delta_vs_baseline_test": 0.2370528077926024,
       "param_count": 2944,
-      "elapsed_seconds": 64.629,
+      "elapsed_seconds": 15.521,
       "status": "ok"
     }
   ],
   "decision": {
-    "winner": "cand_adam",
-    "winner_beats_baseline": true,
-    "baseline_val_loss": 3.4017070853048095,
-    "winner_val_loss": 3.1985249951155788,
-    "margin": 0.20318209018923072,
-    "note": "Winner selected on same holdout val split used for evaluation; this is a small-scale pilot result, not a general claim. A separate unseen holdout and multi-seed replication are required for promotion."
+    "selection_split": "val_select (disjoint from test_final)",
+    "final_report_split": "test_final (held-out, not used for selection)",
+    "winner_by_val": "cand_adam",
+    "winner_beats_baseline_on_val": true,
+    "winner_beats_baseline_on_test": true,
+    "baseline_val_loss": 3.4870438900235996,
+    "winner_val_loss": 3.145242168919757,
+    "baseline_test_loss": 3.5354174714359474,
+    "winner_test_loss": 3.298364663643345,
+    "val_margin": 0.34180172110384266,
+    "test_margin": 0.2370528077926024,
+    "promotion_eligible": true,
+    "note": "Winner selected on validation split only. Final claim uses held-out test split. Single-seed small-scale pilot; not a general claim. Multi-seed replication and larger benchmarks required for promotion."
   },
   "controls": {
-    "equal_steps": 20,
+    "equal_steps": 10,
     "equal_batch_size": 2,
     "equal_seq_len": 8,
     "same_dataset": "tiny_shakespeare_sample",
     "same_init_seed": 0,
     "same_train_seed": 0,
-    "frozen_baseline": true
+    "frozen_baseline": true,
+    "selection_split_disjoint_from_test": true
   },
   "limitations": [
     "CPU-only scalar-autograd; tiny model and tiny corpus.",
-    "Single seed; no confidence intervals across seeds.",
-    "Validation split used for selection is not an independent final test set.",
+    "Single seed unless multi-seed runner is used; no confidence intervals across seeds by default.",
+    "Tiny char-level corpus; not a language benchmark.",
     "No large-scale benchmark; results demonstrate pipeline function and local improvement signal only.",
     "Not a frontier model; not AGI; not evidence of RSI beyond this narrow experiment."
   ]

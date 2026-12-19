@@ -1,0 +1,12 @@
+{
+  "baseline/checkpoint.json": "22328f479909fc1313f74614794fb13848fe3a37bcc589b2eb73569babfc9f22",
+  "baseline/summary.json": "df45a1fd0e2da7fd883051cb9ce700532cab6a0edac8b3674ac433472fcecce7",
+  "baseline/train_losses.json": "5870325a979c01785167c14f5d301243362b841631b4c25ebcaf729747b35d0e",
+  "candidates/cand_adam/checkpoint.json": "18c9f6099d497070974e6b30291ac4bef2c8a22d346292af90b7f729293bf8be",
+  "candidates/cand_adam/summary.json": "91411b459514c4e6a6591220105f5402e240d1487320cbd81b845e6cc58871c3",
+  "candidates/cand_adam/train_losses.json": "2448a30f70a31eb2fd2b76dfd60013bd8e0991b92ea1360e111d037c24bf25c7",
+  "candidates/cand_tanh/checkpoint.json": "1ed7698ab2b24d09976d8477f404f84c3927acbec359b19410b1f616c4395904",
+  "candidates/cand_tanh/summary.json": "e83cdca6e269b804cc7e0f89452d99db1215fcc67c5a023133906e612e3f5675",
+  "candidates/cand_tanh/train_losses.json": "1f3a2feebf5b1180c7068d4921a08a3acafcdc37400c3a1357e564c9a2d27b4c",
+  "experiment_report.json": "53ea389b6ad63ced8a21392ad635ab144056e560ae3468e5658798115d7200c9"
+}

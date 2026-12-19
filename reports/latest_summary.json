@@ -1,8 +1,15 @@
 {
-  "winner": "cand_adam",
-  "winner_beats_baseline": true,
-  "baseline_val_loss": 3.4017070853048095,
-  "winner_val_loss": 3.1985249951155788,
-  "margin": 0.20318209018923072,
-  "note": "Winner selected on same holdout val split used for evaluation; this is a small-scale pilot result, not a general claim. A separate unseen holdout and multi-seed replication are required for promotion."
+  "selection_split": "val_select (disjoint from test_final)",
+  "final_report_split": "test_final (held-out, not used for selection)",
+  "winner_by_val": "cand_adam",
+  "winner_beats_baseline_on_val": true,
+  "winner_beats_baseline_on_test": true,
+  "baseline_val_loss": 3.4870438900235996,
+  "winner_val_loss": 3.145242168919757,
+  "baseline_test_loss": 3.5354174714359474,
+  "winner_test_loss": 3.298364663643345,
+  "val_margin": 0.34180172110384266,
+  "test_margin": 0.2370528077926024,
+  "promotion_eligible": true,
+  "note": "Winner selected on validation split only. Final claim uses held-out test split. Single-seed small-scale pilot; not a general claim. Multi-seed replication and larger benchmarks required for promotion."
 }

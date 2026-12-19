@@ -204,9 +204,11 @@ def run_controlled_experiment(out_dir: str | Path, steps: int = 40, n_candidates
     }
     (out / "experiment_report.json").write_text(json.dumps(report, indent=2))
 
-    # write a small evidence manifest
+    # write a small evidence manifest (exclude the manifest itself)
     manifest = {}
-    for p in sorted(out.rglob("*.json")):
-        manifest[str(p.relative_to(out))] = _sha256_file(p)
+    for fp in sorted(out.rglob("*.json")):
+        if fp.name == "evidence_manifest_sha256.json":
+            continue
+        manifest[str(fp.relative_to(out))] = _sha256_file(fp)
     (out / "evidence_manifest_sha256.json").write_text(json.dumps(manifest, indent=2))
     return report
