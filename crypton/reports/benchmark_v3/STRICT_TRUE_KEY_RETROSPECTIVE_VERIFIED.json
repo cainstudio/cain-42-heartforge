@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "mismatches": [],
+  "by_method": {
+    "baseline_random_budget": {
+      "true_key_success": 1,
+      "oracle_match": 5,
+      "false_positive": 4,
+      "failure": 95,
+      "n": 100,
+      "true_key_success_rate": 0.01,
+      "oracle_match_rate": 0.05,
+      "false_positive_rate": 0.04,
+      "failure_rate": 0.95
+    },
+    "cand_ddt_guided": {
+      "true_key_success": 4,
+      "oracle_match": 7,
+      "false_positive": 3,
+      "failure": 93,
+      "n": 100,
+      "true_key_success_rate": 0.04,
+      "oracle_match_rate": 0.07,
+      "false_positive_rate": 0.03,
+      "failure_rate": 0.93
+    },
+    "cand_beam_ddt": {
+      "true_key_success": 16,
+      "oracle_match": 31,
+      "false_positive": 15,
+      "failure": 69,
+      "n": 100,
+      "true_key_success_rate": 0.16,
+      "oracle_match_rate": 0.31,
+      "false_positive_rate": 0.15,
+      "failure_rate": 0.69
+    },
+    "cand_diversity_beam": {
+      "true_key_success": 7,
+      "oracle_match": 16,
+      "false_positive": 9,
+      "failure": 84,
+      "n": 100,
+      "true_key_success_rate": 0.07,
+      "oracle_match_rate": 0.16,
+      "false_positive_rate": 0.09,
+      "failure_rate": 0.84
+    },
+    "ablation_no_diversity": {
+      "true_key_success": 6,
+      "oracle_match": 19,
+      "false_positive": 13,
+      "failure": 81,
+      "n": 100,
+      "true_key_success_rate": 0.06,
+      "oracle_match_rate": 0.19,
+      "false_positive_rate": 0.13,
+      "failure_rate": 0.81
+    }
+  }
+}
