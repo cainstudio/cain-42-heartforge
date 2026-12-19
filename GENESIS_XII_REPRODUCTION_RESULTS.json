@@ -1,0 +1,15 @@
+{
+  "command": "python3 crypton/run_genesis_xii.py (clean temp copy)",
+  "exit_code": 0,
+  "numeric_match": true,
+  "bit_identical_hash_match": false,
+  "reason_hash_diff": "timestamps in applied_unix/registry updated_unix",
+  "original_hash": "dfda053ee964a0de53bcbec4f4ffad776b8f714bb18101faf35f35898b0fcfad",
+  "repro_hash": "69d5af121cf34f1777202a0020414e0c34dd85cef62207d456b07a2c7836aa78",
+  "reproduced_values": {
+    "baseline_mean": 0.12,
+    "gen1": 0.05,
+    "gen2": 0.03,
+    "gen3": 0.1
+  }
+}

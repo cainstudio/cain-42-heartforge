@@ -1,0 +1,45 @@
+{
+  "audited_commit": "2645cf09f44d00ffd51615305b84a6fc241150bf",
+  "current_head_at_audit": "2645cf09f44d00ffd51615305b84a6fc241150bf",
+  "remote_head_at_audit": "2645cf09f44d00ffd51615305b84a6fc241150bf",
+  "note": "HEAD matched reported commit at audit start.",
+  "file_hashes": {
+    "crypton/run_genesis_xii.py": "4d3aacc65d2ef31741e5dfab0120bbadc34b30419e2085593e47749949ee21a4",
+    "crypton/promotion_engine.py": "cc24ef7dacdd06850e1daa37a793307a663d29bcd65be47afc22da5b6174e1ea",
+    "crypton/promotion_verifier.py": "dda15019d4072425b327f4c18f80a217269186daffe24c9317c44478c3ee9c80",
+    "crypton/experiment_selector.py": "fd32abb7b3eb16306801eba121912d9ca573c1433b65e41ef46e2cf07dc1139d",
+    "crypton/reports/genesis_xii/results.json": "dfda053ee964a0de53bcbec4f4ffad776b8f714bb18101faf35f35898b0fcfad",
+    "GENESIS_XII_FINAL_REPORT.md": "e149855ff5fe05ff5b00794712137814e8d7a9909d358a7c404895e04bf72362",
+    "GENESIS_XII_PREREGISTRATION.md": "3b306af60e9af267e81952609cbacecd88d3dfb1d8cf494b984ec155b0ebc76a",
+    "GENESIS_XII_INHERITANCE_AUDIT.md": "44ab8a6777ef0d66c721f51646c74e64293afcca84dd186219e1430c53c107a6"
+  },
+  "generations": [
+    {
+      "generation": 1,
+      "selection": "select_candidates(reg, available-tried) -> cand_ddt_no_refine",
+      "evaluation": "eval_method(ddt_ranking_no_refinement) over 5 seeds",
+      "decision": "REJECT",
+      "verifier": "verify_decision -> ok true (rule check only)",
+      "apply": "apply_decision -> REJECTED",
+      "state_change": "cand_ddt_no_refine status PROPOSED->REJECTED"
+    },
+    {
+      "generation": 2,
+      "selection": "select_candidates(reg, available-tried) -> cand_random_no_refine (ddt excluded by tried; status REJECTED)",
+      "evaluation": "eval_method(random_ranking_no_refinement)",
+      "decision": "REJECT",
+      "verifier": "ok true (rule check only)",
+      "apply": "REJECTED",
+      "state_change": "cand_random_no_refine PROPOSED->REJECTED"
+    },
+    {
+      "generation": 3,
+      "selection": "select_candidates(reg, available-tried) -> cand_refine_only",
+      "evaluation": "eval_method(local_refinement_only_random_seeds)",
+      "decision": "REJECT",
+      "verifier": "ok true (rule check only)",
+      "apply": "REJECTED",
+      "state_change": "cand_refine_only PROPOSED->REJECTED"
+    }
+  ]
+}

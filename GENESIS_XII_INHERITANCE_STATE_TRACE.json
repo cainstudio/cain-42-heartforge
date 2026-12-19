@@ -1,0 +1,25 @@
+{
+  "initial": {
+    "cand_ddt_no_refine": "PROPOSED",
+    "cand_random_no_refine": "PROPOSED",
+    "cand_refine_only": "PROPOSED",
+    "cand_random_plus_refine": "PROPOSED",
+    "cand_ddt_plus_refine": "PROPOSED"
+  },
+  "after_gen1": {
+    "cand_ddt_no_refine": "REJECTED",
+    "others": "PROPOSED"
+  },
+  "after_gen2": {
+    "cand_ddt_no_refine": "REJECTED",
+    "cand_random_no_refine": "REJECTED",
+    "others": "PROPOSED"
+  },
+  "after_gen3": {
+    "cand_ddt_no_refine": "REJECTED",
+    "cand_random_no_refine": "REJECTED",
+    "cand_refine_only": "REJECTED",
+    "others": "PROPOSED"
+  },
+  "selector_effect": "Rejected candidates excluded by status; tried-list also prevents reselection. No new strategies invented."
+}
