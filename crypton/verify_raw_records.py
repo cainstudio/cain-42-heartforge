@@ -7,13 +7,20 @@ from typing import Dict, Any, List
 
 def recompute(records: List[Dict[str,Any]]) -> Dict[str,Any]:
     n=len(records)
-    true_ok=sum(1 for r in records if r['true_key_success'])
-    oracle=sum(1 for r in records if r['oracle_match'])
-    fp=sum(1 for r in records if r['false_positive'])
-    fail=sum(1 for r in records if r['failure'])
+    true_ok=0; oracle=0; fp=0; fail=0
     # consistency checks
     errors=[]
+    seen=set()
     for i,r in enumerate(records):
+        key=(r.get('generation'),r.get('system'),r.get('seed'),r.get('instance_index'),r.get('candidate_id'))
+        if key in seen:
+            errors.append({'i':i,'err':'duplicate record key','key':list(key)})
+        seen.add(key)
+        for f in ['experiment_id','generation','candidate_id','seed','instance_index','true_key','compute_budget']:
+            if f not in r: errors.append({'i':i,'err':f'missing {f}'})
+        tk=bool(r.get('true_key_success')); om=bool(r.get('oracle_match'))
+        fpf=bool(r.get('false_positive')); fl=bool(r.get('failure'))
+        true_ok+=int(tk); oracle+=int(om); fp+=int(fpf); fail+=int(fl)
         if r['true_key_success'] != (r['predicted_key']==r['true_key']):
             errors.append({'i':i,'err':'true_key_success mismatch'})
         if r['oracle_match'] and r['true_key_success'] and r['false_positive']:
