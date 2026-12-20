@@ -1,0 +1,1 @@
+{"auth_id":"AUTH-RSI-POLICY-SELECTION-V2-001","issued_at":"2026-12-20T00:00:00Z","issued_by":"CAIN-42-governance-local","scope":"crypton.toy_spn.benchmark","target":"toy_spn_16bit","max_budget":4096,"approved":true,"synthetic_only":true,"note":"Synthetic toy SPN only. NO AUTHORIZATION -> NO EXECUTION."}
