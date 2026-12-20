@@ -1,0 +1,6 @@
+Tamper test (local, 2026-12-20):
+- Copied repo without .git to temp dir.
+- Appended a newline to reports/evolution_viii/summary.json (manifest-covered file).
+- Ran ./cain-verify.
+- Result: exit 1, verdict FAIL, failures included ['repo_identity','evidence_manifests'].
+- Note: repo_identity failed because .git was absent in temp copy; evidence_manifests failed due to hash mismatch (the intended detection).

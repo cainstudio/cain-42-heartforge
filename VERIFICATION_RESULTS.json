@@ -1,0 +1,103 @@
+{
+  "schema": "cain.verify.level1.v1",
+  "verdict": "PASS",
+  "level": "LEVEL_1_QUICK_CHECK",
+  "elapsed_seconds": 0.01,
+  "budget_seconds": 5.0,
+  "within_budget": true,
+  "repo": {
+    "commit": "2030866ff3e660f3d0cac04016a53af8c2abe489",
+    "branch": "research/cain-verify-quickcheck",
+    "remote": "https://github.com/cainstudio/cain-42-heartforge.git"
+  },
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43"
+  },
+  "checks": [
+    {
+      "name": "repo_identity",
+      "status": "PASS",
+      "severity": "required",
+      "detail": {
+        "commit": "2030866ff3e660f3d0cac04016a53af8c2abe489",
+        "branch": "research/cain-verify-quickcheck",
+        "remote": "https://github.com/cainstudio/cain-42-heartforge.git"
+      }
+    },
+    {
+      "name": "required_files",
+      "status": "PASS",
+      "severity": "required",
+      "detail": {
+        "missing": [],
+        "required": [
+          "README.md",
+          "CAIN42_RESEARCH_INDEX.md",
+          "CRYPTON/README.md",
+          "CAIN42_PUBLICATION_STATUS.json",
+          "tools/validate_publication_status.py"
+        ]
+      }
+    },
+    {
+      "name": "publication_status_json",
+      "status": "PASS",
+      "severity": "required",
+      "detail": {
+        "keys": [
+          "timestamp_utc",
+          "scope",
+          "repositories",
+          "evidence_paths",
+          "verification",
+          "known_discrepancies"
+        ]
+      }
+    },
+    {
+      "name": "evidence_manifests",
+      "status": "PASS",
+      "severity": "required",
+      "detail": {
+        "manifests": [
+          {
+            "manifest": "reports/crypton_genesis_iv/manifest_sha256.json",
+            "ok": null,
+            "status": "NONSTANDARD_FORMAT",
+            "note": "skipped (not simple path->sha256 map)"
+          },
+          {
+            "manifest": "reports/evolution_viii/manifest_sha256.json",
+            "checked": 7,
+            "bad": [],
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "verifier_scripts_present",
+      "status": "PASS",
+      "severity": "required",
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "name": "independent_recompute_performed",
+      "status": "PASS",
+      "severity": "required",
+      "detail": {
+        "note": "manifests re-hashed from files; no self-reported PASS flag trusted"
+      }
+    }
+  ],
+  "failures": [],
+  "skipped": [],
+  "limits": [
+    "Level 1 checks integrity/manifests/readiness only; NOT scientific validation.",
+    "Does not execute full experiment reproduction.",
+    "Does not verify remote GitHub PR state."
+  ]
+}

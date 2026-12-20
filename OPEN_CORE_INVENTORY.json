@@ -1,0 +1,12 @@
+{
+  "schema": "cain.open_core_inventory.v1",
+  "timestamp_utc": "2026-12-20T00:00:00Z",
+  "scope": "audited in this session only (not full org inventory)",
+  "components": [
+    {"name":"cain-42-heartforge","url":"https://github.com/cainstudio/cain-42-heartforge","default_branch":"main","verified_heads":{"main":"ee2c1c9aeb0d391d8f6587dad6c079c6e6709b93","research/crypton-genesis-vii":"178b4422998b228ec95d7f4f483decdf685b3a67"},"classification":"B","classification_label":"Open-core/public research repo with executable public components","license":"see LICENSE in repo","public_executable":"partial (python scripts/tests/verifiers)","proprietary_or_unavailable":"some historical engines/evidence may require context; no proprietary weights required for verified toy scripts","independent_verification":"local manifest/recompute verifiers present","replication_status":"no independent external replication"}
+  ,{"name":"cain-42-rsi-x","url":"https://github.com/cainstudio/cain-42-rsi-x","default_branch":"main","verified_heads":{"main":"4d443f380f23ded0d206a48cffe9a691cac7385f"},"classification":"B","classification_label":"Public research repo with evidence package","license":"see repo","public_executable":"not re-run this session","proprietary_or_unavailable":"unknown/not audited deeply","independent_verification":"repo includes verifiers (not executed this session)","replication_status":"no independent external replication"}
+  ,{"name":"cain42-lsd-large-scale-discovery","url":"https://github.com/cainstudio/cain42-lsd-large-scale-discovery","default_branch":"main","verified_heads":{"main":"3d2929cc9fdb466721cc7d576a5d0bb2ae873885"},"classification":"B","classification_label":"Public research code with verifiable experiments","license":"see repo","public_executable":"yes (verify + small experiments)","proprietary_or_unavailable":"none required for audited checks","independent_verification":"clean-room verifier added in PR","replication_status":"no independent external replication"}
+  ],
+  "not_audited": "Full cainstudio org (1000+ repos) not exhaustively inventoried in this session.",
+  "limitations": ["Inventory is partial.", "Classification is provisional.", "No external audit performed."]
+}
