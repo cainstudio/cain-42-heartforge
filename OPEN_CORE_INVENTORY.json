@@ -1,0 +1,37 @@
+{
+  "generated_at_utc": "2026-12-20T01:40:00Z",
+  "scope": "Public CAIN-42 repos inspected in this session. Not a claim of full ecosystem completeness.",
+  "independent_external_audit": "NOT_YET_PERFORMED",
+  "verified_independent_external_replications": 0,
+  "components": [
+    {
+      "name": "cain-42-rsi-x",
+      "repo_url": "https://github.com/cainstudio/cain-42-rsi-x",
+      "default_branch": "main",
+      "verified_main_head_utc_2026_12_20": "511384101deeac7e7487b33dce3247f7750c143c",
+      "classification": "B_open_core_publicly_executable_research_artifact",
+      "license": "NO LICENSE FILE OBSERVED (rights unclear; verify before reuse)",
+      "public_source_complete_for_listed_checks": true,
+      "proprietary_dependencies_for_listed_checks": false,
+      "entrypoints": ["quick_verify.sh", "verification/offline_verifier.py", "verification/tamper_tests/tamper_test.py", "experiments/higher_order_protocol_2026-12-20/independent_eval.py", "run_rsix.py"],
+      "tests_or_checks_observed": ["offline_verifier PASS (specific checks)", "tamper_test PASS", "independent_recompute PASS", "pytest collected 0 tests on main (2026-12-20)"],
+      "reproduction": "See QUICK_VERIFY.md and REPRODUCIBILITY.md in repo",
+      "known_limitations": ["Synthetic/human-authored tasks; higher-order RSI mixed/unstable; no independent external replication; no sealed-holdout custodian boundary as defined by mission"]
+    },
+    {
+      "name": "cain-42-heartforge",
+      "repo_url": "https://github.com/cainstudio/cain-42-heartforge",
+      "default_branch": "main",
+      "verified_main_head_utc_2026_12_20": "1103d7ae6df60edabb7a06175540a00f74577a34",
+      "classification": "B_open_core_publicly_executable_research_artifact",
+      "license": "NO LICENSE FILE OBSERVED (rights unclear; verify before reuse)",
+      "public_source_complete_for_listed_checks": true,
+      "proprietary_dependencies_for_listed_checks": false,
+      "entrypoints": ["tests/test_smoke.py", "tools/validate_publication_status.py", "run_baseline.py (referenced)"],
+      "tests_or_checks_observed": ["python3 tests/test_smoke.py PASS 4/4 (2026-12-20)", "tools/validate_publication_status.py runs and checks real remote state (may flag stale recorded SHAs after merges)"],
+      "reproduction": "See README.md and CAIN42_REPRODUCE/QUICKSTART in repo",
+      "known_limitations": ["No CI on main; publication-status JSON can become stale after merges; research claims remain experimental; no independent external replication"]
+    }
+  ],
+  "not_inventoried_here": "Other cainstudio private/proprietary repos were not included in this public open-core inventory."
+}
