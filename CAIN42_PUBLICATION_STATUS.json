@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-20T00:00:00Z",
+  "timestamp_utc": "2026-12-20T00:30:00Z",
   "scope": "publication/discoverability status; not scientific validation",
   "repositories": {
     "heartforge": {
@@ -9,7 +9,7 @@
       "research_branch": "research/crypton-genesis-vii",
       "research_branch_head": "178b4422998b228ec95d7f4f483decdf685b3a67",
       "integration_branch": "research/integration-viii-evolution",
-      "integration_branch_head": "e88da5d47e7c15bd19af791f81d30dc4549ac02a",
+      "integration_branch_head": "db10a692ae9afee796dd5e29fef7c8be5d309fbf",
       "pull_request": {"number": 1, "url": "https://github.com/cainstudio/cain-42-heartforge/pull/1", "state": "open"}
     },
     "rsi_x": {
