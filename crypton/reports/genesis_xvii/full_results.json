@@ -1,0 +1,1367 @@
+{
+  "A_frozen": {
+    "generations": [
+      {
+        "generation": 1,
+        "n_candidates": 4,
+        "best_by_val": "prog_6744c1a2889c3abf",
+        "best_val_true_key": 0.16666666666666666,
+        "best_test_true_key": 0.016666666666666666,
+        "inherited_evidence": null,
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_f78d144c2ae16f72",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen baseline",
+              "structural_hash": "f78d144c2ae16f72"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.03333333333333333,
+              "oracle_match_count": 6,
+              "oracle_match_rate": 0.1,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 54,
+              "failure_rate": 0.9
+            }
+          },
+          {
+            "program": {
+              "id": "prog_6744c1a2889c3abf",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen variant",
+              "structural_hash": "6744c1a2889c3abf"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 3,
+              "true_key_success_rate": 0.16666666666666666,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.016666666666666666,
+              "oracle_match_count": 4,
+              "oracle_match_rate": 0.06666666666666667,
+              "false_positive_count": 3,
+              "false_positive_rate": 0.05,
+              "failure_count": 56,
+              "failure_rate": 0.9333333333333333
+            }
+          },
+          {
+            "program": {
+              "id": "prog_45749746330b72c9",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen ddt",
+              "structural_hash": "45749746330b72c9"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 2,
+              "oracle_match_rate": 0.1111111111111111,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 16,
+              "failure_rate": 0.8888888888888888
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 9,
+              "oracle_match_rate": 0.15,
+              "false_positive_count": 5,
+              "false_positive_rate": 0.08333333333333333,
+              "failure_count": 51,
+              "failure_rate": 0.85
+            }
+          },
+          {
+            "program": {
+              "id": "prog_aa0e1e7799a80f0d",
+              "seed_source": "random",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen larger seed frac",
+              "structural_hash": "aa0e1e7799a80f0d"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 12,
+              "oracle_match_rate": 0.2,
+              "false_positive_count": 8,
+              "false_positive_rate": 0.13333333333333333,
+              "failure_count": 48,
+              "failure_rate": 0.8
+            }
+          }
+        ]
+      },
+      {
+        "generation": 2,
+        "n_candidates": 4,
+        "best_by_val": "prog_aa0e1e7799a80f0d",
+        "best_val_true_key": 0.1111111111111111,
+        "best_test_true_key": 0.08333333333333333,
+        "inherited_evidence": null,
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_f78d144c2ae16f72",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen baseline",
+              "structural_hash": "f78d144c2ae16f72"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 8,
+              "oracle_match_rate": 0.13333333333333333,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 52,
+              "failure_rate": 0.8666666666666667
+            }
+          },
+          {
+            "program": {
+              "id": "prog_6744c1a2889c3abf",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen variant",
+              "structural_hash": "6744c1a2889c3abf"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 7,
+              "oracle_match_rate": 0.11666666666666667,
+              "false_positive_count": 3,
+              "false_positive_rate": 0.05,
+              "failure_count": 53,
+              "failure_rate": 0.8833333333333333
+            }
+          },
+          {
+            "program": {
+              "id": "prog_45749746330b72c9",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen ddt",
+              "structural_hash": "45749746330b72c9"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 8,
+              "true_key_success_rate": 0.13333333333333333,
+              "oracle_match_count": 13,
+              "oracle_match_rate": 0.21666666666666667,
+              "false_positive_count": 5,
+              "false_positive_rate": 0.08333333333333333,
+              "failure_count": 47,
+              "failure_rate": 0.7833333333333333
+            }
+          },
+          {
+            "program": {
+              "id": "prog_aa0e1e7799a80f0d",
+              "seed_source": "random",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen larger seed frac",
+              "structural_hash": "aa0e1e7799a80f0d"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.1111111111111111,
+              "oracle_match_count": 2,
+              "oracle_match_rate": 0.1111111111111111,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 16,
+              "failure_rate": 0.8888888888888888
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 5,
+              "true_key_success_rate": 0.08333333333333333,
+              "oracle_match_count": 10,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 5,
+              "false_positive_rate": 0.08333333333333333,
+              "failure_count": 50,
+              "failure_rate": 0.8333333333333334
+            }
+          }
+        ]
+      },
+      {
+        "generation": 3,
+        "n_candidates": 4,
+        "best_by_val": "prog_45749746330b72c9",
+        "best_val_true_key": 0.05555555555555555,
+        "best_test_true_key": 0.03333333333333333,
+        "inherited_evidence": null,
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_f78d144c2ae16f72",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen baseline",
+              "structural_hash": "f78d144c2ae16f72"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 7,
+              "true_key_success_rate": 0.11666666666666667,
+              "oracle_match_count": 8,
+              "oracle_match_rate": 0.13333333333333333,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.016666666666666666,
+              "failure_count": 52,
+              "failure_rate": 0.8666666666666667
+            }
+          },
+          {
+            "program": {
+              "id": "prog_6744c1a2889c3abf",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen variant",
+              "structural_hash": "6744c1a2889c3abf"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 5,
+              "true_key_success_rate": 0.08333333333333333,
+              "oracle_match_count": 8,
+              "oracle_match_rate": 0.13333333333333333,
+              "false_positive_count": 3,
+              "false_positive_rate": 0.05,
+              "failure_count": 52,
+              "failure_rate": 0.8666666666666667
+            }
+          },
+          {
+            "program": {
+              "id": "prog_45749746330b72c9",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen ddt",
+              "structural_hash": "45749746330b72c9"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.03333333333333333,
+              "oracle_match_count": 6,
+              "oracle_match_rate": 0.1,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 54,
+              "failure_rate": 0.9
+            }
+          },
+          {
+            "program": {
+              "id": "prog_aa0e1e7799a80f0d",
+              "seed_source": "random",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "frozen larger seed frac",
+              "structural_hash": "aa0e1e7799a80f0d"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 0,
+              "oracle_match_rate": 0.0,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 18,
+              "failure_rate": 1.0
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 8,
+              "oracle_match_rate": 0.13333333333333333,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 52,
+              "failure_rate": 0.8666666666666667
+            }
+          }
+        ]
+      }
+    ],
+    "n_records": 936
+  },
+  "B_evolving_inheritance": {
+    "generations": [
+      {
+        "generation": 1,
+        "n_candidates": 4,
+        "best_by_val": "prog_f78d144c2ae16f72",
+        "best_val_true_key": 0.16666666666666666,
+        "best_test_true_key": 0.05,
+        "inherited_evidence": {
+          "refinement_helped": true,
+          "best_config": {
+            "id": "prog_f78d144c2ae16f72",
+            "seed_source": "random",
+            "seed_frac": 0.02,
+            "refine_top": 12,
+            "refine_mode": "local_xor_delta",
+            "parent": null,
+            "hypothesis": "refinement helps (evidence-driven)",
+            "structural_hash": "f78d144c2ae16f72"
+          }
+        },
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_f78d144c2ae16f72",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "refinement helps (evidence-driven)",
+              "structural_hash": "f78d144c2ae16f72"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 3,
+              "true_key_success_rate": 0.16666666666666666,
+              "oracle_match_count": 5,
+              "oracle_match_rate": 0.2777777777777778,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 13,
+              "failure_rate": 0.7222222222222222
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 3,
+              "true_key_success_rate": 0.05,
+              "oracle_match_count": 9,
+              "oracle_match_rate": 0.15,
+              "false_positive_count": 6,
+              "false_positive_rate": 0.1,
+              "failure_count": 51,
+              "failure_rate": 0.85
+            }
+          },
+          {
+            "program": {
+              "id": "prog_66924367e95eaae8",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 8,
+              "refine_mode": "none",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "66924367e95eaae8"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.016666666666666666,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.05,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.03333333333333333,
+              "failure_count": 57,
+              "failure_rate": 0.95
+            }
+          },
+          {
+            "program": {
+              "id": "prog_8e927583ee1d6c09",
+              "seed_source": "random",
+              "seed_frac": 0.05,
+              "refine_top": 4,
+              "refine_mode": "none",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "8e927583ee1d6c09"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 3,
+              "true_key_success_rate": 0.16666666666666666,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.016666666666666666,
+              "oracle_match_count": 5,
+              "oracle_match_rate": 0.08333333333333333,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 55,
+              "failure_rate": 0.9166666666666666
+            }
+          },
+          {
+            "program": {
+              "id": "prog_0743bb6de3199353",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.05,
+              "refine_top": 4,
+              "refine_mode": "none",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "0743bb6de3199353"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 0,
+              "oracle_match_rate": 0.0,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 18,
+              "failure_rate": 1.0
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 5,
+              "true_key_success_rate": 0.08333333333333333,
+              "oracle_match_count": 9,
+              "oracle_match_rate": 0.15,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 51,
+              "failure_rate": 0.85
+            }
+          }
+        ]
+      },
+      {
+        "generation": 2,
+        "n_candidates": 4,
+        "best_by_val": "prog_bf9bd0df91a3dd25",
+        "best_val_true_key": 0.16666666666666666,
+        "best_test_true_key": 0.08333333333333333,
+        "inherited_evidence": {
+          "refinement_helped": true,
+          "best_config": {
+            "id": "prog_bf9bd0df91a3dd25",
+            "seed_source": "random",
+            "seed_frac": 0.1,
+            "refine_top": 8,
+            "refine_mode": "local_xor_delta",
+            "parent": "prog_de0be2140f31c80e",
+            "hypothesis": "mutation",
+            "structural_hash": "bf9bd0df91a3dd25"
+          }
+        },
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_de0be2140f31c80e",
+              "seed_source": "random",
+              "seed_frac": 0.1,
+              "refine_top": 8,
+              "refine_mode": "none",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "de0be2140f31c80e"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.016666666666666666,
+              "oracle_match_count": 5,
+              "oracle_match_rate": 0.08333333333333333,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 55,
+              "failure_rate": 0.9166666666666666
+            }
+          },
+          {
+            "program": {
+              "id": "prog_bf9bd0df91a3dd25",
+              "seed_source": "random",
+              "seed_frac": 0.1,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_de0be2140f31c80e",
+              "hypothesis": "mutation",
+              "structural_hash": "bf9bd0df91a3dd25"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 3,
+              "true_key_success_rate": 0.16666666666666666,
+              "oracle_match_count": 4,
+              "oracle_match_rate": 0.2222222222222222,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 14,
+              "failure_rate": 0.7777777777777778
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 5,
+              "true_key_success_rate": 0.08333333333333333,
+              "oracle_match_count": 13,
+              "oracle_match_rate": 0.21666666666666667,
+              "false_positive_count": 8,
+              "false_positive_rate": 0.13333333333333333,
+              "failure_count": 47,
+              "failure_rate": 0.7833333333333333
+            }
+          },
+          {
+            "program": {
+              "id": "prog_aa0e1e7799a80f0d",
+              "seed_source": "random",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "aa0e1e7799a80f0d"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.1111111111111111,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 12,
+              "oracle_match_rate": 0.2,
+              "false_positive_count": 8,
+              "false_positive_rate": 0.13333333333333333,
+              "failure_count": 48,
+              "failure_rate": 0.8
+            }
+          },
+          {
+            "program": {
+              "id": "prog_d86fc026c4451ca2",
+              "seed_source": "random",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "none",
+              "parent": "prog_aa0e1e7799a80f0d",
+              "hypothesis": "mutation",
+              "structural_hash": "d86fc026c4451ca2"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 5,
+              "true_key_success_rate": 0.08333333333333333,
+              "oracle_match_count": 7,
+              "oracle_match_rate": 0.11666666666666667,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.03333333333333333,
+              "failure_count": 53,
+              "failure_rate": 0.8833333333333333
+            }
+          }
+        ]
+      },
+      {
+        "generation": 3,
+        "n_candidates": 4,
+        "best_by_val": "prog_263271f465d448f2",
+        "best_val_true_key": 0.05555555555555555,
+        "best_test_true_key": 0.05,
+        "inherited_evidence": {
+          "refinement_helped": true,
+          "best_config": {
+            "id": "prog_263271f465d448f2",
+            "seed_source": "ddt_ranked",
+            "seed_frac": 0.01,
+            "refine_top": 8,
+            "refine_mode": "local_xor_delta",
+            "parent": null,
+            "hypothesis": "random",
+            "structural_hash": "263271f465d448f2"
+          }
+        },
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_57544232e57a67e5",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.02,
+              "refine_top": 16,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "57544232e57a67e5"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 2,
+              "oracle_match_rate": 0.1111111111111111,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 16,
+              "failure_rate": 0.8888888888888888
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 6,
+              "oracle_match_rate": 0.1,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.03333333333333333,
+              "failure_count": 54,
+              "failure_rate": 0.9
+            }
+          },
+          {
+            "program": {
+              "id": "prog_31523f5cb4be9182",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 16,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_57544232e57a67e5",
+              "hypothesis": "mutation",
+              "structural_hash": "31523f5cb4be9182"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 2,
+              "oracle_match_rate": 0.1111111111111111,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 16,
+              "failure_rate": 0.8888888888888888
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.016666666666666666,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.05,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.03333333333333333,
+              "failure_count": 57,
+              "failure_rate": 0.95
+            }
+          },
+          {
+            "program": {
+              "id": "prog_263271f465d448f2",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.01,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "263271f465d448f2"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 3,
+              "true_key_success_rate": 0.05,
+              "oracle_match_count": 6,
+              "oracle_match_rate": 0.1,
+              "false_positive_count": 3,
+              "false_positive_rate": 0.05,
+              "failure_count": 54,
+              "failure_rate": 0.9
+            }
+          },
+          {
+            "program": {
+              "id": "prog_6744c1a2889c3abf",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_31523f5cb4be9182",
+              "hypothesis": "mutation",
+              "structural_hash": "6744c1a2889c3abf"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 7,
+              "true_key_success_rate": 0.11666666666666667,
+              "oracle_match_count": 10,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 3,
+              "false_positive_rate": 0.05,
+              "failure_count": 50,
+              "failure_rate": 0.8333333333333334
+            }
+          }
+        ]
+      }
+    ],
+    "n_records": 936
+  },
+  "C_evolving_no_inheritance": {
+    "generations": [
+      {
+        "generation": 1,
+        "n_candidates": 4,
+        "best_by_val": "prog_45749746330b72c9",
+        "best_val_true_key": 0.2777777777777778,
+        "best_test_true_key": 0.03333333333333333,
+        "inherited_evidence": null,
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_f78d144c2ae16f72",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "refinement helps (evidence-driven)",
+              "structural_hash": "f78d144c2ae16f72"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 3,
+              "true_key_success_rate": 0.05,
+              "oracle_match_count": 6,
+              "oracle_match_rate": 0.1,
+              "false_positive_count": 3,
+              "false_positive_rate": 0.05,
+              "failure_count": 54,
+              "failure_rate": 0.9
+            }
+          },
+          {
+            "program": {
+              "id": "prog_14dd8319ee466e49",
+              "seed_source": "random",
+              "seed_frac": 0.1,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_f78d144c2ae16f72",
+              "hypothesis": "mutation",
+              "structural_hash": "14dd8319ee466e49"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.1111111111111111,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 6,
+              "true_key_success_rate": 0.1,
+              "oracle_match_count": 15,
+              "oracle_match_rate": 0.25,
+              "false_positive_count": 9,
+              "false_positive_rate": 0.15,
+              "failure_count": 45,
+              "failure_rate": 0.75
+            }
+          },
+          {
+            "program": {
+              "id": "prog_45749746330b72c9",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.02,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_f78d144c2ae16f72",
+              "hypothesis": "mutation",
+              "structural_hash": "45749746330b72c9"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 5,
+              "true_key_success_rate": 0.2777777777777778,
+              "oracle_match_count": 6,
+              "oracle_match_rate": 0.3333333333333333,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 12,
+              "failure_rate": 0.6666666666666666
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.03333333333333333,
+              "oracle_match_count": 6,
+              "oracle_match_rate": 0.1,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 54,
+              "failure_rate": 0.9
+            }
+          },
+          {
+            "program": {
+              "id": "prog_c7d2a9e498039981",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.1,
+              "refine_top": 16,
+              "refine_mode": "none",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "c7d2a9e498039981"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.016666666666666666,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.05,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.03333333333333333,
+              "failure_count": 57,
+              "failure_rate": 0.95
+            }
+          }
+        ]
+      },
+      {
+        "generation": 2,
+        "n_candidates": 4,
+        "best_by_val": "prog_8e12d8262c7504ed",
+        "best_val_true_key": 0.2222222222222222,
+        "best_test_true_key": 0.13333333333333333,
+        "inherited_evidence": null,
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_aa0e1e7799a80f0d",
+              "seed_source": "random",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "aa0e1e7799a80f0d"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.1111111111111111,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 10,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 6,
+              "false_positive_rate": 0.1,
+              "failure_count": 50,
+              "failure_rate": 0.8333333333333334
+            }
+          },
+          {
+            "program": {
+              "id": "prog_c68c950dc9b1548e",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_aa0e1e7799a80f0d",
+              "hypothesis": "mutation",
+              "structural_hash": "c68c950dc9b1548e"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 3,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 15,
+              "failure_rate": 0.8333333333333334
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.06666666666666667,
+              "oracle_match_count": 8,
+              "oracle_match_rate": 0.13333333333333333,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 52,
+              "failure_rate": 0.8666666666666667
+            }
+          },
+          {
+            "program": {
+              "id": "prog_8e12d8262c7504ed",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.05,
+              "refine_top": 4,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_c68c950dc9b1548e",
+              "hypothesis": "mutation",
+              "structural_hash": "8e12d8262c7504ed"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 4,
+              "true_key_success_rate": 0.2222222222222222,
+              "oracle_match_count": 7,
+              "oracle_match_rate": 0.3888888888888889,
+              "false_positive_count": 3,
+              "false_positive_rate": 0.16666666666666666,
+              "failure_count": 11,
+              "failure_rate": 0.6111111111111112
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 8,
+              "true_key_success_rate": 0.13333333333333333,
+              "oracle_match_count": 14,
+              "oracle_match_rate": 0.23333333333333334,
+              "false_positive_count": 6,
+              "false_positive_rate": 0.1,
+              "failure_count": 46,
+              "failure_rate": 0.7666666666666667
+            }
+          },
+          {
+            "program": {
+              "id": "prog_3c5eb12ca3f3b3f2",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "none",
+              "parent": "prog_c68c950dc9b1548e",
+              "hypothesis": "mutation",
+              "structural_hash": "3c5eb12ca3f3b3f2"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 1,
+              "oracle_match_rate": 0.05555555555555555,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 17,
+              "failure_rate": 0.9444444444444444
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.03333333333333333,
+              "oracle_match_count": 6,
+              "oracle_match_rate": 0.1,
+              "false_positive_count": 4,
+              "false_positive_rate": 0.06666666666666667,
+              "failure_count": 54,
+              "failure_rate": 0.9
+            }
+          }
+        ]
+      },
+      {
+        "generation": 3,
+        "n_candidates": 4,
+        "best_by_val": "prog_6744c1a2889c3abf",
+        "best_val_true_key": 0.1111111111111111,
+        "best_test_true_key": 0.08333333333333333,
+        "inherited_evidence": null,
+        "candidates": [
+          {
+            "program": {
+              "id": "prog_9030d9660bf9da82",
+              "seed_source": "random",
+              "seed_frac": 0.01,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "9030d9660bf9da82"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 0,
+              "oracle_match_rate": 0.0,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 18,
+              "failure_rate": 1.0
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.03333333333333333,
+              "oracle_match_count": 7,
+              "oracle_match_rate": 0.11666666666666667,
+              "false_positive_count": 5,
+              "false_positive_rate": 0.08333333333333333,
+              "failure_count": 53,
+              "failure_rate": 0.8833333333333333
+            }
+          },
+          {
+            "program": {
+              "id": "prog_263271f465d448f2",
+              "seed_source": "ddt_ranked",
+              "seed_frac": 0.01,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_9030d9660bf9da82",
+              "hypothesis": "mutation",
+              "structural_hash": "263271f465d448f2"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 1,
+              "true_key_success_rate": 0.05555555555555555,
+              "oracle_match_count": 2,
+              "oracle_match_rate": 0.1111111111111111,
+              "false_positive_count": 1,
+              "false_positive_rate": 0.05555555555555555,
+              "failure_count": 16,
+              "failure_rate": 0.8888888888888888
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 5,
+              "true_key_success_rate": 0.08333333333333333,
+              "oracle_match_count": 10,
+              "oracle_match_rate": 0.16666666666666666,
+              "false_positive_count": 5,
+              "false_positive_rate": 0.08333333333333333,
+              "failure_count": 50,
+              "failure_rate": 0.8333333333333334
+            }
+          },
+          {
+            "program": {
+              "id": "prog_d86fc026c4451ca2",
+              "seed_source": "random",
+              "seed_frac": 0.05,
+              "refine_top": 12,
+              "refine_mode": "none",
+              "parent": null,
+              "hypothesis": "random",
+              "structural_hash": "d86fc026c4451ca2"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 0,
+              "true_key_success_rate": 0.0,
+              "oracle_match_count": 0,
+              "oracle_match_rate": 0.0,
+              "false_positive_count": 0,
+              "false_positive_rate": 0.0,
+              "failure_count": 18,
+              "failure_rate": 1.0
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.03333333333333333,
+              "oracle_match_count": 4,
+              "oracle_match_rate": 0.06666666666666667,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.03333333333333333,
+              "failure_count": 56,
+              "failure_rate": 0.9333333333333333
+            }
+          },
+          {
+            "program": {
+              "id": "prog_6744c1a2889c3abf",
+              "seed_source": "random",
+              "seed_frac": 0.02,
+              "refine_top": 8,
+              "refine_mode": "local_xor_delta",
+              "parent": "prog_9030d9660bf9da82",
+              "hypothesis": "mutation",
+              "structural_hash": "6744c1a2889c3abf"
+            },
+            "val": {
+              "n": 18,
+              "true_key_success_count": 2,
+              "true_key_success_rate": 0.1111111111111111,
+              "oracle_match_count": 4,
+              "oracle_match_rate": 0.2222222222222222,
+              "false_positive_count": 2,
+              "false_positive_rate": 0.1111111111111111,
+              "failure_count": 14,
+              "failure_rate": 0.7777777777777778
+            },
+            "test": {
+              "n": 60,
+              "true_key_success_count": 5,
+              "true_key_success_rate": 0.08333333333333333,
+              "oracle_match_count": 8,
+              "oracle_match_rate": 0.13333333333333333,
+              "false_positive_count": 3,
+              "false_positive_rate": 0.05,
+              "failure_count": 52,
+              "failure_rate": 0.8666666666666667
+            }
+          }
+        ]
+      }
+    ],
+    "n_records": 936
+  }
+}

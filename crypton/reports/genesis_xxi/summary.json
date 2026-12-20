@@ -1,0 +1,135 @@
+{
+  "n": 8,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "results": [
+    {
+      "method": "nearest_neighbor",
+      "mean_gap": 0.1176631909836697,
+      "optimal_hits": 0
+    },
+    {
+      "method": "random_tour",
+      "mean_gap": 0.48415836502925574,
+      "optimal_hits": 0
+    },
+    {
+      "method": "dsl:tsp_1cbcc257bbaaf50e",
+      "prog": {
+        "pick": "nearest",
+        "lookahead": "none",
+        "start": "0",
+        "parent": null,
+        "hypothesis": "baseline nn",
+        "id": "tsp_1cbcc257bbaaf50e",
+        "structural_hash": "1cbcc257bbaaf50e"
+      },
+      "mean_gap": 0.1176631909836697,
+      "optimal_hits": 0
+    },
+    {
+      "method": "dsl:tsp_0ea2825e7aa3bc39",
+      "prog": {
+        "pick": "nearest",
+        "lookahead": "2step",
+        "start": "0",
+        "parent": null,
+        "hypothesis": "nn+2step lookahead",
+        "id": "tsp_0ea2825e7aa3bc39",
+        "structural_hash": "0ea2825e7aa3bc39"
+      },
+      "mean_gap": 0.1138526413161736,
+      "optimal_hits": 0
+    },
+    {
+      "method": "dsl:tsp_c37cb0c61fa3429f",
+      "prog": {
+        "pick": "nearest",
+        "lookahead": "2step",
+        "start": "centroid",
+        "parent": null,
+        "hypothesis": "centroid start + 2step",
+        "id": "tsp_c37cb0c61fa3429f",
+        "structural_hash": "c37cb0c61fa3429f"
+      },
+      "mean_gap": 0.05669763882464447,
+      "optimal_hits": 2
+    },
+    {
+      "method": "dsl:tsp_9dfb94846f307d83",
+      "prog": {
+        "pick": "nearest",
+        "lookahead": "none",
+        "start": "centroid",
+        "parent": null,
+        "hypothesis": "centroid start",
+        "id": "tsp_9dfb94846f307d83",
+        "structural_hash": "9dfb94846f307d83"
+      },
+      "mean_gap": 0.05664485787143887,
+      "optimal_hits": 2
+    },
+    {
+      "method": "dsl:tsp_883ed85a2b4fe86c",
+      "prog": {
+        "pick": "farthest",
+        "lookahead": "none",
+        "start": "0",
+        "parent": null,
+        "hypothesis": "anti-heuristic",
+        "id": "tsp_883ed85a2b4fe86c",
+        "structural_hash": "883ed85a2b4fe86c"
+      },
+      "mean_gap": 0.8910587231770928,
+      "optimal_hits": 0
+    },
+    {
+      "method": "dsl:tsp_9c4b187360e53740",
+      "prog": {
+        "pick": "random",
+        "lookahead": "none",
+        "start": "0",
+        "parent": null,
+        "hypothesis": "random pick",
+        "id": "tsp_9c4b187360e53740",
+        "structural_hash": "9c4b187360e53740"
+      },
+      "mean_gap": 0.5787810597622469,
+      "optimal_hits": 0
+    },
+    {
+      "method": "dsl:tsp_1cbcc257bbaaf50e",
+      "prog": {
+        "pick": "nearest",
+        "lookahead": "none",
+        "start": "0",
+        "parent": "tsp_1cbcc257bbaaf50e",
+        "hypothesis": "mutation",
+        "id": "tsp_1cbcc257bbaaf50e",
+        "structural_hash": "1cbcc257bbaaf50e"
+      },
+      "mean_gap": 0.1176631909836697,
+      "optimal_hits": 0
+    },
+    {
+      "method": "dsl:tsp_1cbcc257bbaaf50e",
+      "prog": {
+        "pick": "nearest",
+        "lookahead": "none",
+        "start": "0",
+        "parent": "tsp_0ea2825e7aa3bc39",
+        "hypothesis": "mutation",
+        "id": "tsp_1cbcc257bbaaf50e",
+        "structural_hash": "1cbcc257bbaaf50e"
+      },
+      "mean_gap": 0.1176631909836697,
+      "optimal_hits": 0
+    }
+  ],
+  "note": "Toy TSP n=8. Authorized synthetic. Not a mathematical breakthrough claim."
+}

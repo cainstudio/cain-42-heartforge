@@ -1,0 +1,11 @@
+{
+  "decision": "ALLOW",
+  "reasons": [],
+  "scope": "crypton.toy_spn.benchmark",
+  "target": "toy_spn_16bit",
+  "requested_budget": 2048,
+  "auth_digest": "663939c604c0fb3846efb12a8f518e79507ca1f3c72e97d4807293cc49aefd8e",
+  "auth_id": "AUTH-EVOLUTION-VIII-TOYSPN-001",
+  "checked_at": "2026-12-20T00:15:48.027380+00:00",
+  "policy": "NO AUTHORIZATION -> NO EXECUTION"
+}

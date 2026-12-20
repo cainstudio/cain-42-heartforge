@@ -1,0 +1,189 @@
+{
+  "generated_at_utc": "2026-12-20T00:58:00Z",
+  "scope": "Forensic repository discovery baseline (Phase 1). Publication/discoverability facts only; not scientific validation.",
+  "organization": {
+    "login": "cainstudio",
+    "name": "CAIN-42",
+    "type": "User",
+    "url": "https://github.com/cainstudio"
+  },
+  "repositories": {
+    "cain-42-heartforge": {
+      "url": "https://github.com/cainstudio/cain-42-heartforge",
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "default_branch_head": {
+        "sha": "ee2c1c9aeb0d391d8f6587dad6c079c6e6709b93",
+        "message": "Docs: link main README to research evidence branch (discovery entry point)",
+        "verified_remote": true
+      },
+      "branches": [
+        {
+          "name": "main",
+          "sha": "ee2c1c9aeb0d391d8f6587dad6c079c6e6709b93"
+        },
+        {
+          "name": "research/crypton-genesis",
+          "sha": "d92b7d1b7e8b31f1238f2926f5d6527f14c7a4e4"
+        },
+        {
+          "name": "research/crypton-genesis-iv",
+          "sha": "255904702335d4b3a1222371bf0b2a5f9a973a31"
+        },
+        {
+          "name": "research/crypton-genesis-vi",
+          "sha": "8cdbdc2be56f557910f1d0ee2120d909f2a26b1d"
+        },
+        {
+          "name": "research/crypton-genesis-vii",
+          "sha": "178b4422998b228ec95d7f4f483decdf685b3a67"
+        },
+        {
+          "name": "research/integration-viii-evolution",
+          "sha": "850364a96bfb15d3c5c3c46fb5bbd2ae6f47c7c5"
+        }
+      ],
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Research integration: CAIN-42/CRYPTON evidence, governance verifier, and unified index",
+          "state": "open",
+          "url": "https://github.com/cainstudio/cain-42-heartforge/pull/1",
+          "head": "research/integration-viii-evolution",
+          "head_sha": "850364a96bfb15d3c5c3c46fb5bbd2ae6f47c7c5",
+          "base": "main",
+          "merged": false
+        }
+      ],
+      "releases": [],
+      "tags": [],
+      "ci_workflows_on_default_branch": [],
+      "local_implementation_on_main": [
+        "foundation_models/micrograd.py",
+        "foundation_models/transformer.py",
+        "data_engine/corpus.py",
+        "recursive_improvement/experiment_loop.py",
+        "recursive_improvement/program_invention.py",
+        "heartforge/config.py",
+        "run_baseline.py (referenced by README)",
+        "tests/test_smoke.py",
+        "verification/verify_evidence.py"
+      ],
+      "evidence_on_main": [
+        "reports/baseline_run/evidence_manifest_sha256.json",
+        "reports/baseline_run/experiment_report.json",
+        "reports/smoke/*",
+        "EVIDENCE_INDEX.md",
+        "reports/SYSTEM_AUDIT_2026-12-19.md (referenced)"
+      ],
+      "research_evidence_on_branches": {
+        "research/crypton-genesis-vii": "Genesis XI-XIII/XVI-XVIII/XXI evidence, GITHUB_PUBLICATION_STATUS.json (historical), CRYPTON/ toy-cipher artifacts, raw records, verifiers (branch-local).",
+        "research/integration-viii-evolution": "Unified index (CAIN42_RESEARCH_INDEX.md), CAIN42_PUBLICATION_STATUS.json, tools/validate_publication_status.py, CRYPTON/README.md, evolution_viii evidence, LSD reconciliation refs, cross-links."
+      },
+      "known_discrepancy_reconciliation": {
+        "reported_value_a": "3143a371a0e80496d24569aedfd26dd70638b293",
+        "reported_value_b": "178b4422998b228ec95d7f4f483decdf685b3a67",
+        "finding": "Both values are real historical states of research/crypton-genesis-vii. The branch's own GITHUB_PUBLICATION_STATUS.json (timestamp 2026-12-19T04:38:25.425876+00:00) recorded local_head=remote_head=3143a371... as PUBLISHED_VERIFIED at that audit time. The current live remote HEAD of research/crypton-genesis-vii is 178b4422998b228ec95d7f4f483decdf685b3a67 (Genesis XXI commit), confirmed by GitHub API at 2026-12-20. Therefore 3143a371 was a past verified HEAD; 178b4422 is the later/current HEAD. The discrepancy is explained by branch advancement after the earlier audit, not by missing remote publication. The integration PR (850364a) also records this reconciliation note.",
+        "remote_verified_at_utc": "2026-12-20T00:58:00Z",
+        "status": "RECONCILED (branch advanced; no evidence of missing remote commits)"
+      }
+    },
+    "cain-42-rsi-x": {
+      "url": "https://github.com/cainstudio/cain-42-rsi-x",
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "default_branch_head": {
+        "sha": "4d443f380f23ded0d206a48cffe9a691cac7385f",
+        "message": "Publish RSI-X G0-G10 evidence package (experimental, locally verified)",
+        "verified_remote": true
+      },
+      "branches": [
+        {
+          "name": "main",
+          "sha": "4d443f380f23ded0d206a48cffe9a691cac7385f"
+        },
+        {
+          "name": "docs/unified-cain42-index-link",
+          "sha": "3b703ad19392ee63f88fdc4131a2af3e39971b5d"
+        },
+        {
+          "name": "research/audit-and-c2plus",
+          "sha": "c430266acc117c82b399e3de457535a258ce2726"
+        },
+        {
+          "name": "research/b731b1",
+          "sha": "1d79e9555eba4a4c04765d5da2c45fc6a90858aa"
+        },
+        {
+          "name": "research/la90ab58-c5",
+          "sha": "51f7958cdb68e010ef821a1fea5794196700f3f2"
+        }
+      ],
+      "pull_requests": [
+        {
+          "number": 1,
+          "title": "Docs: cross-link RSI-X to unified CAIN-42 research index",
+          "state": "open",
+          "url": "https://github.com/cainstudio/cain-42-rsi-x/pull/1",
+          "head": "docs/unified-cain42-index-link",
+          "head_sha": "3b703ad19392ee63f88fdc4131a2af3e39971b5d",
+          "base": "main",
+          "merged": false
+        }
+      ],
+      "releases": [],
+      "tags": [],
+      "ci_workflows_on_default_branch": [],
+      "evidence_on_main": [
+        "generations/G0-G10 snapshots (config/evaluation/lineage/mechanism/policy/candidates/policy_search/selector_stats)",
+        "experiments/ (compounding, second_order, transfer, inheritance, equal_compute, preregistrations, ps1_objective_repair, campaign2)",
+        "EVIDENCE_INDEX.md",
+        "README.md",
+        "CURRENT_STATUS.md",
+        "LIMITATIONS.md (if present)",
+        "verification/ (if present)"
+      ]
+    }
+  },
+  "org_search": {
+    "query": "CRYPTON/KRYPTON/HEARTFORGE/RSI-X in cainstudio",
+    "matching_public_repos": [
+      "cain-42-heartforge",
+      "cain-42-rsi-x"
+    ],
+    "crypton_repo_found": false,
+    "krypton_repo_found": false,
+    "conclusion": "CRYPTON has no separate GitHub repository. It exists as research material inside HEARTFORGE branches (notably research/crypton-genesis-vii and integration PR branch). No duplicate repo is justified for vanity; a dedicated entry point inside HEARTFORGE is the correct minimal integration."
+  },
+  "integration_gaps": [
+    "HEARTFORGE main does not contain the full research evidence; PR #1 (open) targets this but is not merged (authorized human control required).",
+    "RSI-X main README/cross-links: PR #1 (open) adds unified-index cross-link; not merged.",
+    "No CI workflows observed on default branches for publication validation / manifest checks (gap).",
+    "No releases/tags in either repo.",
+    "No CAIN42_PUBLICATION_STATUS.json on HEARTFORGE main (exists on integration branch).",
+    "Second-order/improver-improvement claim: NOT ESTABLISHED by existing public evidence. Existing evidence shows G0-G10 generational records and controlled comparisons in RSI-X, but the mission's stronger 'improver improves the improver and repeats' criterion requires explicit preregistered evaluation against the mission's arms; current state is PARTIAL/EXPERIMENTAL, not proven sustained second-order RSI.",
+    "No external independent replication verified."
+  ],
+  "verification_runs": {
+    "heartforge_main_smoke_tests": {
+      "command": "python3 tests/test_smoke.py",
+      "result": "PASS 4/4",
+      "cwd": "cain-42-heartforge (main, ee2c1c9)"
+    },
+    "rsix_main_pytest": {
+      "command": "python3 -m pytest -q",
+      "result": "NO TESTS RAN (0 tests collected)",
+      "cwd": "cain-42-rsi-x (main, 4d443f3)"
+    },
+    "note": "Additional verifiers exist on integration/vii branches (offline_verify, verify_benchmark_v2, validate_publication_status.py, etc.) but were not all executed in this pass; running them is required before claiming those branches' verification status beyond 'script exists'."
+  },
+  "blockers": [
+    "Merging PRs requires authorized human control (none given).",
+    "No separate CRYPTON repo exists; decision to keep inside HEARTFORGE is technically justified (shared provenance/history) but must remain discoverable.",
+    "The mission's Phases 3-6/12 require actual new controlled experiments (preregistered, multi-seed, sealed holdout, 3+ generations, independent evaluator separation) to support second-order/sustained RSI claims. These are not completed by this audit and cannot be claimed as done.",
+    "No CI configured on default branches; adding CI requires PR review/merge.",
+    "External independent replication: NOT ESTABLISHED (no evidence)."
+  ]
+}

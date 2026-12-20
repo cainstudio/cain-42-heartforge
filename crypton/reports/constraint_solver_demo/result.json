@@ -1,0 +1,15 @@
+{
+  "found": true,
+  "key": 12122,
+  "evals": 12123,
+  "correct": true,
+  "target_key": 12122,
+  "sat_sanity": {
+    "satisfiable": true,
+    "model_x1": true,
+    "model_x2": true
+  },
+  "status": "PASS",
+  "elapsed_seconds": 0.3342,
+  "note": "Authorized toy-cipher demo only. Full v2+SAT benchmark deferred due to critical memory pressure (protected PIDs 194352/194748 active)."
+}

@@ -1,0 +1,164 @@
+{
+  "suite": "crypton_known_answer_benchmark",
+  "total": 31,
+  "passed": 31,
+  "failed": 0,
+  "all_passed": true,
+  "tests": [
+    {
+      "name": "egcd_gcd",
+      "pass": true,
+      "detail": "g=2"
+    },
+    {
+      "name": "egcd_identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "modinv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "is_probable_prime_97",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "is_probable_prime_91_false",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "factor_small",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gf2_solve_returns_solution",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gf2_solve_correct",
+      "pass": true,
+      "detail": "x=[1, 0, 0]"
+    },
+    {
+      "name": "gf2_rank_full",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gf2_rank_singular",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0x0_pt=0x0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0x0_pt=0x1234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0x0_pt=0xdead",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0x2d55_pt=0x0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0x2d55_pt=0x1234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0x2d55_pt=0xdead",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0xffff_pt=0x0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0xffff_pt=0x1234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spn_roundtrip_k=0xffff_pt=0xdead",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0x0_pt=0x0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0x0_pt=0xbeef",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0x0_pt=0x1234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0xa55a_pt=0x0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0xa55a_pt=0xbeef",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0xa55a_pt=0x1234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0xffff_pt=0x0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0xffff_pt=0xbeef",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feistel_roundtrip_k=0xffff_pt=0x1234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "xor_roundtrip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "toy_rsa_roundtrip",
+      "pass": true,
+      "detail": "m2=42"
+    },
+    {
+      "name": "lll_runs",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

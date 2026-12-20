@@ -1,0 +1,520 @@
+{
+  "benchmark": "crypton_toy_benchmark_v2",
+  "seed": 20261219,
+  "dev": [
+    {
+      "case_id": "dev_spn_0",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 45221,
+      "pairs": [
+        {
+          "pt": 41624,
+          "ct": 11071
+        },
+        {
+          "pt": 20511,
+          "ct": 27737
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_fei_0",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 23191,
+      "pairs": [
+        {
+          "pt": 26877,
+          "ct": 31772
+        },
+        {
+          "pt": 48864,
+          "ct": 15472
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_spn_1",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 62212,
+      "pairs": [
+        {
+          "pt": 20499,
+          "ct": 22137
+        },
+        {
+          "pt": 59873,
+          "ct": 23406
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_fei_1",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 65420,
+      "pairs": [
+        {
+          "pt": 14461,
+          "ct": 381
+        },
+        {
+          "pt": 42974,
+          "ct": 23888
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_spn_2",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 24361,
+      "pairs": [
+        {
+          "pt": 50775,
+          "ct": 54450
+        },
+        {
+          "pt": 36041,
+          "ct": 16170
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_fei_2",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 30246,
+      "pairs": [
+        {
+          "pt": 59921,
+          "ct": 47507
+        },
+        {
+          "pt": 40438,
+          "ct": 11288
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_spn_3",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 47274,
+      "pairs": [
+        {
+          "pt": 15526,
+          "ct": 5261
+        },
+        {
+          "pt": 30308,
+          "ct": 1527
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_fei_3",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 63729,
+      "pairs": [
+        {
+          "pt": 29367,
+          "ct": 36501
+        },
+        {
+          "pt": 61823,
+          "ct": 7169
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_spn_4",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 12388,
+      "pairs": [
+        {
+          "pt": 2761,
+          "ct": 560
+        },
+        {
+          "pt": 708,
+          "ct": 55376
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "dev_fei_4",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 55609,
+      "pairs": [
+        {
+          "pt": 14099,
+          "ct": 15334
+        },
+        {
+          "pt": 25390,
+          "ct": 8932
+        }
+      ],
+      "key_bits": 16
+    }
+  ],
+  "validation": [
+    {
+      "case_id": "val_spn_0",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 52373,
+      "pairs": [
+        {
+          "pt": 58258,
+          "ct": 19986
+        },
+        {
+          "pt": 41803,
+          "ct": 800
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_fei_0",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 10424,
+      "pairs": [
+        {
+          "pt": 60840,
+          "ct": 48102
+        },
+        {
+          "pt": 10813,
+          "ct": 6531
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_spn_1",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 35675,
+      "pairs": [
+        {
+          "pt": 41530,
+          "ct": 59684
+        },
+        {
+          "pt": 47230,
+          "ct": 30045
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_fei_1",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 60182,
+      "pairs": [
+        {
+          "pt": 1147,
+          "ct": 21714
+        },
+        {
+          "pt": 20613,
+          "ct": 56713
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_spn_2",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 10572,
+      "pairs": [
+        {
+          "pt": 9787,
+          "ct": 23775
+        },
+        {
+          "pt": 4909,
+          "ct": 41808
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_fei_2",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 3350,
+      "pairs": [
+        {
+          "pt": 8974,
+          "ct": 34395
+        },
+        {
+          "pt": 7080,
+          "ct": 55197
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_spn_3",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 54431,
+      "pairs": [
+        {
+          "pt": 25914,
+          "ct": 35214
+        },
+        {
+          "pt": 7841,
+          "ct": 61999
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_fei_3",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 61903,
+      "pairs": [
+        {
+          "pt": 39039,
+          "ct": 26489
+        },
+        {
+          "pt": 53021,
+          "ct": 63960
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_spn_4",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 3951,
+      "pairs": [
+        {
+          "pt": 49498,
+          "ct": 1143
+        },
+        {
+          "pt": 18154,
+          "ct": 51208
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "val_fei_4",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 36221,
+      "pairs": [
+        {
+          "pt": 35897,
+          "ct": 12216
+        },
+        {
+          "pt": 1833,
+          "ct": 41545
+        }
+      ],
+      "key_bits": 16
+    }
+  ],
+  "final_test": [
+    {
+      "case_id": "test_spn_0",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 63831,
+      "pairs": [
+        {
+          "pt": 32438,
+          "ct": 54296
+        },
+        {
+          "pt": 53492,
+          "ct": 20432
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_fei_0",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 13910,
+      "pairs": [
+        {
+          "pt": 11812,
+          "ct": 2673
+        },
+        {
+          "pt": 5641,
+          "ct": 52206
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_spn_1",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 22132,
+      "pairs": [
+        {
+          "pt": 48557,
+          "ct": 11795
+        },
+        {
+          "pt": 39166,
+          "ct": 49702
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_fei_1",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 49918,
+      "pairs": [
+        {
+          "pt": 27214,
+          "ct": 45660
+        },
+        {
+          "pt": 48147,
+          "ct": 29524
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_spn_2",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 23051,
+      "pairs": [
+        {
+          "pt": 32362,
+          "ct": 193
+        },
+        {
+          "pt": 58273,
+          "ct": 55503
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_fei_2",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 44368,
+      "pairs": [
+        {
+          "pt": 40383,
+          "ct": 43040
+        },
+        {
+          "pt": 17750,
+          "ct": 50954
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_spn_3",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 56114,
+      "pairs": [
+        {
+          "pt": 3783,
+          "ct": 21020
+        },
+        {
+          "pt": 18675,
+          "ct": 42427
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_fei_3",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 48383,
+      "pairs": [
+        {
+          "pt": 8229,
+          "ct": 52212
+        },
+        {
+          "pt": 64085,
+          "ct": 7673
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_spn_4",
+      "cipher": "toy_spn",
+      "rounds": 4,
+      "key": 56376,
+      "pairs": [
+        {
+          "pt": 9476,
+          "ct": 27152
+        },
+        {
+          "pt": 58716,
+          "ct": 12708
+        }
+      ],
+      "key_bits": 16
+    },
+    {
+      "case_id": "test_fei_4",
+      "cipher": "toy_feistel",
+      "rounds": 4,
+      "key": 63185,
+      "pairs": [
+        {
+          "pt": 48969,
+          "ct": 9473
+        },
+        {
+          "pt": 26266,
+          "ct": 61053
+        }
+      ],
+      "key_bits": 16
+    }
+  ]
+}

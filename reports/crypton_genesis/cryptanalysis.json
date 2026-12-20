@@ -1,0 +1,145 @@
+{
+  "suite": "authorized_toy_cryptanalysis",
+  "disclaimer": "All targets are toy/weakened constructions for research. No real systems targeted.",
+  "results": {
+    "xor_frequency_recovery": {
+      "method": "frequency_heuristic_repeating_xor",
+      "target": "toy_xor_stream (weakened repeating key)",
+      "assumptions": [
+        "plaintext mostly ASCII printable",
+        "key length <= max_key_len"
+      ],
+      "recovered_key": "23452d542220595a",
+      "recovered_key_len": 8,
+      "recovered_plaintext_preview": ")T  *. .< 0 >+  &  ),ET 1 7(9-E=F  ) 6 &; 5/I$U; O&(3 DO:E'$(7C'HD1,&K",
+      "recovered_plaintext_hex": "295420202a2e202e3c2030203e2b2020262020292c45542031203728392d453d4620202920362026",
+      "success": true,
+      "actual_key": "4b455935",
+      "key_recovered_correctly": false
+    },
+    "spn_ddt": {
+      "method": "difference_distribution_table",
+      "target": "ToySPN 4-bit S-box",
+      "assumptions": [
+        "toy S-box",
+        "exhaustive enumeration over 4-bit inputs"
+      ],
+      "max_nontrivial_ddt_entry": 10,
+      "max_nontrivial_pair": {
+        "dx": 2,
+        "dy": 2
+      },
+      "uniform_entry": 1,
+      "ddt_row_maxima": {
+        "1": 4,
+        "2": 10,
+        "3": 4,
+        "4": 4,
+        "5": 6,
+        "6": 4,
+        "7": 6,
+        "8": 6,
+        "9": 4,
+        "10": 6,
+        "11": 4,
+        "12": 4,
+        "13": 6,
+        "14": 4,
+        "15": 6
+      },
+      "note": "High DDT entries indicate exploitable differential bias in this toy S-box."
+    },
+    "spn_lat": {
+      "method": "linear_approximation_table",
+      "target": "ToySPN 4-bit S-box",
+      "assumptions": [
+        "toy S-box",
+        "exhaustive enumeration"
+      ],
+      "max_nontrivial_bias_abs": 6,
+      "max_nontrivial_pair": {
+        "a": 5,
+        "b": 5
+      },
+      "bias_fraction": "6/16",
+      "note": "Nonzero biases indicate linear approximations exploitable on this toy cipher."
+    },
+    "spn_bruteforce_key_recovery": {
+      "method": "exhaustive_key_search",
+      "target": "ToySPN (16-bit key, toy/WEAKENED)",
+      "assumptions": [
+        "known-plaintext pairs available",
+        "toy 16-bit key space"
+      ],
+      "pairs_used": 5,
+      "keys_tested": 65536,
+      "candidates_found": [
+        "0x2d55"
+      ],
+      "unique_solution": true,
+      "success": true,
+      "note": "Demonstrates total break of toy 16-bit key by exhaustive search. NOT applicable to real ciphers with large keys.",
+      "actual_key": "0x2d55",
+      "actual_key_found": true
+    },
+    "spn_differential_distinguisher": {
+      "method": "differential_distinguisher_signal",
+      "target": "ToySPN rounds=4 (WEAKENED/toy)",
+      "assumptions": [
+        "oracle access to toy cipher",
+        "chosen input difference",
+        "full plaintext space enumerated (toy size)"
+      ],
+      "input_difference": "0xb",
+      "top_output_differences": [
+        {
+          "dy": "0x200",
+          "count": 238,
+          "prob": 0.003631591796875
+        },
+        {
+          "dy": "0x2002",
+          "count": 210,
+          "prob": 0.003204345703125
+        },
+        {
+          "dy": "0x220",
+          "count": 108,
+          "prob": 0.00164794921875
+        },
+        {
+          "dy": "0x2220",
+          "count": 68,
+          "prob": 0.00103759765625
+        },
+        {
+          "dy": "0x2022",
+          "count": 68,
+          "prob": 0.00103759765625
+        }
+      ],
+      "uniform_probability": 1.52587890625e-05,
+      "max_observed_probability": 0.003631591796875,
+      "bias_factor": 238.0,
+      "distinguisher_signal": true,
+      "note": "Shows non-uniform differential propagation in toy SPN. Full key recovery would require a dedicated last-round attack; this is a distinguisher demonstration."
+    },
+    "toy_rsa_factorization": {
+      "method": "trial_division_factorization",
+      "target": "ToyRSA (deliberately small modulus)",
+      "assumptions": [
+        "toy-small modulus",
+        "trial division feasible"
+      ],
+      "modulus_n": 12616679,
+      "modulus_bits": 24,
+      "recovered_factors": [
+        3547,
+        3557
+      ],
+      "correct": true,
+      "success": true,
+      "note": "Demonstrates why small RSA moduli are insecure. Real RSA uses much larger primes; this does NOT break real RSA."
+    }
+  }
+}

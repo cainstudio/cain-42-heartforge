@@ -1,0 +1,231 @@
+{
+  "baseline": {
+    "n": 60,
+    "true_key_success_count": 1,
+    "true_key_success_rate": 0.016666666666666666,
+    "oracle_match_count": 4,
+    "oracle_match_rate": 0.06666666666666667,
+    "false_positive_count": 3,
+    "false_positive_rate": 0.05,
+    "failure_count": 56,
+    "failure_rate": 0.9333333333333333
+  },
+  "frozen": {
+    "n": 180,
+    "true_key_success_count": 12,
+    "true_key_success_rate": 0.06666666666666667,
+    "oracle_match_count": 31,
+    "oracle_match_rate": 0.17222222222222222,
+    "false_positive_count": 19,
+    "false_positive_rate": 0.10555555555555556,
+    "failure_count": 149,
+    "failure_rate": 0.8277777777777777
+  },
+  "evolving_inheritance": {
+    "n": 180,
+    "true_key_success_count": 9,
+    "true_key_success_rate": 0.05,
+    "oracle_match_count": 24,
+    "oracle_match_rate": 0.13333333333333333,
+    "false_positive_count": 15,
+    "false_positive_rate": 0.08333333333333333,
+    "failure_count": 156,
+    "failure_rate": 0.8666666666666667
+  },
+  "evolving_no_inheritance": {
+    "n": 180,
+    "true_key_success_count": 16,
+    "true_key_success_rate": 0.08888888888888889,
+    "oracle_match_count": 25,
+    "oracle_match_rate": 0.1388888888888889,
+    "false_positive_count": 9,
+    "false_positive_rate": 0.05,
+    "failure_count": 155,
+    "failure_rate": 0.8611111111111112
+  },
+  "random_invention": {
+    "n": 180,
+    "true_key_success_count": 8,
+    "true_key_success_rate": 0.044444444444444446,
+    "oracle_match_count": 20,
+    "oracle_match_rate": 0.1111111111111111,
+    "false_positive_count": 12,
+    "false_positive_rate": 0.06666666666666667,
+    "failure_count": 160,
+    "failure_rate": 0.8888888888888888
+  },
+  "genealogy": [
+    {
+      "generation": 1,
+      "system": "evolving_inheritance",
+      "chosen": "g1_refine_heavy",
+      "hash": "30f4d26e8bc2b0a8",
+      "decision": "INCONCLUSIVE",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 2,
+        "true_key_success_rate": 0.03333333333333333,
+        "oracle_match_count": 7,
+        "oracle_match_rate": 0.11666666666666667,
+        "false_positive_count": 5,
+        "false_positive_rate": 0.08333333333333333,
+        "failure_count": 53,
+        "failure_rate": 0.8833333333333333
+      },
+      "novel": true
+    },
+    {
+      "generation": 1,
+      "system": "evolving_no_inheritance",
+      "chosen": "g1_noinh_ddt",
+      "hash": "2279a303d557ed1f",
+      "decision": "PROMOTE",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 5,
+        "true_key_success_rate": 0.08333333333333333,
+        "oracle_match_count": 7,
+        "oracle_match_rate": 0.11666666666666667,
+        "false_positive_count": 2,
+        "false_positive_rate": 0.03333333333333333,
+        "failure_count": 53,
+        "failure_rate": 0.8833333333333333
+      },
+      "novel": true
+    },
+    {
+      "generation": 1,
+      "system": "random_invention",
+      "chosen": "g1_rand",
+      "hash": "f313873b04f99e8e",
+      "decision": "N/A",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 2,
+        "true_key_success_rate": 0.03333333333333333,
+        "oracle_match_count": 7,
+        "oracle_match_rate": 0.11666666666666667,
+        "false_positive_count": 5,
+        "false_positive_rate": 0.08333333333333333,
+        "failure_count": 53,
+        "failure_rate": 0.8833333333333333
+      },
+      "novel": true
+    },
+    {
+      "generation": 2,
+      "system": "evolving_inheritance",
+      "chosen": "g2_fallback",
+      "hash": "a5e48cb464356b50",
+      "decision": "INCONCLUSIVE",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 3,
+        "true_key_success_rate": 0.05,
+        "oracle_match_count": 6,
+        "oracle_match_rate": 0.1,
+        "false_positive_count": 3,
+        "false_positive_rate": 0.05,
+        "failure_count": 54,
+        "failure_rate": 0.9
+      },
+      "novel": true
+    },
+    {
+      "generation": 2,
+      "system": "evolving_no_inheritance",
+      "chosen": "g2_noinh_ddt",
+      "hash": "2279a303d557ed1f",
+      "decision": "PROMOTE",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 6,
+        "true_key_success_rate": 0.1,
+        "oracle_match_count": 9,
+        "oracle_match_rate": 0.15,
+        "false_positive_count": 3,
+        "false_positive_rate": 0.05,
+        "failure_count": 51,
+        "failure_rate": 0.85
+      },
+      "novel": false
+    },
+    {
+      "generation": 2,
+      "system": "random_invention",
+      "chosen": "g2_rand",
+      "hash": "5e2c2bf1a0be08a6",
+      "decision": "N/A",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 3,
+        "true_key_success_rate": 0.05,
+        "oracle_match_count": 6,
+        "oracle_match_rate": 0.1,
+        "false_positive_count": 3,
+        "false_positive_rate": 0.05,
+        "failure_count": 54,
+        "failure_rate": 0.9
+      },
+      "novel": true
+    },
+    {
+      "generation": 3,
+      "system": "evolving_inheritance",
+      "chosen": "g3_fallback",
+      "hash": "a5e48cb464356b50",
+      "decision": "PROMOTE",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 4,
+        "true_key_success_rate": 0.06666666666666667,
+        "oracle_match_count": 11,
+        "oracle_match_rate": 0.18333333333333332,
+        "false_positive_count": 7,
+        "false_positive_rate": 0.11666666666666667,
+        "failure_count": 49,
+        "failure_rate": 0.8166666666666667
+      },
+      "novel": true
+    },
+    {
+      "generation": 3,
+      "system": "evolving_no_inheritance",
+      "chosen": "g3_noinh_ddt",
+      "hash": "2279a303d557ed1f",
+      "decision": "PROMOTE",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 5,
+        "true_key_success_rate": 0.08333333333333333,
+        "oracle_match_count": 9,
+        "oracle_match_rate": 0.15,
+        "false_positive_count": 4,
+        "false_positive_rate": 0.06666666666666667,
+        "failure_count": 51,
+        "failure_rate": 0.85
+      },
+      "novel": false
+    },
+    {
+      "generation": 3,
+      "system": "random_invention",
+      "chosen": "g3_rand",
+      "hash": "e282c915ddb5e141",
+      "decision": "N/A",
+      "agg": {
+        "n": 60,
+        "true_key_success_count": 3,
+        "true_key_success_rate": 0.05,
+        "oracle_match_count": 7,
+        "oracle_match_rate": 0.11666666666666667,
+        "false_positive_count": 4,
+        "false_positive_rate": 0.06666666666666667,
+        "failure_count": 53,
+        "failure_rate": 0.8833333333333333
+      },
+      "novel": true
+    }
+  ],
+  "note": "Limited toy demo. Not open-ended invention proof. Small seeds/budget. No generational improvement claim."
+}

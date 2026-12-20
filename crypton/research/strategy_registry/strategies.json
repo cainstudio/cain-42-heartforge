@@ -1,0 +1,135 @@
+[
+  {
+    "id": "g0_baseline_random_budget",
+    "generation": "G0",
+    "name": "baseline_random_budget",
+    "parent": null,
+    "rationale": "Uniform random key guesses under fixed budget.",
+    "code_ref": "crypton/benchmark_v2.py:heuristic_random_budget",
+    "config": {
+      "budget": 2048,
+      "rounds": 2
+    },
+    "train_val_result": "see V2 result.json",
+    "final_test_result": {
+      "mean_success": 0.133,
+      "per_seed": [
+        0.1,
+        0.2,
+        0.1
+      ],
+      "fp_rate": 0.067
+    },
+    "ablation": "n/a",
+    "limitations": [
+      "toy 2-round 16-bit SPN only",
+      "small sample"
+    ],
+    "evidence_status": "EXPERIMENTAL"
+  },
+  {
+    "id": "g1_ddt_guided",
+    "generation": "G1",
+    "name": "cand_ddt_guided",
+    "parent": "g0_baseline_random_budget",
+    "rationale": "Prioritize keys by training-derived nibble delta ranking.",
+    "code_ref": "crypton/benchmark_v2.py:heuristic_ddt_guided",
+    "config": {
+      "budget": 2048,
+      "rounds": 2
+    },
+    "train_val_result": "see V2 result.json",
+    "final_test_result": {
+      "mean_success": 0.033,
+      "per_seed": [
+        0.0,
+        0.1,
+        0.0
+      ],
+      "fp_rate": 0.0
+    },
+    "ablation": "ablation_ddt_no_beam (weaker ranking)",
+    "limitations": [
+      "weak delta proxy",
+      "performed worse than baseline in committed V2"
+    ],
+    "evidence_status": "REJECTED"
+  },
+  {
+    "id": "g1_beam_ddt",
+    "generation": "G1",
+    "name": "cand_beam_ddt",
+    "parent": "g1_ddt_guided",
+    "rationale": "Beam-style local refinement around close ciphertext-match candidates.",
+    "code_ref": "crypton/benchmark_v2.py:heuristic_beam_ddt",
+    "config": {
+      "budget": 2048,
+      "rounds": 2
+    },
+    "train_val_result": "see V2 result.json",
+    "final_test_result": {
+      "mean_success": 0.3,
+      "per_seed": [
+        0.4,
+        0.3,
+        0.2
+      ],
+      "fp_rate": 0.133
+    },
+    "ablation": "ablation_ddt_no_beam",
+    "limitations": [
+      "small n",
+      "higher FP",
+      "possible coverage/luck confound"
+    ],
+    "evidence_status": "EXPERIMENTAL"
+  },
+  {
+    "id": "g2_diversity_beam",
+    "generation": "G2",
+    "name": "cand_diversity_beam",
+    "parent": "g1_beam_ddt",
+    "rationale": "Diversity-preserving beam: niche/bucket + Hamming-distance gate to reduce candidate duplication.",
+    "code_ref": "crypton/benchmark_v3.py:heuristic_diversity_beam",
+    "config": {
+      "budget": 2048,
+      "rounds": 2,
+      "seeds": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "final_n": 20
+    },
+    "train_val_result": "see V3 result.json",
+    "final_test_result": {
+      "mean_success": 0.16,
+      "per_seed": [
+        0.2,
+        0.2,
+        0.0,
+        0.25,
+        0.15
+      ],
+      "fp_rate_mean": 0.0
+    },
+    "ablation": {
+      "ablation_no_diversity": {
+        "mean_success": 0.19,
+        "per_seed": [
+          0.2,
+          0.1,
+          0.25,
+          0.15,
+          0.25
+        ]
+      }
+    },
+    "limitations": [
+      "Worse than beam_ddt (0.31). Diversity gate reduced useful local refinement. Toy only."
+    ],
+    "evidence_status": "REJECTED"
+  }
+]

@@ -1,0 +1,246 @@
+{
+  "method": "retrospective_reconstruction_from_deterministic_v3_instances",
+  "note": "Ground truth reconstructed via make_split_v3(seed+1000 namespace). Original V3 records lacked explicit actual_key field but were reconstructable.",
+  "by_method": {
+    "baseline_random_budget": {
+      "true_key_success": 1,
+      "oracle_match": 5,
+      "false_positive": 4,
+      "failure": 95,
+      "n": 100,
+      "true_key_success_rate": 0.01,
+      "oracle_match_rate": 0.05,
+      "false_positive_rate": 0.04,
+      "failure_rate": 0.95,
+      "per_seed": {
+        "10": {
+          "true_key_success": 0,
+          "oracle_match": 0,
+          "false_positive": 0,
+          "failure": 20,
+          "n": 20
+        },
+        "11": {
+          "true_key_success": 0,
+          "oracle_match": 2,
+          "false_positive": 2,
+          "failure": 18,
+          "n": 20
+        },
+        "12": {
+          "true_key_success": 0,
+          "oracle_match": 0,
+          "false_positive": 0,
+          "failure": 20,
+          "n": 20
+        },
+        "13": {
+          "true_key_success": 1,
+          "oracle_match": 3,
+          "false_positive": 2,
+          "failure": 17,
+          "n": 20
+        },
+        "14": {
+          "true_key_success": 0,
+          "oracle_match": 0,
+          "false_positive": 0,
+          "failure": 20,
+          "n": 20
+        }
+      }
+    },
+    "cand_ddt_guided": {
+      "true_key_success": 4,
+      "oracle_match": 7,
+      "false_positive": 3,
+      "failure": 93,
+      "n": 100,
+      "true_key_success_rate": 0.04,
+      "oracle_match_rate": 0.07,
+      "false_positive_rate": 0.03,
+      "failure_rate": 0.93,
+      "per_seed": {
+        "10": {
+          "true_key_success": 0,
+          "oracle_match": 1,
+          "false_positive": 1,
+          "failure": 19,
+          "n": 20
+        },
+        "11": {
+          "true_key_success": 1,
+          "oracle_match": 2,
+          "false_positive": 1,
+          "failure": 18,
+          "n": 20
+        },
+        "12": {
+          "true_key_success": 0,
+          "oracle_match": 0,
+          "false_positive": 0,
+          "failure": 20,
+          "n": 20
+        },
+        "13": {
+          "true_key_success": 2,
+          "oracle_match": 3,
+          "false_positive": 1,
+          "failure": 17,
+          "n": 20
+        },
+        "14": {
+          "true_key_success": 1,
+          "oracle_match": 1,
+          "false_positive": 0,
+          "failure": 19,
+          "n": 20
+        }
+      }
+    },
+    "cand_beam_ddt": {
+      "true_key_success": 16,
+      "oracle_match": 31,
+      "false_positive": 15,
+      "failure": 69,
+      "n": 100,
+      "true_key_success_rate": 0.16,
+      "oracle_match_rate": 0.31,
+      "false_positive_rate": 0.15,
+      "failure_rate": 0.69,
+      "per_seed": {
+        "10": {
+          "true_key_success": 4,
+          "oracle_match": 7,
+          "false_positive": 3,
+          "failure": 13,
+          "n": 20
+        },
+        "11": {
+          "true_key_success": 4,
+          "oracle_match": 6,
+          "false_positive": 2,
+          "failure": 14,
+          "n": 20
+        },
+        "12": {
+          "true_key_success": 4,
+          "oracle_match": 6,
+          "false_positive": 2,
+          "failure": 14,
+          "n": 20
+        },
+        "13": {
+          "true_key_success": 1,
+          "oracle_match": 6,
+          "false_positive": 5,
+          "failure": 14,
+          "n": 20
+        },
+        "14": {
+          "true_key_success": 3,
+          "oracle_match": 6,
+          "false_positive": 3,
+          "failure": 14,
+          "n": 20
+        }
+      }
+    },
+    "cand_diversity_beam": {
+      "true_key_success": 7,
+      "oracle_match": 16,
+      "false_positive": 9,
+      "failure": 84,
+      "n": 100,
+      "true_key_success_rate": 0.07,
+      "oracle_match_rate": 0.16,
+      "false_positive_rate": 0.09,
+      "failure_rate": 0.84,
+      "per_seed": {
+        "10": {
+          "true_key_success": 2,
+          "oracle_match": 4,
+          "false_positive": 2,
+          "failure": 16,
+          "n": 20
+        },
+        "11": {
+          "true_key_success": 2,
+          "oracle_match": 4,
+          "false_positive": 2,
+          "failure": 16,
+          "n": 20
+        },
+        "12": {
+          "true_key_success": 0,
+          "oracle_match": 0,
+          "false_positive": 0,
+          "failure": 20,
+          "n": 20
+        },
+        "13": {
+          "true_key_success": 1,
+          "oracle_match": 5,
+          "false_positive": 4,
+          "failure": 15,
+          "n": 20
+        },
+        "14": {
+          "true_key_success": 2,
+          "oracle_match": 3,
+          "false_positive": 1,
+          "failure": 17,
+          "n": 20
+        }
+      }
+    },
+    "ablation_no_diversity": {
+      "true_key_success": 6,
+      "oracle_match": 19,
+      "false_positive": 13,
+      "failure": 81,
+      "n": 100,
+      "true_key_success_rate": 0.06,
+      "oracle_match_rate": 0.19,
+      "false_positive_rate": 0.13,
+      "failure_rate": 0.81,
+      "per_seed": {
+        "10": {
+          "true_key_success": 0,
+          "oracle_match": 4,
+          "false_positive": 4,
+          "failure": 16,
+          "n": 20
+        },
+        "11": {
+          "true_key_success": 1,
+          "oracle_match": 2,
+          "false_positive": 1,
+          "failure": 18,
+          "n": 20
+        },
+        "12": {
+          "true_key_success": 2,
+          "oracle_match": 5,
+          "false_positive": 3,
+          "failure": 15,
+          "n": 20
+        },
+        "13": {
+          "true_key_success": 1,
+          "oracle_match": 3,
+          "false_positive": 2,
+          "failure": 17,
+          "n": 20
+        },
+        "14": {
+          "true_key_success": 2,
+          "oracle_match": 5,
+          "false_positive": 3,
+          "failure": 15,
+          "n": 20
+        }
+      }
+    }
+  }
+}

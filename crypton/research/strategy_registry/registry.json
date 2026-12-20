@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "updated_unix": 1797653371,
+  "strategies": [
+    {
+      "strategy_id": "S-G0-random",
+      "generation": "G0",
+      "name": "baseline_random_budget",
+      "rationale": "Uniform random key guesses within budget; no domain heuristic.",
+      "parent": null,
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "v2_final_test_mean_success": 0.1333,
+        "v2_seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cost": "low",
+      "limitations": [
+        "no structure use",
+        "FP possible in 16-bit space"
+      ]
+    },
+    {
+      "strategy_id": "S-G1-ddt-guided",
+      "generation": "G1",
+      "name": "cand_ddt_guided",
+      "rationale": "Use training-derived nibble delta ranking to prioritize key order.",
+      "parent": "S-G0-random",
+      "status": "REJECTED_FOR_V2_PROMOTION",
+      "evidence": {
+        "v2_final_test_mean_success": 0.0333,
+        "v2_seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cost": "low",
+      "limitations": [
+        "ranking heuristic misdirected search; worse than random"
+      ]
+    },
+    {
+      "strategy_id": "S-G1-beam-ddt",
+      "generation": "G1",
+      "name": "cand_beam_ddt",
+      "rationale": "Beam-style candidate scoring by ciphertext match bits + local XOR refinement.",
+      "parent": "S-G1-ddt-guided",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "v2_final_test_mean_success": 0.3,
+        "v2_seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cost": "low-medium",
+      "limitations": [
+        "small-n signal; CI overlap; FP rate higher; mechanism unclear"
+      ]
+    },
+    {
+      "strategy_id": "S-G1-ablation-no-beam",
+      "generation": "G1",
+      "name": "ablation_ddt_no_beam",
+      "rationale": "Ablation: DDT-guided with top-1 delta only (weaker ranking).",
+      "parent": "S-G1-ddt-guided",
+      "status": "EXPERIMENTAL_NEGATIVE_CONTROL",
+      "evidence": {
+        "v2_final_test_mean_success": 0.2333,
+        "v2_seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cost": "low",
+      "limitations": [
+        "naming ambiguous vs beam; actually ranking ablation"
+      ]
+    },
+    {
+      "strategy_id": "S-G2-diversity-beam",
+      "generation": "G2",
+      "name": "cand_diversity_beam",
+      "rationale": "Beam + local refinement + diversity penalty to avoid near-duplicate candidates; strict FP tracking.",
+      "parent": "S-G1-beam-ddt",
+      "status": "REJECTED_FOR_V3_PROMOTION",
+      "evidence": {
+        "v3_final_test_mean_success": 0.16,
+        "v3_seeds": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "v3_ablation_no_diversity": 0.19,
+        "v3_beam_ddt_reference": 0.31,
+        "preregistered_h1_pass": false
+      },
+      "cost": "low-medium",
+      "limitations": [
+        "not implemented/executed yet",
+        "Worse than beam_ddt and worse than no-diversity ablation in V3."
+      ]
+    },
+    {
+      "strategy_id": "S-G1-beam-ddt-v3repl",
+      "generation": "G1",
+      "name": "cand_beam_ddt",
+      "rationale": "V3 replication of V2 beam_ddt reference.",
+      "parent": "S-G1-beam-ddt",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "v3_final_test_mean_success": 0.31,
+        "v3_ci95": [
+          0.287,
+          0.333
+        ],
+        "v3_seeds": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "cost": "low-medium",
+      "limitations": [
+        "toy-only; oracle-match metric includes FP; causal mechanism not isolated"
+      ]
+    },
+    {
+      "strategy_id": "S-G3-rfls-proposed",
+      "generation": "G3",
+      "name": "cand_rfls_refinement_first",
+      "status": "INCONCLUSIVE",
+      "rationale": "Refinement-first local search based on causal ablation (refinement drives gain).",
+      "evidence": {},
+      "cost": "low-medium",
+      "limitations": [
+        "not executed"
+      ],
+      "decision_history": [
+        {
+          "strategy_id": "S-G3-rfls-proposed",
+          "decision": "INCONCLUSIVE",
+          "reason": "insufficient directional evidence",
+          "improvement": 0.010000000000000009,
+          "applied_unix": 1797653371,
+          "verifier_approved": true
+        }
+      ]
+    }
+  ]
+}

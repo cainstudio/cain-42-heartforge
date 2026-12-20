@@ -1,0 +1,24 @@
+name: evolution-viii-verification
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile
+        run: python -m compileall -q cain42 evolution_viii crypton tests
+      - name: Unit tests (existing smoke)
+        run: python tests/test_smoke.py
+      - name: Evolution VIII tests
+        run: python tests/test_evolution_viii.py
+      - name: Reconciliation
+        run: python evolution_viii/reconcile_benchmarks.py
+      - name: Verify committed evidence manifest
+        run: python evolution_viii/verifier.py --dir reports/evolution_viii

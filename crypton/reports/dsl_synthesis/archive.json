@@ -1,0 +1,92 @@
+[
+  {
+    "seed_source": "random",
+    "seed_frac": 0.02,
+    "refine_top": 12,
+    "refine_mode": "local_xor_delta",
+    "parent": null,
+    "hypothesis": "refinement helps (evidence-driven)",
+    "id": "prog_f78d144c2ae16f72",
+    "structural_hash": "f78d144c2ae16f72"
+  },
+  {
+    "seed_source": "random",
+    "seed_frac": 0.02,
+    "refine_top": 8,
+    "refine_mode": "local_xor_delta",
+    "parent": "prog_f78d144c2ae16f72",
+    "hypothesis": "mutation",
+    "id": "prog_6744c1a2889c3abf",
+    "structural_hash": "6744c1a2889c3abf"
+  },
+  {
+    "seed_source": "ddt_ranked",
+    "seed_frac": 0.02,
+    "refine_top": 12,
+    "refine_mode": "local_xor_delta",
+    "parent": "prog_f78d144c2ae16f72",
+    "hypothesis": "mutation",
+    "id": "prog_45749746330b72c9",
+    "structural_hash": "45749746330b72c9"
+  },
+  {
+    "seed_source": "random",
+    "seed_frac": 0.1,
+    "refine_top": 12,
+    "refine_mode": "local_xor_delta",
+    "parent": "prog_f78d144c2ae16f72",
+    "hypothesis": "mutation",
+    "id": "prog_14dd8319ee466e49",
+    "structural_hash": "14dd8319ee466e49"
+  },
+  {
+    "seed_source": "ddt_ranked",
+    "seed_frac": 0.02,
+    "refine_top": 8,
+    "refine_mode": "local_xor_delta",
+    "parent": "prog_45749746330b72c9",
+    "hypothesis": "mutation",
+    "id": "prog_cd52f7631ddd1efb",
+    "structural_hash": "cd52f7631ddd1efb"
+  },
+  {
+    "seed_source": "ddt_ranked",
+    "seed_frac": 0.01,
+    "refine_top": 16,
+    "refine_mode": "local_xor_delta",
+    "parent": null,
+    "hypothesis": "random",
+    "id": "prog_5a693c041ac05c9d",
+    "structural_hash": "5a693c041ac05c9d"
+  },
+  {
+    "seed_source": "ddt_ranked",
+    "seed_frac": 0.05,
+    "refine_top": 8,
+    "refine_mode": "local_xor_delta",
+    "parent": null,
+    "hypothesis": "random",
+    "id": "prog_249493ef0f490f79",
+    "structural_hash": "249493ef0f490f79"
+  },
+  {
+    "seed_source": "ddt_ranked",
+    "seed_frac": 0.05,
+    "refine_top": 4,
+    "refine_mode": "local_xor_delta",
+    "parent": "prog_249493ef0f490f79",
+    "hypothesis": "mutation",
+    "id": "prog_8e12d8262c7504ed",
+    "structural_hash": "8e12d8262c7504ed"
+  },
+  {
+    "seed_source": "random",
+    "seed_frac": 0.1,
+    "refine_top": 12,
+    "refine_mode": "none",
+    "parent": null,
+    "hypothesis": "random",
+    "id": "prog_9f8c2e47d05626c1",
+    "structural_hash": "9f8c2e47d05626c1"
+  }
+]

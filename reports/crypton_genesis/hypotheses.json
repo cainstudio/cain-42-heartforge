@@ -1,0 +1,309 @@
+{
+  "suite": "hypothesis_engine_spn_differential",
+  "n_hypotheses": 10,
+  "supported": 10,
+  "refuted": 0,
+  "elapsed_s": 23.692,
+  "results": [
+    {
+      "id": "1ae0e444fb10",
+      "statement": "For ToySPN rounds=3, input difference dx=0xd82d produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=3",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 55341,
+        "rounds": 3
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0xd82d",
+        "rounds": 3,
+        "top_dy": "0xdbd7",
+        "top_count": 32,
+        "max_prob": 0.00048828125,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 32.0,
+        "chi_square": 282808,
+        "distinct_output_diffs": 19020
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "f8c4d4630c25",
+      "statement": "For ToySPN rounds=3, input difference dx=0xc20a produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=3",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 49674,
+        "rounds": 3
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0xc20a",
+        "rounds": 3,
+        "top_dy": "0x2c20",
+        "top_count": 64,
+        "max_prob": 0.0009765625,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 64.0,
+        "chi_square": 352328,
+        "distinct_output_diffs": 17908
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "ada6dcde6812",
+      "statement": "For ToySPN rounds=3, input difference dx=0xa5e produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=3",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 2654,
+        "rounds": 3
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0xa5e",
+        "rounds": 3,
+        "top_dy": "0x2897",
+        "top_count": 62,
+        "max_prob": 0.000946044921875,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 62.0,
+        "chi_square": 373008,
+        "distinct_output_diffs": 17233
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "c67fa01961ca",
+      "statement": "For ToySPN rounds=4, input difference dx=0xf729 produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=4",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 63273,
+        "rounds": 4
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0xf729",
+        "rounds": 4,
+        "top_dy": "0x8e63",
+        "top_count": 18,
+        "max_prob": 0.000274658203125,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 18.0,
+        "chi_square": 162616,
+        "distinct_output_diffs": 23779
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "1c1e1b956ccc",
+      "statement": "For ToySPN rounds=3, input difference dx=0x7c66 produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=3",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 31846,
+        "rounds": 3
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0x7c66",
+        "rounds": 3,
+        "top_dy": "0x5009",
+        "top_count": 34,
+        "max_prob": 0.000518798828125,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 34.0,
+        "chi_square": 229744,
+        "distinct_output_diffs": 20533
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "a8602ab0ad6c",
+      "statement": "For ToySPN rounds=3, input difference dx=0xeb12 produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=3",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 60178,
+        "rounds": 3
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0xeb12",
+        "rounds": 3,
+        "top_dy": "0xc4e2",
+        "top_count": 38,
+        "max_prob": 0.000579833984375,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 38.0,
+        "chi_square": 234048,
+        "distinct_output_diffs": 20696
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "b3725f970c7f",
+      "statement": "For ToySPN rounds=3, input difference dx=0xf7c2 produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=3",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 63426,
+        "rounds": 3
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0xf7c2",
+        "rounds": 3,
+        "top_dy": "0xb530",
+        "top_count": 40,
+        "max_prob": 0.0006103515625,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 40.0,
+        "chi_square": 226976,
+        "distinct_output_diffs": 21321
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "52083c6684ae",
+      "statement": "For ToySPN rounds=4, input difference dx=0x5baa produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=4",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 23466,
+        "rounds": 4
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0x5baa",
+        "rounds": 4,
+        "top_dy": "0x489",
+        "top_count": 20,
+        "max_prob": 0.00030517578125,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 20.0,
+        "chi_square": 155616,
+        "distinct_output_diffs": 24139
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "6df10c836d49",
+      "statement": "For ToySPN rounds=2, input difference dx=0xe444 produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=2",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 58436,
+        "rounds": 2
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0xe444",
+        "rounds": 2,
+        "top_dy": "0x2f09",
+        "top_count": 64,
+        "max_prob": 0.0009765625,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 64.0,
+        "chi_square": 475384,
+        "distinct_output_diffs": 15465
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    },
+    {
+      "id": "d4ae0b7269eb",
+      "statement": "For ToySPN rounds=2, input difference dx=0x8134 produces a non-uniform output-difference distribution (max prob > 2/65536).",
+      "target": "ToySPN rounds=2",
+      "assumptions": [
+        "toy cipher",
+        "full plaintext enumeration",
+        "chosen input difference"
+      ],
+      "method": "differential_distinguisher_enumeration",
+      "parameters": {
+        "dx": 33076,
+        "rounds": 2
+      },
+      "status": "supported",
+      "evidence": {
+        "dx": "0x8134",
+        "rounds": 2,
+        "top_dy": "0xd901",
+        "top_count": 48,
+        "max_prob": 0.000732421875,
+        "uniform_prob": 1.52587890625e-05,
+        "bias_factor": 48.0,
+        "chi_square": 395080,
+        "distinct_output_diffs": 15977
+      },
+      "limitations": [
+        "toy 16-bit block; result does not transfer to real ciphers"
+      ]
+    }
+  ]
+}

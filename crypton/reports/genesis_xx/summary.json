@@ -1,0 +1,117 @@
+{
+  "A_frozen": {
+    "mean_best_test": 0.1111111111111111,
+    "gens": [
+      {
+        "generation": 1,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.08333333333333333,
+        "decision": "MODIFY"
+      },
+      {
+        "generation": 2,
+        "best_val": 0.1111111111111111,
+        "best_test": 0.16666666666666666,
+        "decision": "MODIFY"
+      },
+      {
+        "generation": 3,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.08333333333333333,
+        "decision": "MODIFY"
+      }
+    ]
+  },
+  "B_no_inheritance": {
+    "mean_best_test": 0.044444444444444446,
+    "gens": [
+      {
+        "generation": 1,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.05,
+        "decision": "INHERIT"
+      },
+      {
+        "generation": 2,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.016666666666666666,
+        "decision": "INHERIT"
+      },
+      {
+        "generation": 3,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.06666666666666667,
+        "decision": "INHERIT"
+      }
+    ]
+  },
+  "C_blind_inheritance": {
+    "mean_best_test": 0.05555555555555556,
+    "gens": [
+      {
+        "generation": 1,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.1,
+        "decision": "INHERIT"
+      },
+      {
+        "generation": 2,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.0,
+        "decision": "INHERIT"
+      },
+      {
+        "generation": 3,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.06666666666666667,
+        "decision": "INHERIT"
+      }
+    ]
+  },
+  "D_adaptive_inheritance": {
+    "mean_best_test": 0.049999999999999996,
+    "gens": [
+      {
+        "generation": 1,
+        "best_val": 0.16666666666666666,
+        "best_test": 0.05,
+        "decision": "INHERIT"
+      },
+      {
+        "generation": 2,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.03333333333333333,
+        "decision": "INHERIT"
+      },
+      {
+        "generation": 3,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.06666666666666667,
+        "decision": "INHERIT"
+      }
+    ]
+  },
+  "E_random_knowledge": {
+    "mean_best_test": 0.05555555555555556,
+    "gens": [
+      {
+        "generation": 1,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.016666666666666666,
+        "decision": "INHERIT"
+      },
+      {
+        "generation": 2,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.05,
+        "decision": "INHERIT"
+      },
+      {
+        "generation": 3,
+        "best_val": 0.05555555555555555,
+        "best_test": 0.1,
+        "decision": "INHERIT"
+      }
+    ]
+  }
+}

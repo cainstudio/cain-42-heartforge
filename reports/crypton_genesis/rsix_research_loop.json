@@ -1,0 +1,473 @@
+{
+  "suite": "rsix_research_method_improvement",
+  "claim_tested": "Adaptive memory-guided differential-search policy yields better or equal best-bias discovery than frozen random under same budget (scoped toy domain).",
+  "disclaimer": "Scoped toy result. NOT proof of general RSI/AGI. Single-seed demonstration; needs multi-seed replication.",
+  "config": {
+    "generations": 4,
+    "budget_per_gen": 8,
+    "rounds": 4,
+    "seed": 0
+  },
+  "random_baseline": {
+    "summary": {
+      "best_bias_per_gen": [
+        116,
+        64,
+        34,
+        26
+      ],
+      "mean_bias_per_gen": [
+        31.25,
+        25.25,
+        18.25,
+        19.0
+      ],
+      "overall_best": 116,
+      "overall_mean": 23.4375,
+      "gen0_best": 116,
+      "last_gen_best": 26
+    },
+    "generations": [
+      {
+        "policy": "random",
+        "budget": 8,
+        "rounds": 4,
+        "best_dx": "0x62a0",
+        "best_bias_factor": 116,
+        "mean_bias_factor": 31.25,
+        "evals": [
+          {
+            "dx": "0xd82d",
+            "bias_factor": 26,
+            "top_dy": "0x3419"
+          },
+          {
+            "dx": "0x62a0",
+            "bias_factor": 116,
+            "top_dy": "0x2010"
+          },
+          {
+            "dx": "0xc20a",
+            "bias_factor": 24,
+            "top_dy": "0x8a54"
+          },
+          {
+            "dx": "0xe3e8",
+            "bias_factor": 16,
+            "top_dy": "0xa35"
+          },
+          {
+            "dx": "0x6bab",
+            "bias_factor": 16,
+            "top_dy": "0xee08"
+          },
+          {
+            "dx": "0xa5e",
+            "bias_factor": 20,
+            "top_dy": "0x9806"
+          },
+          {
+            "dx": "0x4249",
+            "bias_factor": 14,
+            "top_dy": "0x2489"
+          },
+          {
+            "dx": "0xf729",
+            "bias_factor": 18,
+            "top_dy": "0x8e63"
+          }
+        ],
+        "generation": 0
+      },
+      {
+        "policy": "random",
+        "budget": 8,
+        "rounds": 4,
+        "best_dx": "0x25a0",
+        "best_bias_factor": 64,
+        "mean_bias_factor": 25.25,
+        "evals": [
+          {
+            "dx": "0xb487",
+            "bias_factor": 24,
+            "top_dy": "0xf091"
+          },
+          {
+            "dx": "0xcf6b",
+            "bias_factor": 14,
+            "top_dy": "0xfbae"
+          },
+          {
+            "dx": "0x9a17",
+            "bias_factor": 20,
+            "top_dy": "0x30c7"
+          },
+          {
+            "dx": "0xe6f5",
+            "bias_factor": 24,
+            "top_dy": "0x41f0"
+          },
+          {
+            "dx": "0x25a0",
+            "bias_factor": 64,
+            "top_dy": "0x2010"
+          },
+          {
+            "dx": "0x4f66",
+            "bias_factor": 20,
+            "top_dy": "0x44e6"
+          },
+          {
+            "dx": "0x1949",
+            "bias_factor": 14,
+            "top_dy": "0x7738"
+          },
+          {
+            "dx": "0xbad7",
+            "bias_factor": 22,
+            "top_dy": "0x75b5"
+          }
+        ],
+        "generation": 1
+      },
+      {
+        "policy": "random",
+        "budget": 8,
+        "rounds": 4,
+        "best_dx": "0x8b02",
+        "best_bias_factor": 34,
+        "mean_bias_factor": 18.25,
+        "evals": [
+          {
+            "dx": "0xcda9",
+            "bias_factor": 16,
+            "top_dy": "0x5b7e"
+          },
+          {
+            "dx": "0xf7b1",
+            "bias_factor": 16,
+            "top_dy": "0xaf73"
+          },
+          {
+            "dx": "0x247b",
+            "bias_factor": 20,
+            "top_dy": "0xb191"
+          },
+          {
+            "dx": "0xcd9e",
+            "bias_factor": 14,
+            "top_dy": "0x145b"
+          },
+          {
+            "dx": "0x8b02",
+            "bias_factor": 34,
+            "top_dy": "0x8310"
+          },
+          {
+            "dx": "0x72af",
+            "bias_factor": 18,
+            "top_dy": "0xc799"
+          },
+          {
+            "dx": "0x175a",
+            "bias_factor": 16,
+            "top_dy": "0x10a"
+          },
+          {
+            "dx": "0x1499",
+            "bias_factor": 12,
+            "top_dy": "0xd1ca"
+          }
+        ],
+        "generation": 2
+      },
+      {
+        "policy": "random",
+        "budget": 8,
+        "rounds": 4,
+        "best_dx": "0xcfc7",
+        "best_bias_factor": 26,
+        "mean_bias_factor": 19.0,
+        "evals": [
+          {
+            "dx": "0xb48e",
+            "bias_factor": 16,
+            "top_dy": "0xac07"
+          },
+          {
+            "dx": "0x864b",
+            "bias_factor": 18,
+            "top_dy": "0xa072"
+          },
+          {
+            "dx": "0x4690",
+            "bias_factor": 24,
+            "top_dy": "0x8c90"
+          },
+          {
+            "dx": "0x8595",
+            "bias_factor": 20,
+            "top_dy": "0x3572"
+          },
+          {
+            "dx": "0xcfc7",
+            "bias_factor": 26,
+            "top_dy": "0xfb00"
+          },
+          {
+            "dx": "0x3c4a",
+            "bias_factor": 16,
+            "top_dy": "0x5534"
+          },
+          {
+            "dx": "0xd978",
+            "bias_factor": 16,
+            "top_dy": "0xd6c8"
+          },
+          {
+            "dx": "0x3718",
+            "bias_factor": 16,
+            "top_dy": "0xb30c"
+          }
+        ],
+        "generation": 3
+      }
+    ]
+  },
+  "adaptive_policy": {
+    "summary": {
+      "best_bias_per_gen": [
+        2560,
+        376,
+        2312,
+        2824
+      ],
+      "mean_bias_per_gen": [
+        514.0,
+        99.5,
+        403.0,
+        947.5
+      ],
+      "overall_best": 2824,
+      "overall_mean": 491.0,
+      "gen0_best": 2560,
+      "last_gen_best": 2824
+    },
+    "generations": [
+      {
+        "policy": "adaptive",
+        "budget": 8,
+        "rounds": 4,
+        "best_dx": "0x50",
+        "best_bias_factor": 2560,
+        "mean_bias_factor": 514.0,
+        "evals": [
+          {
+            "dx": "0x67aa",
+            "bias_factor": 22,
+            "top_dy": "0x790d"
+          },
+          {
+            "dx": "0xd472",
+            "bias_factor": 22,
+            "top_dy": "0x8da3"
+          },
+          {
+            "dx": "0x6000",
+            "bias_factor": 1326,
+            "top_dy": "0x80"
+          },
+          {
+            "dx": "0xe87b",
+            "bias_factor": 18,
+            "top_dy": "0xc423"
+          },
+          {
+            "dx": "0x50",
+            "bias_factor": 2560,
+            "top_dy": "0x20"
+          },
+          {
+            "dx": "0xa",
+            "bias_factor": 130,
+            "top_dy": "0x222"
+          },
+          {
+            "dx": "0xfcbe",
+            "bias_factor": 18,
+            "top_dy": "0xe61d"
+          },
+          {
+            "dx": "0xfb98",
+            "bias_factor": 16,
+            "top_dy": "0x8f7b"
+          }
+        ],
+        "generation": 0
+      },
+      {
+        "policy": "adaptive",
+        "budget": 8,
+        "rounds": 4,
+        "best_dx": "0x1",
+        "best_bias_factor": 376,
+        "mean_bias_factor": 99.5,
+        "evals": [
+          {
+            "dx": "0x5488",
+            "bias_factor": 18,
+            "top_dy": "0x748f"
+          },
+          {
+            "dx": "0x140",
+            "bias_factor": 66,
+            "top_dy": "0x290"
+          },
+          {
+            "dx": "0x6105",
+            "bias_factor": 26,
+            "top_dy": "0x5750"
+          },
+          {
+            "dx": "0xb",
+            "bias_factor": 238,
+            "top_dy": "0x200"
+          },
+          {
+            "dx": "0xb5d4",
+            "bias_factor": 16,
+            "top_dy": "0xdf56"
+          },
+          {
+            "dx": "0x35c",
+            "bias_factor": 38,
+            "top_dy": "0x2200"
+          },
+          {
+            "dx": "0x1",
+            "bias_factor": 376,
+            "top_dy": "0xc0"
+          },
+          {
+            "dx": "0x3d16",
+            "bias_factor": 18,
+            "top_dy": "0x6075"
+          }
+        ],
+        "generation": 1
+      },
+      {
+        "policy": "adaptive",
+        "budget": 8,
+        "rounds": 4,
+        "best_dx": "0xa0",
+        "best_bias_factor": 2312,
+        "mean_bias_factor": 403.0,
+        "evals": [
+          {
+            "dx": "0xb06",
+            "bias_factor": 106,
+            "top_dy": "0x900"
+          },
+          {
+            "dx": "0x401",
+            "bias_factor": 50,
+            "top_dy": "0x1c0"
+          },
+          {
+            "dx": "0xd0a",
+            "bias_factor": 36,
+            "top_dy": "0xb340"
+          },
+          {
+            "dx": "0x100",
+            "bias_factor": 606,
+            "top_dy": "0x40"
+          },
+          {
+            "dx": "0x41",
+            "bias_factor": 68,
+            "top_dy": "0x2c0"
+          },
+          {
+            "dx": "0x4294",
+            "bias_factor": 22,
+            "top_dy": "0x1093"
+          },
+          {
+            "dx": "0xa0",
+            "bias_factor": 2312,
+            "top_dy": "0x2020"
+          },
+          {
+            "dx": "0x65f",
+            "bias_factor": 24,
+            "top_dy": "0x350"
+          }
+        ],
+        "generation": 2
+      },
+      {
+        "policy": "adaptive",
+        "budget": 8,
+        "rounds": 4,
+        "best_dx": "0x200",
+        "best_bias_factor": 2824,
+        "mean_bias_factor": 947.5,
+        "evals": [
+          {
+            "dx": "0x406",
+            "bias_factor": 118,
+            "top_dy": "0x900"
+          },
+          {
+            "dx": "0x200",
+            "bias_factor": 2824,
+            "top_dy": "0x40"
+          },
+          {
+            "dx": "0x427",
+            "bias_factor": 36,
+            "top_dy": "0x50bc"
+          },
+          {
+            "dx": "0x30",
+            "bias_factor": 2034,
+            "top_dy": "0x2"
+          },
+          {
+            "dx": "0x40",
+            "bias_factor": 2482,
+            "top_dy": "0x200"
+          },
+          {
+            "dx": "0xa4",
+            "bias_factor": 48,
+            "top_dy": "0x100"
+          },
+          {
+            "dx": "0x9b39",
+            "bias_factor": 12,
+            "top_dy": "0x1569"
+          },
+          {
+            "dx": "0x75f",
+            "bias_factor": 26,
+            "top_dy": "0x954"
+          }
+        ],
+        "generation": 3
+      }
+    ]
+  },
+  "comparison": {
+    "adaptive_overall_best": 2824,
+    "random_overall_best": 116,
+    "adaptive_minus_random_overall_best": 2708,
+    "adaptive_gen_improvement": 264,
+    "random_gen_improvement": -90,
+    "adaptive_shows_improvement_over_own_gen0": true,
+    "adaptive_beats_random_overall": true
+  },
+  "elapsed_s": 208.964
+}

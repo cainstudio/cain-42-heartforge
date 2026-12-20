@@ -1,0 +1,54 @@
+{
+  "project": "CAIN-42 HEARTFORGE x RSI-X - CRYPTON GENESIS",
+  "branch": "research/crypton-genesis",
+  "timestamp_local": "2026-12-19",
+  "chronology_note": "System clock reported 2026-12-19; mission prompt referenced 2026-12-18 start. Original timestamps preserved.",
+  "status_labels": {
+    "AGI": "NOT_ESTABLISHED",
+    "RSI": "EXPERIMENTAL",
+    "FULL_RSI": "NOT_ESTABLISHED"
+  },
+  "command_1_verification": {
+    "heartforge_repo": "/tmp/opencode/heartforge",
+    "git_head_observed": "8c8ab6d",
+    "expected_commit_from_prompt": "8c261ab5d0c0e5ec3ab6c0a35d5ce72d69873d71",
+    "expected_commit_is_ancestor": true,
+    "remote": "https://github.com/cainstudio/cain-42-heartforge.git",
+    "duplicate_baseline_run_launched": false,
+    "preexisting_baseline_processes": [
+      {"pid": 194352, "state": "D", "elapsed_hours": "~3", "note": "pathological/stuck; artifacts preserved"},
+      {"pid": 194748, "state": "D", "elapsed_hours": "~3", "note": "pathological/stuck; artifacts preserved"}
+    ],
+    "crypton_run_completed": true,
+    "crypton_run_pid": 198946
+  },
+  "components": {
+    "cryptographic_mathematical_research": "PARTIAL_IMPLEMENTED",
+    "authorized_cryptanalysis": "TESTED_TOY_ONLY",
+    "post_quantum_research": "TESTED_TOY_ONLY",
+    "automated_implementation_analysis": "PARTIAL",
+    "formal_verification_machine_checked": "NOT_COMPLETED",
+    "mathematical_reasoning_models": "NOT_IMPLEMENTED",
+    "rsix_invention_improvements": "EXPERIMENTAL_SCOPED_SINGLE_SEED",
+    "controlled_experimental_results": "TESTED",
+    "independent_replication": "NOT_COMPLETED",
+    "security_remediation": "NOT_APPLICABLE_NO_PRODUCTION_FINDING",
+    "github_publication": "VERIFIED_REMOTE_BRANCH"
+  },
+  "evidence": {
+    "summary": "reports/crypton_genesis/summary.json",
+    "manifest": "reports/crypton_genesis/evidence_manifest_sha256.json",
+    "manifest_verification": "reports/crypton_genesis/manifest_verification.json"
+  },
+  "publication": {
+    "remote": "https://github.com/cainstudio/cain-42-heartforge.git",
+    "branch": "research/crypton-genesis",
+    "commit": "ec79dfa74f181d9db5ae27776f3e32f19855ab56",
+    "remote_verified": true
+  },
+  "safety": {
+    "authorized_targets_only": true,
+    "real_systems_targeted": false,
+    "production_security_claims": false
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "suite": "post_quantum_research_lab",
+  "disclaimer": "Toy parameters only. Not an evaluation of real PQ deployments.",
+  "results": {
+    "toy_lwe_recovery": {
+      "method": "exhaustive_secret_search_with_error_check (meet-in-middle feasible size)",
+      "target": "ToyLWE (deliberately tiny parameters)",
+      "parameters": {
+        "n": 4,
+        "m": 16,
+        "q": 31,
+        "error_bound": 2
+      },
+      "assumptions": [
+        "toy-small n,q",
+        "error bound known",
+        "exhaustive search feasible"
+      ],
+      "candidates_tested_until_found": 47174,
+      "search_space": 923521,
+      "recovered_secret": [
+        22,
+        2,
+        18,
+        1
+      ],
+      "actual_secret": [
+        22,
+        2,
+        18,
+        1
+      ],
+      "success": true,
+      "note": "Demonstrates small-parameter LWE is recoverable. Real PQ LWE uses much larger dimensions; this does NOT break real schemes."
+    },
+    "toy_lattice_lll": {
+      "method": "LLL_lattice_reduction",
+      "target": "toy 6-dim knapsack-style lattice",
+      "assumptions": [
+        "small dimension",
+        "exact rational arithmetic in implementation"
+      ],
+      "input_basis_n": 6,
+      "reduced_row_norms_sq": [
+        4.0,
+        6.0,
+        4.0,
+        5.0,
+        7.0,
+        12.0
+      ],
+      "shortest_reduced_norm_sq": 4.0,
+      "reduced_basis_rows": [
+        [
+          1,
+          -1,
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          -2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          -2,
+          -1,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          -3
+        ]
+      ],
+      "success": true,
+      "note": "LLL finds short vectors in small lattices. Real cryptographic lattices are far larger; this is a foundational demonstration only."
+    },
+    "lamport_one_time_misuse": {
+      "method": "one_time_signature_key_reuse_analysis",
+      "target": "Lamport OTS (hash-based post-quantum concept, toy)",
+      "assumptions": [
+        "same key used to sign two different messages"
+      ],
+      "sig1_valid": true,
+      "sig2_valid": true,
+      "bit_positions_where_both_secret_halves_exposed": 141,
+      "total_bit_positions": 256,
+      "exposure_fraction": 0.55078125,
+      "security_consequence": "Key reuse exposes secret halves for differing bits, enabling forgery for messages matching revealed pattern.",
+      "success": true,
+      "note": "Demonstrates a real structural misuse weakness of one-time signatures. Motivates stateful/hash-based signature schemes with one-time key management (e.g. LMS/XMSS concepts)."
+    },
+    "pq_migration_assessment": {
+      "method": "structured_assessment (not a proof)",
+      "scope": "public algorithm families / migration considerations",
+      "families": [
+        {
+          "name": "Lattice-based (e.g. ML-KEM/ML-DSA families)",
+          "assumption": "hardness of structured lattice problems (Module-LWE/Module-SIS)",
+          "notes": "Strong performance; active cryptanalysis; side-channel/implementation care needed."
+        },
+        {
+          "name": "Hash-based signatures (e.g. LMS/XMSS/SPHINCS+ family)",
+          "assumption": "security of underlying hash functions",
+          "notes": "Conservative assumptions; signature size/state management tradeoffs."
+        },
+        {
+          "name": "Code-based (e.g. Classic McEliece family)",
+          "assumption": "decoding random linear codes",
+          "notes": "Long-studied; large public keys."
+        },
+        {
+          "name": "Multivariate",
+          "assumption": "solving multivariate quadratic systems",
+          "notes": "History of breaks in some proposals; careful parameter/variant selection required."
+        },
+        {
+          "name": "Isogeny-based",
+          "assumption": "isogeny problems (varies by scheme)",
+          "notes": "SIDH/SIKE break (2022) is a key lesson: 'post-quantum' label is not proof of security."
+        }
+      ],
+      "migration_principles": [
+        "Crypto-agility: support algorithm replacement",
+        "Hybrid modes during transition where appropriate",
+        "Formal validation and interop testing",
+        "Protect long-lived confidentiality against harvest-now-decrypt-later",
+        "Independent review before deployment"
+      ],
+      "disclaimer": "Assessment is informational; not a security certification."
+    }
+  }
+}
