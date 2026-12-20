@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "errors": [],
+  "recomputed": {
+    "G0_frozen": 0.06999999999999999,
+    "G1_selected": 0.11000000000000001,
+    "G1_random_control": 0.1,
+    "G2_frozen": 0.12,
+    "G2_inherited_selected": 0.16,
+    "G2_reselected": 0.13,
+    "G2_random_control": 0.11000000000000001
+  },
+  "records": 700
+}

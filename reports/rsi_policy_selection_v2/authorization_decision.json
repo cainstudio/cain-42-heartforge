@@ -1,0 +1,11 @@
+{
+  "decision": "ALLOW",
+  "reasons": [],
+  "scope": "crypton.toy_spn.benchmark",
+  "target": "toy_spn_16bit",
+  "requested_budget": 2048,
+  "auth_digest": "0d3541bd9430090c43a1b1ca71457a5516d86cb6ea70af6f2dac52f4f3156649",
+  "auth_id": "AUTH-RSI-POLICY-SELECTION-V2-001",
+  "checked_at": "2026-12-20T01:25:18.264638+00:00",
+  "policy": "NO AUTHORIZATION -> NO EXECUTION"
+}

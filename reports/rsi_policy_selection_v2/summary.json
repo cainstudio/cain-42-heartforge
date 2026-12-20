@@ -1,0 +1,524 @@
+{
+  "experiment": "RSI_POLICY_SELECTION_V2",
+  "timestamp_utc": "2026-12-20T01:25:41Z",
+  "predeclared": {
+    "seeds": [
+      20261220,
+      20261221,
+      20261222,
+      20261223,
+      20261224
+    ],
+    "budget": 2048,
+    "select_budget": 512,
+    "decision_rule": "B>=A+0.10 mean and B>=A on >=4/5 seeds"
+  },
+  "summary_true_key": {
+    "G0_frozen": {
+      "mean": 0.06999999999999999,
+      "per_seed": [
+        0.15,
+        0.0,
+        0.0,
+        0.0,
+        0.2
+      ]
+    },
+    "G1_selected": {
+      "mean": 0.11000000000000001,
+      "per_seed": [
+        0.1,
+        0.05,
+        0.2,
+        0.1,
+        0.1
+      ]
+    },
+    "G1_random_control": {
+      "mean": 0.1,
+      "per_seed": [
+        0.05,
+        0.1,
+        0.1,
+        0.1,
+        0.15
+      ]
+    },
+    "G2_frozen": {
+      "mean": 0.12,
+      "per_seed": [
+        0.0,
+        0.25,
+        0.05,
+        0.15,
+        0.15
+      ]
+    },
+    "G2_inherited_selected": {
+      "mean": 0.16,
+      "per_seed": [
+        0.1,
+        0.2,
+        0.1,
+        0.3,
+        0.1
+      ]
+    },
+    "G2_reselected": {
+      "mean": 0.13,
+      "per_seed": [
+        0.15,
+        0.1,
+        0.1,
+        0.15,
+        0.15
+      ]
+    },
+    "G2_random_control": {
+      "mean": 0.11000000000000001,
+      "per_seed": [
+        0.0,
+        0.25,
+        0.05,
+        0.15,
+        0.1
+      ]
+    }
+  },
+  "decision": {
+    "A_frozen_mean": 0.06999999999999999,
+    "B_selected_mean": 0.11000000000000001,
+    "delta": 0.04000000000000002,
+    "seeds_B_ge_A": 3,
+    "seeds_B_gt_A": 3,
+    "supported": false,
+    "verdict": "NULL_NOT_SUPPORTED"
+  },
+  "runs": [
+    {
+      "seed": 20261220,
+      "seed2": 20262220,
+      "selected_policy": "stride2",
+      "selection_details": [
+        {
+          "policy": "frozen_base",
+          "train_true_key": 0.0,
+          "train_oracle": 0.25
+        },
+        {
+          "policy": "reversed",
+          "train_true_key": 0.0,
+          "train_oracle": 0.125
+        },
+        {
+          "policy": "stride2",
+          "train_true_key": 0.125,
+          "train_oracle": 0.25
+        },
+        {
+          "policy": "stride3",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "tail_first",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        }
+      ],
+      "g2_reselected_policy": "frozen_base",
+      "summaries": {
+        "G0_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.15,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1712.45
+        },
+        "G1_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.15,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1878.2
+        },
+        "G1_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.05,
+          "oracle_success_rate": 0.05,
+          "false_positive_rate": 0.0,
+          "guesses_mean": 1988.95
+        },
+        "G2_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.0,
+          "oracle_success_rate": 0.15,
+          "false_positive_rate": 0.15,
+          "guesses_mean": 1821.55
+        },
+        "G2_inherited_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.15,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1889.3
+        },
+        "G2_reselected": {
+          "n": 20,
+          "true_key_success_rate": 0.15,
+          "oracle_success_rate": 0.2,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1770.25
+        },
+        "G2_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.0,
+          "oracle_success_rate": 0.05,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1977.5
+        }
+      }
+    },
+    {
+      "seed": 20261221,
+      "seed2": 20262221,
+      "selected_policy": "stride3",
+      "selection_details": [
+        {
+          "policy": "frozen_base",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "reversed",
+          "train_true_key": 0.0,
+          "train_oracle": 0.125
+        },
+        {
+          "policy": "stride2",
+          "train_true_key": 0.0,
+          "train_oracle": 0.125
+        },
+        {
+          "policy": "stride3",
+          "train_true_key": 0.125,
+          "train_oracle": 0.375
+        },
+        {
+          "policy": "tail_first",
+          "train_true_key": 0.125,
+          "train_oracle": 0.125
+        }
+      ],
+      "g2_reselected_policy": "frozen_base",
+      "summaries": {
+        "G0_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.0,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.25,
+          "guesses_mean": 1714.85
+        },
+        "G1_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.05,
+          "oracle_success_rate": 0.3,
+          "false_positive_rate": 0.25,
+          "guesses_mean": 1728.9
+        },
+        "G1_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.15,
+          "guesses_mean": 1760.35
+        },
+        "G2_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.25,
+          "oracle_success_rate": 0.3,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1677.95
+        },
+        "G2_inherited_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.2,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1849.95
+        },
+        "G2_reselected": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.15,
+          "guesses_mean": 1844.05
+        },
+        "G2_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.25,
+          "oracle_success_rate": 0.4,
+          "false_positive_rate": 0.15,
+          "guesses_mean": 1669.3
+        }
+      }
+    },
+    {
+      "seed": 20261222,
+      "seed2": 20262222,
+      "selected_policy": "stride2",
+      "selection_details": [
+        {
+          "policy": "frozen_base",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "reversed",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "stride2",
+          "train_true_key": 0.125,
+          "train_oracle": 0.125
+        },
+        {
+          "policy": "stride3",
+          "train_true_key": 0.125,
+          "train_oracle": 0.125
+        },
+        {
+          "policy": "tail_first",
+          "train_true_key": 0.0,
+          "train_oracle": 0.125
+        }
+      ],
+      "g2_reselected_policy": "frozen_base",
+      "summaries": {
+        "G0_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.0,
+          "oracle_success_rate": 0.1,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1897.0
+        },
+        "G1_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.2,
+          "oracle_success_rate": 0.35,
+          "false_positive_rate": 0.15,
+          "guesses_mean": 1652.9
+        },
+        "G1_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.15,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1831.7
+        },
+        "G2_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.05,
+          "oracle_success_rate": 0.15,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1827.6
+        },
+        "G2_inherited_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.2,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1820.3
+        },
+        "G2_reselected": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.15,
+          "guesses_mean": 1816.95
+        },
+        "G2_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.05,
+          "oracle_success_rate": 0.15,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1812.15
+        }
+      }
+    },
+    {
+      "seed": 20261223,
+      "seed2": 20262223,
+      "selected_policy": "frozen_base",
+      "selection_details": [
+        {
+          "policy": "frozen_base",
+          "train_true_key": 0.125,
+          "train_oracle": 0.125
+        },
+        {
+          "policy": "reversed",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "stride2",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "stride3",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "tail_first",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        }
+      ],
+      "g2_reselected_policy": "stride2",
+      "summaries": {
+        "G0_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.0,
+          "oracle_success_rate": 0.1,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1992.0
+        },
+        "G1_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.3,
+          "false_positive_rate": 0.2,
+          "guesses_mean": 1632.25
+        },
+        "G1_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.15,
+          "guesses_mean": 1787.15
+        },
+        "G2_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.15,
+          "oracle_success_rate": 0.35,
+          "false_positive_rate": 0.2,
+          "guesses_mean": 1718.0
+        },
+        "G2_inherited_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.3,
+          "oracle_success_rate": 0.4,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1597.65
+        },
+        "G2_reselected": {
+          "n": 20,
+          "true_key_success_rate": 0.15,
+          "oracle_success_rate": 0.2,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1929.75
+        },
+        "G2_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.15,
+          "oracle_success_rate": 0.35,
+          "false_positive_rate": 0.2,
+          "guesses_mean": 1734.2
+        }
+      }
+    },
+    {
+      "seed": 20261224,
+      "seed2": 20262224,
+      "selected_policy": "tail_first",
+      "selection_details": [
+        {
+          "policy": "frozen_base",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "reversed",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "stride2",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "stride3",
+          "train_true_key": 0.0,
+          "train_oracle": 0.0
+        },
+        {
+          "policy": "tail_first",
+          "train_true_key": 0.125,
+          "train_oracle": 0.125
+        }
+      ],
+      "g2_reselected_policy": "frozen_base",
+      "summaries": {
+        "G0_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.2,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1798.55
+        },
+        "G1_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.15,
+          "false_positive_rate": 0.05,
+          "guesses_mean": 1896.05
+        },
+        "G1_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.15,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1669.45
+        },
+        "G2_frozen": {
+          "n": 20,
+          "true_key_success_rate": 0.15,
+          "oracle_success_rate": 0.35,
+          "false_positive_rate": 0.2,
+          "guesses_mean": 1505.0
+        },
+        "G2_inherited_selected": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.2,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1774.6
+        },
+        "G2_reselected": {
+          "n": 20,
+          "true_key_success_rate": 0.15,
+          "oracle_success_rate": 0.25,
+          "false_positive_rate": 0.1,
+          "guesses_mean": 1731.6
+        },
+        "G2_random_control": {
+          "n": 20,
+          "true_key_success_rate": 0.1,
+          "oracle_success_rate": 0.35,
+          "false_positive_rate": 0.25,
+          "guesses_mean": 1712.7
+        }
+      }
+    }
+  ],
+  "execution": {
+    "status": "EXECUTED",
+    "authorization_digest": "0d3541bd9430090c43a1b1ca71457a5516d86cb6ea70af6f2dac52f4f3156649"
+  },
+  "honesty": "Toy synthetic only. Policy selection over small fixed set. Not proof of RSI/AGI. Independent external replication: NONE."
+}
