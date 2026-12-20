@@ -1,0 +1,13 @@
+{
+  "type": "local_reproduction_receipt",
+  "date_utc": "2026-12-20",
+  "source_repo": "cainstudio/cain-42-heartforge",
+  "source_branch": "research/crypton-genesis-vi",
+  "source_commit": "8cdbdc2be56f557910f1d0ee2120d909f2a26b1d",
+  "original_verifier": {"status": "PASS", "manifest_ok": true, "manifest_bad": [], "manifest_missing": [], "recalc_mismatches": []},
+  "reproduction_run": {"completed": true, "identical_except_runtime_timestamp": true},
+  "reproduced_verifier": {"status": "PASS", "manifest_ok": true, "manifest_bad": [], "manifest_missing": [], "recalc_mismatches": []},
+  "aggregate_metrics_match": true,
+  "scientific_conclusion": "INCONCLUSIVE_WEAK_EXPLORATORY_TOY_SIGNAL",
+  "not_a_claim_of": ["real_world_cryptographic_break", "independent_external_replication", "higher_order_rsi"]
+}
