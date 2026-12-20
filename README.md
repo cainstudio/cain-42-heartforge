@@ -56,3 +56,15 @@ See `status.json` and `ACCEPTANCE_MATRIX.md`.
 - [GENESIS_XI_FINAL_REPORT.md](GENESIS_XI_FINAL_REPORT.md)
 - [GENESIS_XI_METRIC_RECONCILIATION.md](GENESIS_XI_METRIC_RECONCILIATION.md)
 - [GENESIS_XI_EVIDENCE_INVENTORY.md](GENESIS_XI_EVIDENCE_INVENTORY.md)
+
+---
+
+## CAIN-42 Research Portfolio (verified links)
+
+- Unified index: [CAIN42_RESEARCH_INDEX.md](./CAIN42_RESEARCH_INDEX.md)
+- CRYPTON (toy cryptographic/math research, inside HEARTFORGE): [CRYPTON/README.md](./CRYPTON/README.md)
+- HEARTFORGE evolution evidence (this branch): [EVOLUTION_VIII_REPORT.md](./EVOLUTION_VIII_REPORT.md)
+- RSI-X (separate repo): https://github.com/cainstudio/cain-42-rsi-x
+- LSD (related discovery engine): https://github.com/cainstudio/cain42-lsd-large-scale-discovery
+
+Status: AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | Toy-crypto only; no real-world cryptographic break.
