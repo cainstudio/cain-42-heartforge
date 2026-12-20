@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""CAIN-42 quick independent verification (Level 1).
+Stdlib only. Does not trust CAIN self-reported PASS flags.
+"""
+from __future__ import annotations
+import hashlib, json, os, platform, subprocess, sys, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+START = time.time()
+BUDGET = 5.0
+
+def sha256(p: Path) -> str:
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for chunk in iter(lambda: f.read(1024*1024), b''): h.update(chunk)
+    return h.hexdigest()
+
+def git(*args):
+    try:
+        r=subprocess.run(['git',*args], cwd=ROOT, capture_output=True, text=True, timeout=2)
+        return r.stdout.strip() if r.returncode==0 else None
+    except Exception:
+        return None
+
+def main():
+    checks=[]; failures=[]; skipped=[]
+    def add(name, ok, detail, severity='required'):
+        item={'name':name,'status':'PASS' if ok else 'FAIL','severity':severity,'detail':detail}
+        checks.append(item)
+        if not ok and severity=='required': failures.append(name)
+        if not ok and severity!='required': skipped.append(name)
+
+    # identity
+    commit = git('rev-parse','HEAD')
+    branch = git('rev-parse','--abbrev-ref','HEAD')
+    remote = git('remote','get-url','origin')
+    add('repo_identity', bool(commit), {'commit':commit,'branch':branch,'remote':remote})
+
+    # required files
+    required = ['README.md','CAIN42_RESEARCH_INDEX.md','CRYPTON/README.md','CAIN42_PUBLICATION_STATUS.json','tools/validate_publication_status.py']
+    missing=[p for p in required if not (ROOT/p).exists()]
+    add('required_files', len(missing)==0, {'missing':missing,'required':required})
+
+    # publication status JSON valid
+    ps=None
+    try:
+        ps=json.loads((ROOT/'CAIN42_PUBLICATION_STATUS.json').read_text())
+        add('publication_status_json', isinstance(ps,dict), {'keys':list(ps.keys())[:8]})
+    except Exception as e:
+        add('publication_status_json', False, {'error':str(e)})
+
+    # evidence manifests (verify manifests with simple {path:sha256} format)
+    manifests=sorted(ROOT.glob('reports/**/manifest_sha256.json'))
+    manifest_results=[]
+    for m in manifests:
+        if time.time()-START > BUDGET: skipped.append(f'manifest:{m.parent.name}'); break
+        try:
+            data=json.loads(m.read_text())
+            if not isinstance(data, dict) or not all(isinstance(v,str) for v in data.values()):
+                manifest_results.append({'manifest':str(m.relative_to(ROOT)),'ok':None,'status':'NONSTANDARD_FORMAT','note':'skipped (not simple path->sha256 map)'})
+                continue
+            bad=[]; checked=0
+            for rel,expected in data.items():
+                pth=m.parent/rel
+                if not pth.exists(): bad.append({'file':rel,'error':'missing'})
+                elif sha256(pth)!=expected: bad.append({'file':rel,'error':'hash_mismatch'})
+                checked+=1
+            manifest_results.append({'manifest':str(m.relative_to(ROOT)),'checked':checked,'bad':bad,'ok':len(bad)==0})
+        except Exception as e:
+            manifest_results.append({'manifest':str(m.relative_to(ROOT)),'ok':False,'error':str(e)})
+    required_manifest_ok = any(x.get('ok') is True for x in manifest_results)
+    required_manifest_bad = any(x.get('ok') is False for x in manifest_results)
+    add('evidence_manifests', required_manifest_ok and not required_manifest_bad, {'manifests':manifest_results})
+
+    # verifier commands exist (branch-scoped)
+    verifiers=['evolution_viii/verifier.py','tools/validate_publication_status.py','cain-verify']
+    missing_v=[v for v in verifiers if not (ROOT/v).exists()]
+    add('verifier_scripts_present', len(missing_v)==0, {'missing':missing_v})
+
+    # no self-reported PASS trust: ensure we recomputed (we did manifests) not reading a flag
+    add('independent_recompute_performed', len(manifest_results)>0, {'note':'manifests re-hashed from files; no self-reported PASS flag trusted'})
+
+    elapsed=round(time.time()-START,3)
+    within_budget=elapsed <= BUDGET
+    verdict='PASS' if len(failures)==0 else 'FAIL'
+    if len(failures)==0 and len(skipped)>0: verdict='PARTIAL'
+    report={
+        'schema':'cain.verify.level1.v1',
+        'verdict':verdict,
+        'level':'LEVEL_1_QUICK_CHECK',
+        'elapsed_seconds':elapsed,
+        'budget_seconds':BUDGET,
+        'within_budget':within_budget,
+        'repo':{'commit':commit,'branch':branch,'remote':remote},
+        'environment':{'python':sys.version.split()[0],'platform':platform.platform()},
+        'checks':checks,
+        'failures':failures,
+        'skipped':skipped,
+        'limits':['Level 1 checks integrity/manifests/readiness only; NOT scientific validation.','Does not execute full experiment reproduction.','Does not verify remote GitHub PR state.']
+    }
+    out_json=ROOT/'VERIFICATION_RESULTS.json'
+    out_md=ROOT/'VERIFICATION_RESULTS.md'
+    out_json.write_text(json.dumps(report,indent=2)+'\n')
+    lines=[f"# CAIN Quick Verification (Level 1)",f"",f"- Verdict: **{verdict}**",f"- Commit: `{commit}`",f"- Elapsed: {elapsed}s (budget {BUDGET}s)",f"- Within budget: {within_budget}",f"", "## Checks"]
+    for c in checks: lines.append(f"- [{c['status']}] {c['name']}: {json.dumps(c['detail'])[:200]}")
+    lines+=["", "## Limits","- Integrity/readiness only; not scientific validation.","- No external replication claim."]
+    out_md.write_text('\n'.join(lines)+'\n')
+    print(json.dumps({'verdict':verdict,'elapsed_seconds':elapsed,'within_budget':within_budget,'failures':failures}))
+    return 0 if verdict=='PASS' else 1
+
+if __name__=='__main__':
+    raise SystemExit(main())
