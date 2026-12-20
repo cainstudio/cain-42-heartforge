@@ -1,0 +1,816 @@
+{
+  "experiment": "EVOLUTION_VIII_MULTI_SEED",
+  "seeds": [
+    20261220,
+    20261221,
+    20261222,
+    20261223,
+    20261224
+  ],
+  "budget": 2048,
+  "n_per_split": {
+    "train": 8,
+    "validation": 6,
+    "final_test": 20
+  },
+  "aggregate_final_test": {
+    "baseline_random_budget": {
+      "true_key_mean": 0.030000000000000006,
+      "true_key_per_seed": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.05
+      ],
+      "oracle_mean": 0.09,
+      "fp_mean": 0.06,
+      "guesses_mean": 1927.5900000000001
+    },
+    "baseline_ddt_guided": {
+      "true_key_mean": 0.02,
+      "true_key_per_seed": [
+        0.0,
+        0.05,
+        0.0,
+        0.0,
+        0.05
+      ],
+      "oracle_mean": 0.06,
+      "fp_mean": 0.04,
+      "guesses_mean": 1998.0700000000002
+    },
+    "reference_beam_ddt_rng": {
+      "true_key_mean": 0.08,
+      "true_key_per_seed": [
+        0.1,
+        0.05,
+        0.1,
+        0.0,
+        0.15
+      ],
+      "oracle_mean": 0.24,
+      "fp_mean": 0.16,
+      "guesses_mean": 1762.03
+    },
+    "candidate_beam_ddt_deterministic": {
+      "true_key_mean": 0.24,
+      "true_key_per_seed": [
+        0.3,
+        0.2,
+        0.25,
+        0.2,
+        0.25
+      ],
+      "oracle_mean": 0.45,
+      "fp_mean": 0.21000000000000002,
+      "guesses_mean": 1594.27
+    },
+    "control_exhaustive_16bit_upper_bound": {
+      "true_key_mean": 0.02,
+      "true_key_per_seed": [
+        0.0,
+        0.05,
+        0.0,
+        0.0,
+        0.05
+      ],
+      "oracle_mean": 0.06,
+      "fp_mean": 0.04,
+      "guesses_mean": 1968.7599999999998
+    }
+  },
+  "runs": [
+    {
+      "seed": 20261220,
+      "summary": {
+        "train": {
+          "baseline_random_budget": {
+            "n": 8,
+            "oracle_success_rate": 0.125,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.125,
+            "guesses_mean": 1810.0,
+            "runtime_seconds": 0.195364
+          },
+          "baseline_ddt_guided": {
+            "n": 8,
+            "oracle_success_rate": 0.125,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.125,
+            "guesses_mean": 1800.0,
+            "runtime_seconds": 0.20225
+          },
+          "reference_beam_ddt_rng": {
+            "n": 8,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.25,
+            "guesses_mean": 1828.625,
+            "runtime_seconds": 0.21949
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 8,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.25,
+            "guesses_mean": 1703.75,
+            "runtime_seconds": 0.198959
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 8,
+            "oracle_success_rate": 0.125,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.125,
+            "guesses_mean": 1922.0,
+            "runtime_seconds": 0.238446
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1693.8333333333333,
+            "runtime_seconds": 0.119195
+          },
+          "baseline_ddt_guided": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.156696
+          },
+          "reference_beam_ddt_rng": {
+            "n": 6,
+            "oracle_success_rate": 0.3333333333333333,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.3333333333333333,
+            "guesses_mean": 1788.1666666666667,
+            "runtime_seconds": 0.163521
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 6,
+            "oracle_success_rate": 0.5,
+            "true_key_success_rate": 0.16666666666666666,
+            "false_positive_rate": 0.3333333333333333,
+            "guesses_mean": 1533.3333333333333,
+            "runtime_seconds": 0.139074
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.18356
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "n": 20,
+            "oracle_success_rate": 0.2,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1847.35,
+            "runtime_seconds": 0.434426
+          },
+          "baseline_ddt_guided": {
+            "n": 20,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.525862
+          },
+          "reference_beam_ddt_rng": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1865.65,
+            "runtime_seconds": 0.560651
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 20,
+            "oracle_success_rate": 0.45,
+            "true_key_success_rate": 0.3,
+            "false_positive_rate": 0.15,
+            "guesses_mean": 1551.25,
+            "runtime_seconds": 0.464774
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 20,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.612583
+          }
+        }
+      },
+      "config": {
+        "seed": 20261220,
+        "budget": 2048,
+        "n_train": 8,
+        "n_val": 6,
+        "n_final": 20,
+        "rounds": 2,
+        "methods": [
+          "baseline_random_budget",
+          "baseline_ddt_guided",
+          "reference_beam_ddt_rng",
+          "candidate_beam_ddt_deterministic",
+          "control_exhaustive_16bit_upper_bound"
+        ]
+      }
+    },
+    {
+      "seed": 20261221,
+      "summary": {
+        "train": {
+          "baseline_random_budget": {
+            "n": 8,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.25,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1773.875,
+            "runtime_seconds": 0.167599
+          },
+          "baseline_ddt_guided": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.213164
+          },
+          "reference_beam_ddt_rng": {
+            "n": 8,
+            "oracle_success_rate": 0.125,
+            "true_key_success_rate": 0.125,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1842.25,
+            "runtime_seconds": 0.222074
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 8,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.25,
+            "guesses_mean": 1842.0,
+            "runtime_seconds": 0.210521
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.245198
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2017.0,
+            "runtime_seconds": 0.141913
+          },
+          "baseline_ddt_guided": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.156892
+          },
+          "reference_beam_ddt_rng": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.16666666666666666,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1956.0,
+            "runtime_seconds": 0.172491
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.169455
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.18355
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "n": 20,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2017.65,
+            "runtime_seconds": 0.481361
+          },
+          "baseline_ddt_guided": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1921.75,
+            "runtime_seconds": 0.499697
+          },
+          "reference_beam_ddt_rng": {
+            "n": 20,
+            "oracle_success_rate": 0.3,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.25,
+            "guesses_mean": 1776.65,
+            "runtime_seconds": 0.543771
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 20,
+            "oracle_success_rate": 0.35,
+            "true_key_success_rate": 0.2,
+            "false_positive_rate": 0.15,
+            "guesses_mean": 1668.95,
+            "runtime_seconds": 0.48508
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1764.6,
+            "runtime_seconds": 0.558764
+          }
+        }
+      },
+      "config": {
+        "seed": 20261221,
+        "budget": 2048,
+        "n_train": 8,
+        "n_val": 6,
+        "n_final": 20,
+        "rounds": 2,
+        "methods": [
+          "baseline_random_budget",
+          "baseline_ddt_guided",
+          "reference_beam_ddt_rng",
+          "candidate_beam_ddt_deterministic",
+          "control_exhaustive_16bit_upper_bound"
+        ]
+      }
+    },
+    {
+      "seed": 20261222,
+      "summary": {
+        "train": {
+          "baseline_random_budget": {
+            "n": 8,
+            "oracle_success_rate": 0.125,
+            "true_key_success_rate": 0.125,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1901.625,
+            "runtime_seconds": 0.178877
+          },
+          "baseline_ddt_guided": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.209766
+          },
+          "reference_beam_ddt_rng": {
+            "n": 8,
+            "oracle_success_rate": 0.125,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.125,
+            "guesses_mean": 1860.0,
+            "runtime_seconds": 0.222908
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 8,
+            "oracle_success_rate": 0.125,
+            "true_key_success_rate": 0.125,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1874.625,
+            "runtime_seconds": 0.215158
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.245086
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2016.8333333333333,
+            "runtime_seconds": 0.144352
+          },
+          "baseline_ddt_guided": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1858.0,
+            "runtime_seconds": 0.146198
+          },
+          "reference_beam_ddt_rng": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.178733
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1803.0,
+            "runtime_seconds": 0.155448
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1740.6666666666667,
+            "runtime_seconds": 0.163947
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.15,
+            "guesses_mean": 1813.4,
+            "runtime_seconds": 0.428366
+          },
+          "baseline_ddt_guided": {
+            "n": 20,
+            "oracle_success_rate": 0.1,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1978.2,
+            "runtime_seconds": 0.51162
+          },
+          "reference_beam_ddt_rng": {
+            "n": 20,
+            "oracle_success_rate": 0.3,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.2,
+            "guesses_mean": 1652.5,
+            "runtime_seconds": 0.510561
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 20,
+            "oracle_success_rate": 0.5,
+            "true_key_success_rate": 0.25,
+            "false_positive_rate": 0.25,
+            "guesses_mean": 1492.55,
+            "runtime_seconds": 0.451884
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 20,
+            "oracle_success_rate": 0.1,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1952.5,
+            "runtime_seconds": 0.590383
+          }
+        }
+      },
+      "config": {
+        "seed": 20261222,
+        "budget": 2048,
+        "n_train": 8,
+        "n_val": 6,
+        "n_final": 20,
+        "rounds": 2,
+        "methods": [
+          "baseline_random_budget",
+          "baseline_ddt_guided",
+          "reference_beam_ddt_rng",
+          "candidate_beam_ddt_deterministic",
+          "control_exhaustive_16bit_upper_bound"
+        ]
+      }
+    },
+    {
+      "seed": 20261223,
+      "summary": {
+        "train": {
+          "baseline_random_budget": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2016.125,
+            "runtime_seconds": 0.189603
+          },
+          "baseline_ddt_guided": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.210904
+          },
+          "reference_beam_ddt_rng": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.196448
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 8,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.25,
+            "guesses_mean": 1807.5,
+            "runtime_seconds": 0.206372
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.247016
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2015.3333333333333,
+            "runtime_seconds": 0.142616
+          },
+          "baseline_ddt_guided": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.156885
+          },
+          "reference_beam_ddt_rng": {
+            "n": 6,
+            "oracle_success_rate": 0.3333333333333333,
+            "true_key_success_rate": 0.16666666666666666,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1745.0,
+            "runtime_seconds": 0.161009
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 6,
+            "oracle_success_rate": 0.6666666666666666,
+            "true_key_success_rate": 0.6666666666666666,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1367.8333333333333,
+            "runtime_seconds": 0.124817
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 6,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.184767
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "n": 20,
+            "oracle_success_rate": 0.05,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1950.6,
+            "runtime_seconds": 0.480824
+          },
+          "baseline_ddt_guided": {
+            "n": 20,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.526007
+          },
+          "reference_beam_ddt_rng": {
+            "n": 20,
+            "oracle_success_rate": 0.2,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.2,
+            "guesses_mean": 1797.45,
+            "runtime_seconds": 0.541929
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 20,
+            "oracle_success_rate": 0.5,
+            "true_key_success_rate": 0.2,
+            "false_positive_rate": 0.3,
+            "guesses_mean": 1649.8,
+            "runtime_seconds": 0.472522
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 20,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.570335
+          }
+        }
+      },
+      "config": {
+        "seed": 20261223,
+        "budget": 2048,
+        "n_train": 8,
+        "n_val": 6,
+        "n_final": 20,
+        "rounds": 2,
+        "methods": [
+          "baseline_random_budget",
+          "baseline_ddt_guided",
+          "reference_beam_ddt_rng",
+          "candidate_beam_ddt_deterministic",
+          "control_exhaustive_16bit_upper_bound"
+        ]
+      }
+    },
+    {
+      "seed": 20261224,
+      "summary": {
+        "train": {
+          "baseline_random_budget": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2015.0,
+            "runtime_seconds": 0.189242
+          },
+          "baseline_ddt_guided": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.210763
+          },
+          "reference_beam_ddt_rng": {
+            "n": 8,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.125,
+            "false_positive_rate": 0.125,
+            "guesses_mean": 1800.625,
+            "runtime_seconds": 0.217237
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 8,
+            "oracle_success_rate": 0.375,
+            "true_key_success_rate": 0.25,
+            "false_positive_rate": 0.125,
+            "guesses_mean": 1553.625,
+            "runtime_seconds": 0.185681
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 8,
+            "oracle_success_rate": 0.0,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2048.0,
+            "runtime_seconds": 0.24523
+          }
+        },
+        "validation": {
+          "baseline_random_budget": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1856.6666666666667,
+            "runtime_seconds": 0.130654
+          },
+          "baseline_ddt_guided": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1781.5,
+            "runtime_seconds": 0.140341
+          },
+          "reference_beam_ddt_rng": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1829.6666666666667,
+            "runtime_seconds": 0.164672
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 6,
+            "oracle_success_rate": 0.3333333333333333,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.3333333333333333,
+            "guesses_mean": 1764.5,
+            "runtime_seconds": 0.152446
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 6,
+            "oracle_success_rate": 0.16666666666666666,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.16666666666666666,
+            "guesses_mean": 1846.8333333333333,
+            "runtime_seconds": 0.173611
+          }
+        },
+        "final_test": {
+          "baseline_random_budget": {
+            "n": 20,
+            "oracle_success_rate": 0.05,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2008.95,
+            "runtime_seconds": 0.473229
+          },
+          "baseline_ddt_guided": {
+            "n": 20,
+            "oracle_success_rate": 0.05,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1994.4,
+            "runtime_seconds": 0.512497
+          },
+          "reference_beam_ddt_rng": {
+            "n": 20,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.15,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1717.9,
+            "runtime_seconds": 0.5227
+          },
+          "candidate_beam_ddt_deterministic": {
+            "n": 20,
+            "oracle_success_rate": 0.45,
+            "true_key_success_rate": 0.25,
+            "false_positive_rate": 0.2,
+            "guesses_mean": 1608.8,
+            "runtime_seconds": 0.474985
+          },
+          "control_exhaustive_16bit_upper_bound": {
+            "n": 20,
+            "oracle_success_rate": 0.05,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 2030.7,
+            "runtime_seconds": 0.619319
+          }
+        }
+      },
+      "config": {
+        "seed": 20261224,
+        "budget": 2048,
+        "n_train": 8,
+        "n_val": 6,
+        "n_final": 20,
+        "rounds": 2,
+        "methods": [
+          "baseline_random_budget",
+          "baseline_ddt_guided",
+          "reference_beam_ddt_rng",
+          "candidate_beam_ddt_deterministic",
+          "control_exhaustive_16bit_upper_bound"
+        ]
+      }
+    }
+  ],
+  "note": "Synthetic toy SPN only. Not real-world crypto."
+}
