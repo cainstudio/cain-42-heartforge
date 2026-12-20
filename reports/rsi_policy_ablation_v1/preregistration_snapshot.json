@@ -1,0 +1,12 @@
+{
+  "seeds": [
+    20261220,
+    20261221,
+    20261222,
+    20261223,
+    20261224
+  ],
+  "budget": 2048,
+  "primary_outcome": "true_key_success_rate on sealed final_test",
+  "decision_rule": "B >= A + 0.10 mean and B>=A on >=4/5 seeds"
+}

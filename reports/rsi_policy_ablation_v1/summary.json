@@ -1,0 +1,946 @@
+{
+  "experiment": "RSI_POLICY_ABLATION_V1",
+  "timestamp_utc": "2026-12-20T01:13:52Z",
+  "predeclared": {
+    "seeds": [
+      20261220,
+      20261221,
+      20261222,
+      20261223,
+      20261224
+    ],
+    "budget": 2048,
+    "primary_outcome": "true_key_success_rate on sealed final_test",
+    "decision_rule": "B >= A + 0.10 mean and B>=A on >=4/5 seeds"
+  },
+  "summary_true_key": {
+    "G0_frozen": {
+      "mean": 0.11000000000000001,
+      "per_seed": [
+        0.2,
+        0.15,
+        0.05,
+        0.0,
+        0.15
+      ]
+    },
+    "G1_adapted": {
+      "mean": 0.09,
+      "per_seed": [
+        0.1,
+        0.1,
+        0.05,
+        0.05,
+        0.15
+      ]
+    },
+    "G1_random_control": {
+      "mean": 0.13,
+      "per_seed": [
+        0.15,
+        0.0,
+        0.1,
+        0.15,
+        0.25
+      ]
+    },
+    "G2_frozen_newholdout": {
+      "mean": 0.1,
+      "per_seed": [
+        0.25,
+        0.1,
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "G2_inherited_policy": {
+      "mean": 0.08,
+      "per_seed": [
+        0.1,
+        0.0,
+        0.05,
+        0.0,
+        0.25
+      ]
+    },
+    "G2_relearned_policy": {
+      "mean": 0.12,
+      "per_seed": [
+        0.05,
+        0.05,
+        0.15,
+        0.25,
+        0.1
+      ]
+    },
+    "G2_random_control": {
+      "mean": 0.1,
+      "per_seed": [
+        0.05,
+        0.1,
+        0.1,
+        0.1,
+        0.15
+      ]
+    }
+  },
+  "decision": {
+    "A_frozen_mean": 0.11000000000000001,
+    "B_adapted_mean": 0.09,
+    "delta_B_minus_A": -0.020000000000000018,
+    "seeds_B_ge_A": 3,
+    "seeds_B_gt_A": 1,
+    "supported": false,
+    "verdict": "NULL_NOT_SUPPORTED"
+  },
+  "inheritance_observation": {
+    "G2_inherited_mean": 0.08,
+    "G2_frozen_mean": 0.1,
+    "delta": -0.020000000000000004,
+    "inheritance_helped_on_mean": false,
+    "note": "observational only; not a full higher-order RSI proof"
+  },
+  "runs": [
+    {
+      "seed": 20261220,
+      "seed2": 20262220,
+      "base_policy": [
+        2,
+        4,
+        6,
+        3,
+        14,
+        1,
+        5,
+        8
+      ],
+      "adapted_policy": [
+        5,
+        14,
+        1,
+        8,
+        3,
+        4,
+        2,
+        6
+      ],
+      "policy_changed": true,
+      "generations": {
+        "G0_frozen": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.2,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1705.3
+          },
+          "policy_deltas": [
+            2,
+            4,
+            6,
+            3,
+            14,
+            1,
+            5,
+            8
+          ]
+        },
+        "G1_adapted": {
+          "policy_source": "adapted_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.1,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1979.4
+          },
+          "policy_deltas": [
+            5,
+            14,
+            1,
+            8,
+            3,
+            4,
+            2,
+            6
+          ]
+        },
+        "G1_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.15,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1912.0
+          },
+          "policy_deltas": [
+            4,
+            2,
+            14,
+            3,
+            8,
+            5,
+            1,
+            6
+          ]
+        },
+        "G2_frozen_newholdout": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.25,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1745.4
+          },
+          "policy_deltas": [
+            12,
+            14,
+            2,
+            8,
+            10,
+            6,
+            11,
+            13
+          ]
+        },
+        "G2_inherited_policy": {
+          "policy_source": "inherited_gen1_policy",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1893.35
+          },
+          "policy_deltas": [
+            5,
+            14,
+            1,
+            8,
+            3,
+            4,
+            2,
+            6
+          ]
+        },
+        "G2_relearned_policy": {
+          "policy_source": "relearned_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.1,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1970.65
+          },
+          "policy_deltas": [
+            11,
+            13,
+            14,
+            10,
+            12,
+            6,
+            2,
+            8
+          ]
+        },
+        "G2_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.1,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1994.85
+          },
+          "policy_deltas": [
+            2,
+            14,
+            12,
+            13,
+            8,
+            6,
+            11,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "seed": 20261221,
+      "seed2": 20262221,
+      "base_policy": [
+        2,
+        3,
+        12,
+        10,
+        5,
+        6,
+        14,
+        8
+      ],
+      "adapted_policy": [
+        10,
+        14,
+        8,
+        3,
+        2,
+        12,
+        5,
+        6
+      ],
+      "policy_changed": true,
+      "generations": {
+        "G0_frozen": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.15,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1787.6
+          },
+          "policy_deltas": [
+            2,
+            3,
+            12,
+            10,
+            5,
+            6,
+            14,
+            8
+          ]
+        },
+        "G1_adapted": {
+          "policy_source": "adapted_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1866.15
+          },
+          "policy_deltas": [
+            10,
+            14,
+            8,
+            3,
+            2,
+            12,
+            5,
+            6
+          ]
+        },
+        "G1_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.15,
+            "guesses_mean": 1936.4
+          },
+          "policy_deltas": [
+            5,
+            2,
+            3,
+            10,
+            12,
+            14,
+            8,
+            6
+          ]
+        },
+        "G2_frozen_newholdout": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.2,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1834.75
+          },
+          "policy_deltas": [
+            14,
+            2,
+            6,
+            8,
+            12,
+            15,
+            3,
+            5
+          ]
+        },
+        "G2_inherited_policy": {
+          "policy_source": "inherited_gen1_policy",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.1,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 2031.05
+          },
+          "policy_deltas": [
+            10,
+            14,
+            8,
+            3,
+            2,
+            12,
+            5,
+            6
+          ]
+        },
+        "G2_relearned_policy": {
+          "policy_source": "relearned_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1837.9
+          },
+          "policy_deltas": [
+            3,
+            5,
+            6,
+            8,
+            2,
+            14,
+            12,
+            15
+          ]
+        },
+        "G2_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.2,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1916.05
+          },
+          "policy_deltas": [
+            12,
+            8,
+            2,
+            5,
+            3,
+            15,
+            6,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "seed": 20261222,
+      "seed2": 20262222,
+      "base_policy": [
+        6,
+        3,
+        2,
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "adapted_policy": [
+        12,
+        8,
+        9,
+        10,
+        3,
+        13,
+        2,
+        6
+      ],
+      "policy_changed": true,
+      "generations": {
+        "G0_frozen": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.2,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.15,
+            "guesses_mean": 1852.15
+          },
+          "policy_deltas": [
+            6,
+            3,
+            2,
+            8,
+            9,
+            10,
+            12,
+            13
+          ]
+        },
+        "G1_adapted": {
+          "policy_source": "adapted_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1827.55
+          },
+          "policy_deltas": [
+            12,
+            8,
+            9,
+            10,
+            3,
+            13,
+            2,
+            6
+          ]
+        },
+        "G1_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1880.25
+          },
+          "policy_deltas": [
+            10,
+            3,
+            9,
+            2,
+            6,
+            13,
+            8,
+            12
+          ]
+        },
+        "G2_frozen_newholdout": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1935.25
+          },
+          "policy_deltas": [
+            2,
+            3,
+            6,
+            4,
+            5,
+            14,
+            1,
+            12
+          ]
+        },
+        "G2_inherited_policy": {
+          "policy_source": "inherited_gen1_policy",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1853.0
+          },
+          "policy_deltas": [
+            12,
+            8,
+            9,
+            10,
+            3,
+            13,
+            2,
+            6
+          ]
+        },
+        "G2_relearned_policy": {
+          "policy_source": "relearned_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.15,
+            "false_positive_rate": 0.0,
+            "guesses_mean": 1958.6
+          },
+          "policy_deltas": [
+            4,
+            6,
+            12,
+            5,
+            1,
+            14,
+            2,
+            3
+          ]
+        },
+        "G2_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.2,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1936.15
+          },
+          "policy_deltas": [
+            4,
+            5,
+            6,
+            14,
+            12,
+            2,
+            3,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "seed": 20261223,
+      "seed2": 20262223,
+      "base_policy": [
+        2,
+        6,
+        8,
+        10,
+        3,
+        5,
+        4,
+        12
+      ],
+      "adapted_policy": [
+        10,
+        5,
+        6,
+        8,
+        4,
+        3,
+        12,
+        2
+      ],
+      "policy_changed": true,
+      "generations": {
+        "G0_frozen": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.15,
+            "guesses_mean": 1915.45
+          },
+          "policy_deltas": [
+            2,
+            6,
+            8,
+            10,
+            3,
+            5,
+            4,
+            12
+          ]
+        },
+        "G1_adapted": {
+          "policy_source": "adapted_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.2,
+            "guesses_mean": 1888.95
+          },
+          "policy_deltas": [
+            10,
+            5,
+            6,
+            8,
+            4,
+            3,
+            12,
+            2
+          ]
+        },
+        "G1_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.15,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1762.4
+          },
+          "policy_deltas": [
+            6,
+            3,
+            8,
+            12,
+            2,
+            4,
+            5,
+            10
+          ]
+        },
+        "G2_frozen_newholdout": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.2,
+            "guesses_mean": 1822.65
+          },
+          "policy_deltas": [
+            6,
+            2,
+            3,
+            10,
+            12,
+            4,
+            8,
+            14
+          ]
+        },
+        "G2_inherited_policy": {
+          "policy_source": "inherited_gen1_policy",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.2,
+            "true_key_success_rate": 0.0,
+            "false_positive_rate": 0.2,
+            "guesses_mean": 1867.4
+          },
+          "policy_deltas": [
+            10,
+            5,
+            6,
+            8,
+            4,
+            3,
+            12,
+            2
+          ]
+        },
+        "G2_relearned_policy": {
+          "policy_source": "relearned_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.35,
+            "true_key_success_rate": 0.25,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1640.2
+          },
+          "policy_deltas": [
+            4,
+            2,
+            6,
+            12,
+            3,
+            14,
+            10,
+            8
+          ]
+        },
+        "G2_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.05,
+            "guesses_mean": 1994.3
+          },
+          "policy_deltas": [
+            3,
+            2,
+            6,
+            14,
+            4,
+            8,
+            10,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "seed": 20261224,
+      "seed2": 20262224,
+      "base_policy": [
+        2,
+        12,
+        7,
+        14,
+        1,
+        6,
+        10,
+        4
+      ],
+      "adapted_policy": [
+        12,
+        4,
+        1,
+        2,
+        7,
+        10,
+        14,
+        6
+      ],
+      "policy_changed": true,
+      "generations": {
+        "G0_frozen": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.25,
+            "true_key_success_rate": 0.15,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1707.3
+          },
+          "policy_deltas": [
+            2,
+            12,
+            7,
+            14,
+            1,
+            6,
+            10,
+            4
+          ]
+        },
+        "G1_adapted": {
+          "policy_source": "adapted_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.3,
+            "true_key_success_rate": 0.15,
+            "false_positive_rate": 0.15,
+            "guesses_mean": 1623.0
+          },
+          "policy_deltas": [
+            12,
+            4,
+            1,
+            2,
+            7,
+            10,
+            14,
+            6
+          ]
+        },
+        "G1_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.35,
+            "true_key_success_rate": 0.25,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1568.95
+          },
+          "policy_deltas": [
+            6,
+            1,
+            4,
+            7,
+            12,
+            14,
+            10,
+            2
+          ]
+        },
+        "G2_frozen_newholdout": {
+          "policy_source": "frozen_beam_ddt",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.15,
+            "true_key_success_rate": 0.05,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1848.4
+          },
+          "policy_deltas": [
+            2,
+            8,
+            10,
+            4,
+            6,
+            3,
+            5,
+            1
+          ]
+        },
+        "G2_inherited_policy": {
+          "policy_source": "inherited_gen1_policy",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.35,
+            "true_key_success_rate": 0.25,
+            "false_positive_rate": 0.1,
+            "guesses_mean": 1652.95
+          },
+          "policy_deltas": [
+            12,
+            4,
+            1,
+            2,
+            7,
+            10,
+            14,
+            6
+          ]
+        },
+        "G2_relearned_policy": {
+          "policy_source": "relearned_policy_beam",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.3,
+            "true_key_success_rate": 0.1,
+            "false_positive_rate": 0.2,
+            "guesses_mean": 1741.0
+          },
+          "policy_deltas": [
+            4,
+            5,
+            6,
+            10,
+            1,
+            3,
+            2,
+            8
+          ]
+        },
+        "G2_random_control": {
+          "policy_source": "random_policy_reorder",
+          "holdout_summary": {
+            "n": 20,
+            "oracle_success_rate": 0.3,
+            "true_key_success_rate": 0.15,
+            "false_positive_rate": 0.15,
+            "guesses_mean": 1763.85
+          },
+          "policy_deltas": [
+            6,
+            8,
+            5,
+            10,
+            1,
+            4,
+            2,
+            3
+          ]
+        }
+      }
+    }
+  ],
+  "execution": {
+    "status": "EXECUTED",
+    "authorization_digest": "fed19461830171e9a161a8f6a9fa86298f47870c140f79a58370792eb4a730ac"
+  },
+  "honesty": "Toy synthetic domain only. Proxy for improver-policy adaptation, not proof of AGI/RSI. Small sample."
+}
