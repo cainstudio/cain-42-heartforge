@@ -9,7 +9,7 @@
       "research_branch": "research/crypton-genesis-vii",
       "research_branch_head": "178b4422998b228ec95d7f4f483decdf685b3a67",
       "integration_branch": "research/integration-viii-evolution",
-      "integration_branch_head": "bac32e8a25e46eedec65d07a8808b9685b4d9927",
+      "integration_branch_head": "43851ff62283365750bce5307e55bd977a4b0732",
       "pull_request": {"number": 1, "url": "https://github.com/cainstudio/cain-42-heartforge/pull/1", "state": "open"}
     },
     "rsi_x": {
@@ -17,7 +17,7 @@
       "default_branch": "main",
       "default_branch_head": "4d443f380f23ded0d206a48cffe9a691cac7385f",
       "docs_branch": "docs/unified-cain42-index-link",
-      "docs_branch_head": "3b703ad1874cf1a230843174c85c418972c57777",
+      "docs_branch_head": "3b703ad19392ee63f88fdc4131a2af3e39971b5d",
       "pull_request": {"number": 1, "url": "https://github.com/cainstudio/cain-42-rsi-x/pull/1", "state": "open"}
     },
     "lsd": {
