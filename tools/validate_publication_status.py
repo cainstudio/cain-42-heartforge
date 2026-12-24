@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Validate CAIN42_PUBLICATION_STATUS.json against actual remote git state and local file presence.
+The file is a dated snapshot. A pinned commit passes if it is the branch head today or an ancestor of it: the record is
+still part of the published history. A pin that is no longer in the history fails (history rewritten or wrong pin).
 No secrets. Uses git ls-remote and local filesystem checks.
 """
-import json, subprocess, sys, urllib.request
+import atexit, json, shutil, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -15,6 +17,24 @@ def ls_remote_head(url, branch):
     line=r.stdout.strip().split()
     return line[0] if line else None
 
+_histories={}
+def contains(url, branch, commit):
+    """True if commit is on the branch. Downloads commit objects only."""
+    key=(url,branch)
+    if key not in _histories:
+        d=tempfile.mkdtemp(); atexit.register(shutil.rmtree,d,ignore_errors=True)
+        r=subprocess.run(['git','clone','-q','--bare','--filter=tree:0','--single-branch','--branch',branch,url,d+'/r'],capture_output=True,text=True)
+        _histories[key]=d+'/r' if r.returncode==0 else None
+    g=_histories[key]
+    return bool(g) and subprocess.run(['git','-C',g,'merge-base','--is-ancestor',commit,'HEAD'],capture_output=True).returncode==0
+
+def pin(name, label, url, branch, expected):
+    actual=ls_remote_head(url,branch)
+    state='current' if actual and actual==expected else 'ancestor' if actual and expected and contains(url,branch,expected) else 'not in history' if actual else 'branch not readable'
+    ok=state in('current','ancestor')
+    checks.append({'check':f'{name}:{label}','expected':expected,'actual':actual,'state':state,'ok':ok})
+    if not ok: errors.append(f'{name} {label}: pinned {expected} {state}, head is {actual}')
+
 # local evidence paths
 for k,p in status.get('evidence_paths',{}).items():
     ok=(root/p).exists()
@@ -24,18 +44,9 @@ for k,p in status.get('evidence_paths',{}).items():
 # remote heads
 for name, repo in status.get('repositories',{}).items():
     url=repo['url'] + '.git'
-    actual = ls_remote_head(url, repo['default_branch'])
-    expected = repo.get('default_branch_head')
-    ok = actual==expected
-    checks.append({'check':f'{name}:default_branch_head','expected':expected,'actual':actual,'ok':ok})
-    if not ok: errors.append(f'{name} default head mismatch expected={expected} actual={actual}')
+    pin(name,'default_branch_head',url,repo['default_branch'],repo.get('default_branch_head'))
     for bf,hf in [('research_branch','research_branch_head'),('integration_branch','integration_branch_head'),('docs_branch','docs_branch_head'),('evolution_branch','evolution_branch_head')]:
-        if bf in repo:
-            actual=ls_remote_head(url, repo[bf])
-            expected=repo.get(hf)
-            ok=actual==expected
-            checks.append({'check':f'{name}:{bf}','expected':expected,'actual':actual,'ok':ok})
-            if not ok: errors.append(f'{name} {bf} mismatch expected={expected} actual={actual}')
+        if bf in repo: pin(name,bf,url,repo[bf],repo.get(hf))
 
 # PR URL reachability (public)
 for name, repo in status.get('repositories',{}).items():
